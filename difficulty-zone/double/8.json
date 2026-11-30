@@ -124,7 +124,7 @@
         "songIndex": 0,
         "name": "01 Final Audition 2",
         "songPath": "./Songs/08-1ST~ZERO/01 Final Audition 2",
-        "banner": "./Songs/08-1ST~ZERO/01 Final Audition 2/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/01 Final Audition 2/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/01 Final Audition 2/Final Audition 2.ssc"
     },
     {
@@ -172,7 +172,7 @@
         "songIndex": 11,
         "name": "12 Repeatorment Remix",
         "songPath": "./Songs/08-1ST~ZERO/12 Repeatorment Remix",
-        "banner": "./Songs/08-1ST~ZERO/12 Repeatorment Remix/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/12 Repeatorment Remix/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/12 Repeatorment Remix/Repeatorment Remix.ssc"
     },
     {
@@ -284,7 +284,7 @@
         "songIndex": 788,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
-        "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.png",
+        "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
         "sscPath": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5 - Harmagedon.ssc"
     },
     {
@@ -300,7 +300,7 @@
         "songIndex": 634,
         "name": "18033.5 - Lucid Dream",
         "songPath": "./Songs/21-PHOENIX/18033.5 - Lucid Dream",
-        "banner": "./Songs/21-PHOENIX/18033.5 - Lucid Dream/Lucid Dream.png",
+        "banner": "./Songs/21-PHOENIX/18033.5 - Lucid Dream/Lucid Dream.webp",
         "sscPath": "./Songs/21-PHOENIX/18033.5 - Lucid Dream/Lucid Dream.ssc"
     },
     {
@@ -308,7 +308,7 @@
         "songIndex": 644,
         "name": "18041 - Little Munchkin",
         "songPath": "./Songs/21-PHOENIX/18041 - Little Munchkin",
-        "banner": "./Songs/21-PHOENIX/18041 - Little Munchkin/16B0.png",
+        "banner": "./Songs/21-PHOENIX/18041 - Little Munchkin/16B0.webp",
         "sscPath": "./Songs/21-PHOENIX/18041 - Little Munchkin/16B0 - Little Munchkin.ssc"
     },
     {
@@ -316,7 +316,7 @@
         "songIndex": 665,
         "name": "18055 - Sudden Appearance Image",
         "songPath": "./Songs/21-PHOENIX/18055 - Sudden Appearance Image",
-        "banner": "./Songs/21-PHOENIX/18055 - Sudden Appearance Image/Sudden Appearance Image.png",
+        "banner": "./Songs/21-PHOENIX/18055 - Sudden Appearance Image/Sudden Appearance Image.webp",
         "sscPath": "./Songs/21-PHOENIX/18055 - Sudden Appearance Image/Sudden Appearance Image.ssc"
     },
     {
@@ -324,7 +324,7 @@
         "songIndex": 671,
         "name": "18072 - Discord",
         "songPath": "./Songs/21-PHOENIX/18072 - Discord",
-        "banner": "./Songs/21-PHOENIX/18072 - Discord/Discord.png",
+        "banner": "./Songs/21-PHOENIX/18072 - Discord/Discord.webp",
         "sscPath": "./Songs/21-PHOENIX/18072 - Discord/Discord.ssc"
     },
     {
@@ -332,7 +332,7 @@
         "songIndex": 675,
         "name": "18105 - Nxde",
         "songPath": "./Songs/21-PHOENIX/18105 - Nxde",
-        "banner": "./Songs/21-PHOENIX/18105 - Nxde/Nxde.png",
+        "banner": "./Songs/21-PHOENIX/18105 - Nxde/Nxde.webp",
         "sscPath": "./Songs/21-PHOENIX/18105 - Nxde/Nxde.ssc"
     },
     {
@@ -340,7 +340,7 @@
         "songIndex": 681,
         "name": "18127 - Pirate",
         "songPath": "./Songs/21-PHOENIX/18127 - Pirate",
-        "banner": "./Songs/21-PHOENIX/18127 - Pirate/Pirate.png",
+        "banner": "./Songs/21-PHOENIX/18127 - Pirate/Pirate.webp",
         "sscPath": "./Songs/21-PHOENIX/18127 - Pirate/Pirate.ssc"
     },
     {
@@ -348,7 +348,7 @@
         "songIndex": 684,
         "name": "18129.5 - Spray",
         "songPath": "./Songs/21-PHOENIX/18129.5 - Spray",
-        "banner": "./Songs/21-PHOENIX/18129.5 - Spray/Spray.png",
+        "banner": "./Songs/21-PHOENIX/18129.5 - Spray/Spray.webp",
         "sscPath": "./Songs/21-PHOENIX/18129.5 - Spray/Spray.ssc"
     },
     {
@@ -356,7 +356,7 @@
         "songIndex": 687,
         "name": "18135 - STORM",
         "songPath": "./Songs/21-PHOENIX/18135 - STORM",
-        "banner": "./Songs/21-PHOENIX/18135 - STORM/STORM.png",
+        "banner": "./Songs/21-PHOENIX/18135 - STORM/STORM.webp",
         "sscPath": "./Songs/21-PHOENIX/18135 - STORM/STORM.ssc"
     },
     {
@@ -364,7 +364,7 @@
         "songIndex": 688,
         "name": "18140 - Airplane",
         "songPath": "./Songs/21-PHOENIX/18140 - Airplane",
-        "banner": "./Songs/21-PHOENIX/18140 - Airplane/Airplane.png",
+        "banner": "./Songs/21-PHOENIX/18140 - Airplane/Airplane.webp",
         "sscPath": "./Songs/21-PHOENIX/18140 - Airplane/Airplane.ssc"
     },
     {
@@ -372,7 +372,7 @@
         "songIndex": 694,
         "name": "18215 - MilK",
         "songPath": "./Songs/21-PHOENIX/18215 - MilK",
-        "banner": "./Songs/21-PHOENIX/18215 - MilK/MilK.png",
+        "banner": "./Songs/21-PHOENIX/18215 - MilK/MilK.webp",
         "sscPath": "./Songs/21-PHOENIX/18215 - MilK/MilK.ssc"
     },
     {
@@ -380,7 +380,7 @@
         "songIndex": 695,
         "name": "18220 - Acquire",
         "songPath": "./Songs/21-PHOENIX/18220 - Acquire",
-        "banner": "./Songs/21-PHOENIX/18220 - Acquire/Acquire.png",
+        "banner": "./Songs/21-PHOENIX/18220 - Acquire/Acquire.webp",
         "sscPath": "./Songs/21-PHOENIX/18220 - Acquire/Acquire.ssc"
     },
     {
@@ -388,7 +388,7 @@
         "songIndex": 26,
         "name": "26 Beethoven Virus",
         "songPath": "./Songs/08-1ST~ZERO/26 Beethoven Virus",
-        "banner": "./Songs/08-1ST~ZERO/26 Beethoven Virus/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/26 Beethoven Virus/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/26 Beethoven Virus/Beethoven Virus.ssc"
     },
     {
@@ -396,7 +396,7 @@
         "songIndex": 35,
         "name": "35 Run",
         "songPath": "./Songs/08-1ST~ZERO/35 Run",
-        "banner": "./Songs/08-1ST~ZERO/35 Run/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/35 Run/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/35 Run/Run.ssc"
     },
     {
@@ -404,7 +404,7 @@
         "songIndex": 38,
         "name": "38 D Gang",
         "songPath": "./Songs/08-1ST~ZERO/38 D Gang",
-        "banner": "./Songs/08-1ST~ZERO/38 D Gang/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/38 D Gang/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/38 D Gang/D Gang.ssc"
     },
     {
@@ -412,7 +412,7 @@
         "songIndex": 43,
         "name": "43 Emperor",
         "songPath": "./Songs/08-1ST~ZERO/43 Emperor",
-        "banner": "./Songs/08-1ST~ZERO/43 Emperor/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/43 Emperor/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/43 Emperor/Emperor.ssc"
     },
     {
@@ -420,7 +420,7 @@
         "songIndex": 45,
         "name": "45 Love Is A Danger Zone",
         "songPath": "./Songs/08-1ST~ZERO/45 Love Is A Danger Zone",
-        "banner": "./Songs/08-1ST~ZERO/45 Love Is A Danger Zone/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/45 Love Is A Danger Zone/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/45 Love Is A Danger Zone/Love Is A Danger Zone.ssc"
     },
     {
@@ -428,7 +428,7 @@
         "songIndex": 47,
         "name": "47 Mission Possible",
         "songPath": "./Songs/08-1ST~ZERO/47 Mission Possible",
-        "banner": "./Songs/08-1ST~ZERO/47 Mission Possible/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/47 Mission Possible/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/47 Mission Possible/Mission Possible.ssc"
     },
     {
@@ -436,7 +436,7 @@
         "songIndex": 53,
         "name": "53 Will O The Wisp",
         "songPath": "./Songs/08-1ST~ZERO/53 Will O The Wisp",
-        "banner": "./Songs/08-1ST~ZERO/53 Will O The Wisp/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/53 Will O The Wisp/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/53 Will O The Wisp/Will O The Wisp.ssc"
     },
     {
@@ -444,7 +444,7 @@
         "songIndex": 56,
         "name": "56 We Will Meet Again",
         "songPath": "./Songs/08-1ST~ZERO/56 We Will Meet Again",
-        "banner": "./Songs/08-1ST~ZERO/56 We Will Meet Again/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/56 We Will Meet Again/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/56 We Will Meet Again/We Will Meet Again.ssc"
     },
     {
@@ -452,7 +452,7 @@
         "songIndex": 61,
         "name": "61 Csikos Post",
         "songPath": "./Songs/08-1ST~ZERO/61 Csikos Post",
-        "banner": "./Songs/08-1ST~ZERO/61 Csikos Post/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/61 Csikos Post/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/61 Csikos Post/Csikos Post.ssc"
     },
     {

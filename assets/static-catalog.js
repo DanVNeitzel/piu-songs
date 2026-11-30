@@ -7,7 +7,12 @@
       if (optional && response.status === 404) return null;
       throw new Error(`Não foi possível carregar ${path} (HTTP ${response.status}).`);
     }
-    return response.json();
+    if (response.headers?.get('Content-Type')?.includes('text/html')) {
+      if (optional) return null;
+      throw new Error(`O servidor retornou HTML em vez de JSON para ${path}. Confira o endereço e a configuração do servidor.`);
+    }
+    try { return await response.json(); }
+    catch { throw new Error(`O arquivo ${path} não contém JSON válido. Gere novamente o catálogo.`); }
   }
   function localPath(value) {
     return typeof value === 'string' && /^\.\/Songs\//.test(value) && !value.split('/').includes('..');

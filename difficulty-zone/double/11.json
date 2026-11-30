@@ -500,7 +500,7 @@
         "songIndex": 790,
         "name": "16A7 - The Reverie",
         "songPath": "./Songs/NEW TUNES/16A7 - The Reverie",
-        "banner": "./Songs/NEW TUNES/16A7 - The Reverie/16A7.png",
+        "banner": "./Songs/NEW TUNES/16A7 - The Reverie/16A7.webp",
         "sscPath": "./Songs/NEW TUNES/16A7 - The Reverie/16A7 - The Reverie.ssc"
     },
     {
@@ -508,7 +508,7 @@
         "songIndex": 604,
         "name": "1701 - Festival of Death Moon",
         "songPath": "./Songs/21-PHOENIX/1701 - Festival of Death Moon",
-        "banner": "./Songs/21-PHOENIX/1701 - Festival of Death Moon/1701.png",
+        "banner": "./Songs/21-PHOENIX/1701 - Festival of Death Moon/1701.webp",
         "sscPath": "./Songs/21-PHOENIX/1701 - Festival of Death Moon/1701 - Festival of Death Moon.ssc"
     },
     {
@@ -524,7 +524,7 @@
         "songIndex": 625,
         "name": "18010 - Showdown",
         "songPath": "./Songs/21-PHOENIX/18010 - Showdown",
-        "banner": "./Songs/21-PHOENIX/18010 - Showdown/Showdown.png",
+        "banner": "./Songs/21-PHOENIX/18010 - Showdown/Showdown.webp",
         "sscPath": "./Songs/21-PHOENIX/18010 - Showdown/Showdown.ssc"
     },
     {
@@ -532,7 +532,7 @@
         "songIndex": 632,
         "name": "18033 - Flavor Step!",
         "songPath": "./Songs/21-PHOENIX/18033 - Flavor Step!",
-        "banner": "./Songs/21-PHOENIX/18033 - Flavor Step!/Flavor Step!.png",
+        "banner": "./Songs/21-PHOENIX/18033 - Flavor Step!/Flavor Step!.webp",
         "sscPath": "./Songs/21-PHOENIX/18033 - Flavor Step!/Flavor Step!.ssc"
     },
     {
@@ -540,7 +540,7 @@
         "songIndex": 634,
         "name": "18033.5 - Lucid Dream",
         "songPath": "./Songs/21-PHOENIX/18033.5 - Lucid Dream",
-        "banner": "./Songs/21-PHOENIX/18033.5 - Lucid Dream/Lucid Dream.png",
+        "banner": "./Songs/21-PHOENIX/18033.5 - Lucid Dream/Lucid Dream.webp",
         "sscPath": "./Songs/21-PHOENIX/18033.5 - Lucid Dream/Lucid Dream.ssc"
     },
     {
@@ -548,7 +548,7 @@
         "songIndex": 642,
         "name": "18039 - Solfeggietto",
         "songPath": "./Songs/21-PHOENIX/18039 - Solfeggietto",
-        "banner": "./Songs/21-PHOENIX/18039 - Solfeggietto/16A8.png",
+        "banner": "./Songs/21-PHOENIX/18039 - Solfeggietto/16A8.webp",
         "sscPath": "./Songs/21-PHOENIX/18039 - Solfeggietto/16A8 - Solfeggietto.ssc"
     },
     {
@@ -556,7 +556,7 @@
         "songIndex": 644,
         "name": "18041 - Little Munchkin",
         "songPath": "./Songs/21-PHOENIX/18041 - Little Munchkin",
-        "banner": "./Songs/21-PHOENIX/18041 - Little Munchkin/16B0.png",
+        "banner": "./Songs/21-PHOENIX/18041 - Little Munchkin/16B0.webp",
         "sscPath": "./Songs/21-PHOENIX/18041 - Little Munchkin/16B0 - Little Munchkin.ssc"
     },
     {
@@ -564,7 +564,7 @@
         "songIndex": 665,
         "name": "18055 - Sudden Appearance Image",
         "songPath": "./Songs/21-PHOENIX/18055 - Sudden Appearance Image",
-        "banner": "./Songs/21-PHOENIX/18055 - Sudden Appearance Image/Sudden Appearance Image.png",
+        "banner": "./Songs/21-PHOENIX/18055 - Sudden Appearance Image/Sudden Appearance Image.webp",
         "sscPath": "./Songs/21-PHOENIX/18055 - Sudden Appearance Image/Sudden Appearance Image.ssc"
     },
     {
@@ -572,7 +572,7 @@
         "songIndex": 668,
         "name": "18065 - Uh-Heung",
         "songPath": "./Songs/21-PHOENIX/18065 - Uh-Heung",
-        "banner": "./Songs/21-PHOENIX/18065 - Uh-Heung/Uh-Heung.png",
+        "banner": "./Songs/21-PHOENIX/18065 - Uh-Heung/Uh-Heung.webp",
         "sscPath": "./Songs/21-PHOENIX/18065 - Uh-Heung/Uh-Heung.ssc"
     },
     {
@@ -580,7 +580,7 @@
         "songIndex": 679,
         "name": "18125 - After LIKE",
         "songPath": "./Songs/21-PHOENIX/18125 - After LIKE",
-        "banner": "./Songs/21-PHOENIX/18125 - After LIKE/After LIKE.png",
+        "banner": "./Songs/21-PHOENIX/18125 - After LIKE/After LIKE.webp",
         "sscPath": "./Songs/21-PHOENIX/18125 - After LIKE/After LIKE.ssc"
     },
     {
@@ -588,7 +588,7 @@
         "songIndex": 688,
         "name": "18140 - Airplane",
         "songPath": "./Songs/21-PHOENIX/18140 - Airplane",
-        "banner": "./Songs/21-PHOENIX/18140 - Airplane/Airplane.png",
+        "banner": "./Songs/21-PHOENIX/18140 - Airplane/Airplane.webp",
         "sscPath": "./Songs/21-PHOENIX/18140 - Airplane/Airplane.ssc"
     },
     {
@@ -596,7 +596,7 @@
         "songIndex": 693,
         "name": "18210 - Energy Synergy Matrix",
         "songPath": "./Songs/21-PHOENIX/18210 - Energy Synergy Matrix",
-        "banner": "./Songs/21-PHOENIX/18210 - Energy Synergy Matrix/Energy Synergy Matrix.png",
+        "banner": "./Songs/21-PHOENIX/18210 - Energy Synergy Matrix/Energy Synergy Matrix.webp",
         "sscPath": "./Songs/21-PHOENIX/18210 - Energy Synergy Matrix/Energy Synergy Matrix.ssc"
     },
     {
@@ -604,7 +604,7 @@
         "songIndex": 694,
         "name": "18215 - MilK",
         "songPath": "./Songs/21-PHOENIX/18215 - MilK",
-        "banner": "./Songs/21-PHOENIX/18215 - MilK/MilK.png",
+        "banner": "./Songs/21-PHOENIX/18215 - MilK/MilK.webp",
         "sscPath": "./Songs/21-PHOENIX/18215 - MilK/MilK.ssc"
     },
     {
@@ -612,7 +612,7 @@
         "songIndex": 697,
         "name": "18230 - Altale",
         "songPath": "./Songs/21-PHOENIX/18230 - Altale",
-        "banner": "./Songs/21-PHOENIX/18230 - Altale/Altale.png",
+        "banner": "./Songs/21-PHOENIX/18230 - Altale/Altale.webp",
         "sscPath": "./Songs/21-PHOENIX/18230 - Altale/Altale.ssc"
     },
     {
@@ -620,7 +620,7 @@
         "songIndex": 714,
         "name": "18242.3 - Big Daddy",
         "songPath": "./Songs/21-PHOENIX/18242.3 - Big Daddy",
-        "banner": "./Songs/21-PHOENIX/18242.3 - Big Daddy/Big Daddy.png",
+        "banner": "./Songs/21-PHOENIX/18242.3 - Big Daddy/Big Daddy.webp",
         "sscPath": "./Songs/21-PHOENIX/18242.3 - Big Daddy/Big Daddy.ssc"
     },
     {
@@ -628,7 +628,7 @@
         "songIndex": 19,
         "name": "19 Chicken Wing",
         "songPath": "./Songs/08-1ST~ZERO/19 Chicken Wing",
-        "banner": "./Songs/08-1ST~ZERO/19 Chicken Wing/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/19 Chicken Wing/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/19 Chicken Wing/Chiken Wing.ssc"
     },
     {
@@ -636,7 +636,7 @@
         "songIndex": 771,
         "name": "19105 - NEMONEMO",
         "songPath": "./Songs/22-PHOENIX 2/19105 - NEMONEMO",
-        "banner": "./Songs/22-PHOENIX 2/19105 - NEMONEMO/NEMONEMO_B.png",
+        "banner": "./Songs/22-PHOENIX 2/19105 - NEMONEMO/NEMONEMO_B.webp",
         "sscPath": "./Songs/22-PHOENIX 2/19105 - NEMONEMO/19105 - NEMONEMO.ssc"
     },
     {
@@ -644,7 +644,7 @@
         "songIndex": 776,
         "name": "19140 - DIE ANOTHER DAY",
         "songPath": "./Songs/22-PHOENIX 2/19140 - DIE ANOTHER DAY",
-        "banner": "./Songs/22-PHOENIX 2/19140 - DIE ANOTHER DAY/DIE ANOTHER DAY_B.png",
+        "banner": "./Songs/22-PHOENIX 2/19140 - DIE ANOTHER DAY/DIE ANOTHER DAY_B.webp",
         "sscPath": "./Songs/22-PHOENIX 2/19140 - DIE ANOTHER DAY/DIE ANOTHER DAY.ssc"
     },
     {
@@ -652,7 +652,7 @@
         "songIndex": 779,
         "name": "19249 - Can I friend you on Bassbook lol",
         "songPath": "./Songs/22-PHOENIX 2/19249 - Can I friend you on Bassbook lol",
-        "banner": "./Songs/22-PHOENIX 2/19249 - Can I friend you on Bassbook lol/Can I friend you on Bassbook lol_B.png",
+        "banner": "./Songs/22-PHOENIX 2/19249 - Can I friend you on Bassbook lol/Can I friend you on Bassbook lol_B.webp",
         "sscPath": "./Songs/22-PHOENIX 2/19249 - Can I friend you on Bassbook lol/Can I friend you on Bassbook lol.ssc"
     },
     {
@@ -660,7 +660,7 @@
         "songIndex": 20,
         "name": "20 Final Audition Episode 1",
         "songPath": "./Songs/08-1ST~ZERO/20 Final Audition Episode 1",
-        "banner": "./Songs/08-1ST~ZERO/20 Final Audition Episode 1/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/20 Final Audition Episode 1/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/20 Final Audition Episode 1/Final Audition Episode 1.ssc"
     },
     {
@@ -668,7 +668,7 @@
         "songIndex": 37,
         "name": "37 Bee",
         "songPath": "./Songs/08-1ST~ZERO/37 Bee",
-        "banner": "./Songs/08-1ST~ZERO/37 Bee/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/37 Bee/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/37 Bee/Bee.ssc"
     },
     {
@@ -676,7 +676,7 @@
         "songIndex": 42,
         "name": "42 Dr M",
         "songPath": "./Songs/08-1ST~ZERO/42 Dr M",
-        "banner": "./Songs/08-1ST~ZERO/42 Dr M/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/42 Dr M/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/42 Dr M/Dr M.ssc"
     },
     {
@@ -684,7 +684,7 @@
         "songIndex": 52,
         "name": "52 Winter",
         "songPath": "./Songs/08-1ST~ZERO/52 Winter",
-        "banner": "./Songs/08-1ST~ZERO/52 Winter/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/52 Winter/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/52 Winter/Winter.ssc"
     },
     {
@@ -692,7 +692,7 @@
         "songIndex": 897,
         "name": "Can I friend you on Bassbook lol - Camellia & Nanahira",
         "songPath": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira",
-        "banner": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira/TITLE.png",
+        "banner": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira/TITLE.webp",
         "sscPath": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira/Single Lv.22.ssc"
     },
     {
@@ -700,7 +700,7 @@
         "songIndex": 898,
         "name": "Chess and Chase - litmus ft. CielA",
         "songPath": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA",
-        "banner": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA/TITLE.png",
+        "banner": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA/TITLE.webp",
         "sscPath": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA/Single Lv.20.ssc"
     },
     {
@@ -708,7 +708,7 @@
         "songIndex": 903,
         "name": "Ercitite - Doin x neur6sia",
         "songPath": "./Songs/RISE MIX/Ercitite - Doin x neur6sia",
-        "banner": "./Songs/RISE MIX/Ercitite - Doin x neur6sia/TITLE.png",
+        "banner": "./Songs/RISE MIX/Ercitite - Doin x neur6sia/TITLE.webp",
         "sscPath": "./Songs/RISE MIX/Ercitite - Doin x neur6sia/Single Lv.21.ssc"
     },
     {

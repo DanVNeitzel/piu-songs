@@ -260,7 +260,7 @@
         "songIndex": 13,
         "name": "14 We Are",
         "songPath": "./Songs/08-1ST~ZERO/14 We Are",
-        "banner": "./Songs/08-1ST~ZERO/14 We Are/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/14 We Are/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/14 We Are/We Are.ssc"
     },
     {
@@ -380,7 +380,7 @@
         "songIndex": 622,
         "name": "18000 - VECTOR",
         "songPath": "./Songs/21-PHOENIX/18000 - VECTOR",
-        "banner": "./Songs/21-PHOENIX/18000 - VECTOR/VECTOR.png",
+        "banner": "./Songs/21-PHOENIX/18000 - VECTOR/VECTOR.webp",
         "sscPath": "./Songs/21-PHOENIX/18000 - VECTOR/VECTOR.ssc"
     },
     {
@@ -388,7 +388,7 @@
         "songIndex": 647,
         "name": "18044 - Yo! Say!! Fairy!!!",
         "songPath": "./Songs/21-PHOENIX/18044 - Yo! Say!! Fairy!!!",
-        "banner": "./Songs/21-PHOENIX/18044 - Yo! Say!! Fairy!!!/16B3.png",
+        "banner": "./Songs/21-PHOENIX/18044 - Yo! Say!! Fairy!!!/16B3.webp",
         "sscPath": "./Songs/21-PHOENIX/18044 - Yo! Say!! Fairy!!!/16B3 - Yo! Say!! Fairy!!!.ssc"
     },
     {
@@ -396,7 +396,7 @@
         "songIndex": 650,
         "name": "18044.5 - Bluish Rose",
         "songPath": "./Songs/21-PHOENIX/18044.5 - Bluish Rose",
-        "banner": "./Songs/21-PHOENIX/18044.5 - Bluish Rose/Bluish Rose.png",
+        "banner": "./Songs/21-PHOENIX/18044.5 - Bluish Rose/Bluish Rose.webp",
         "sscPath": "./Songs/21-PHOENIX/18044.5 - Bluish Rose/Bluish Rose.ssc"
     },
     {
@@ -404,7 +404,7 @@
         "songIndex": 677,
         "name": "18115 - Alone",
         "songPath": "./Songs/21-PHOENIX/18115 - Alone",
-        "banner": "./Songs/21-PHOENIX/18115 - Alone/Alone.png",
+        "banner": "./Songs/21-PHOENIX/18115 - Alone/Alone.webp",
         "sscPath": "./Songs/21-PHOENIX/18115 - Alone/Alone.ssc"
     },
     {
@@ -412,7 +412,7 @@
         "songIndex": 686,
         "name": "18133 - PANDORA",
         "songPath": "./Songs/21-PHOENIX/18133 - PANDORA",
-        "banner": "./Songs/21-PHOENIX/18133 - PANDORA/PANDORA.png",
+        "banner": "./Songs/21-PHOENIX/18133 - PANDORA/PANDORA.webp",
         "sscPath": "./Songs/21-PHOENIX/18133 - PANDORA/PANDORA.ssc"
     },
     {
@@ -420,7 +420,7 @@
         "songIndex": 697,
         "name": "18230 - Altale",
         "songPath": "./Songs/21-PHOENIX/18230 - Altale",
-        "banner": "./Songs/21-PHOENIX/18230 - Altale/Altale.png",
+        "banner": "./Songs/21-PHOENIX/18230 - Altale/Altale.webp",
         "sscPath": "./Songs/21-PHOENIX/18230 - Altale/Altale.ssc"
     },
     {
@@ -428,7 +428,7 @@
         "songIndex": 18,
         "name": "19 Another Truth",
         "songPath": "./Songs/08-1ST~ZERO/19 Another Truth",
-        "banner": "./Songs/08-1ST~ZERO/19 Another Truth/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/19 Another Truth/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/19 Another Truth/Another Truth.ssc"
     },
     {
@@ -436,7 +436,7 @@
         "songIndex": 775,
         "name": "19135 - CALL ME BACK",
         "songPath": "./Songs/22-PHOENIX 2/19135 - CALL ME BACK",
-        "banner": "./Songs/22-PHOENIX 2/19135 - CALL ME BACK/CALL ME BACK_B.png",
+        "banner": "./Songs/22-PHOENIX 2/19135 - CALL ME BACK/CALL ME BACK_B.webp",
         "sscPath": "./Songs/22-PHOENIX 2/19135 - CALL ME BACK/CALL ME BACK.ssc"
     },
     {
@@ -444,7 +444,7 @@
         "songIndex": 33,
         "name": "33 Mistake",
         "songPath": "./Songs/08-1ST~ZERO/33 Mistake",
-        "banner": "./Songs/08-1ST~ZERO/33 Mistake/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/33 Mistake/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/33 Mistake/Mistake.ssc"
     },
     {
@@ -452,7 +452,7 @@
         "songIndex": 34,
         "name": "34 Slam",
         "songPath": "./Songs/08-1ST~ZERO/34 Slam",
-        "banner": "./Songs/08-1ST~ZERO/34 Slam/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/34 Slam/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/34 Slam/Slam.ssc"
     },
     {
@@ -460,7 +460,7 @@
         "songIndex": 36,
         "name": "36 Run To You",
         "songPath": "./Songs/08-1ST~ZERO/36 Run To You",
-        "banner": "./Songs/08-1ST~ZERO/36 Run To You/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/36 Run To You/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/36 Run To You/Run To You.ssc"
     },
     {
@@ -468,7 +468,7 @@
         "songIndex": 41,
         "name": "41 Come To Me",
         "songPath": "./Songs/08-1ST~ZERO/41 Come To Me",
-        "banner": "./Songs/08-1ST~ZERO/41 Come To Me/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/41 Come To Me/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/41 Come To Me/Come To Me.ssc"
     },
     {
@@ -476,7 +476,7 @@
         "songIndex": 45,
         "name": "45 Love Is A Danger Zone",
         "songPath": "./Songs/08-1ST~ZERO/45 Love Is A Danger Zone",
-        "banner": "./Songs/08-1ST~ZERO/45 Love Is A Danger Zone/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/45 Love Is A Danger Zone/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/45 Love Is A Danger Zone/Love Is A Danger Zone.ssc"
     },
     {
@@ -484,7 +484,7 @@
         "songIndex": 46,
         "name": "46 Maria",
         "songPath": "./Songs/08-1ST~ZERO/46 Maria",
-        "banner": "./Songs/08-1ST~ZERO/46 Maria/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/46 Maria/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/46 Maria/Maria.ssc"
     },
     {
@@ -492,7 +492,7 @@
         "songIndex": 48,
         "name": "48 My Way",
         "songPath": "./Songs/08-1ST~ZERO/48 My Way",
-        "banner": "./Songs/08-1ST~ZERO/48 My Way/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/48 My Way/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/48 My Way/My Way.ssc"
     },
     {
@@ -500,7 +500,7 @@
         "songIndex": 49,
         "name": "49 Point Break",
         "songPath": "./Songs/08-1ST~ZERO/49 Point Break",
-        "banner": "./Songs/08-1ST~ZERO/49 Point Break/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/49 Point Break/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/49 Point Break/Point Break.ssc"
     },
     {
@@ -508,7 +508,7 @@
         "songIndex": 50,
         "name": "50 Street Show Down",
         "songPath": "./Songs/08-1ST~ZERO/50 Street Show Down",
-        "banner": "./Songs/08-1ST~ZERO/50 Street Show Down/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/50 Street Show Down/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/50 Street Show Down/Street Show Down.ssc"
     },
     {
@@ -516,7 +516,7 @@
         "songIndex": 54,
         "name": "54 Till The End Of Time",
         "songPath": "./Songs/08-1ST~ZERO/54 Till The End Of Time",
-        "banner": "./Songs/08-1ST~ZERO/54 Till The End Of Time/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/54 Till The End Of Time/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/54 Till The End Of Time/Till The End Of Time.ssc"
     },
     {
@@ -524,7 +524,7 @@
         "songIndex": 59,
         "name": "59 Dance With Me",
         "songPath": "./Songs/08-1ST~ZERO/59 Dance With Me",
-        "banner": "./Songs/08-1ST~ZERO/59 Dance With Me/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/59 Dance With Me/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/59 Dance With Me/Dance With Me.ssc"
     },
     {

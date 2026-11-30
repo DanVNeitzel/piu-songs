@@ -92,7 +92,7 @@
         "songIndex": 789,
         "name": "16A6 - Repentance",
         "songPath": "./Songs/NEW TUNES/16A6 - Repentance",
-        "banner": "./Songs/NEW TUNES/16A6 - Repentance/16A6.png",
+        "banner": "./Songs/NEW TUNES/16A6 - Repentance/16A6.webp",
         "sscPath": "./Songs/NEW TUNES/16A6 - Repentance/16A6 - Repentance.ssc"
     },
     {
@@ -116,7 +116,7 @@
         "songIndex": 816,
         "name": "1718 - Kokugen Kairou Labyrinth",
         "songPath": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth",
-        "banner": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth/1718.png",
+        "banner": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth/1718.webp",
         "sscPath": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth/1718 - Kokugen Kairou Labyrinth.ssc"
     },
     {
@@ -124,7 +124,7 @@
         "songIndex": 612,
         "name": "1722 - Fracture Temporelle",
         "songPath": "./Songs/21-PHOENIX/1722 - Fracture Temporelle",
-        "banner": "./Songs/21-PHOENIX/1722 - Fracture Temporelle/1722.png",
+        "banner": "./Songs/21-PHOENIX/1722 - Fracture Temporelle/1722.webp",
         "sscPath": "./Songs/21-PHOENIX/1722 - Fracture Temporelle/1722 - Fracture Temporelle.ssc"
     },
     {
@@ -132,7 +132,7 @@
         "songIndex": 613,
         "name": "1723 - Catastrophe",
         "songPath": "./Songs/21-PHOENIX/1723 - Catastrophe",
-        "banner": "./Songs/21-PHOENIX/1723 - Catastrophe/1723.png",
+        "banner": "./Songs/21-PHOENIX/1723 - Catastrophe/1723.webp",
         "sscPath": "./Songs/21-PHOENIX/1723 - Catastrophe/1723 - Catastrophe.ssc"
     },
     {
@@ -140,7 +140,7 @@
         "songIndex": 620,
         "name": "1744 - Ultimate Eyes",
         "songPath": "./Songs/21-PHOENIX/1744 - Ultimate Eyes",
-        "banner": "./Songs/21-PHOENIX/1744 - Ultimate Eyes/1744.png",
+        "banner": "./Songs/21-PHOENIX/1744 - Ultimate Eyes/1744.webp",
         "sscPath": "./Songs/21-PHOENIX/1744 - Ultimate Eyes/1744 - Ultimate Eyes.ssc"
     },
     {
@@ -148,7 +148,7 @@
         "songIndex": 630,
         "name": "18027 - Ghroth",
         "songPath": "./Songs/21-PHOENIX/18027 - Ghroth",
-        "banner": "./Songs/21-PHOENIX/18027 - Ghroth/Ghroth.png",
+        "banner": "./Songs/21-PHOENIX/18027 - Ghroth/Ghroth.webp",
         "sscPath": "./Songs/21-PHOENIX/18027 - Ghroth/Ghroth.ssc"
     },
     {
@@ -156,7 +156,7 @@
         "songIndex": 633,
         "name": "18033.2 - Dead End",
         "songPath": "./Songs/21-PHOENIX/18033.2 - Dead End",
-        "banner": "./Songs/21-PHOENIX/18033.2 - Dead End/Dead End.png",
+        "banner": "./Songs/21-PHOENIX/18033.2 - Dead End/Dead End.webp",
         "sscPath": "./Songs/21-PHOENIX/18033.2 - Dead End/Dead End.ssc"
     },
     {
@@ -164,7 +164,7 @@
         "songIndex": 635,
         "name": "18034 - See",
         "songPath": "./Songs/21-PHOENIX/18034 - See",
-        "banner": "./Songs/21-PHOENIX/18034 - See/See.png",
+        "banner": "./Songs/21-PHOENIX/18034 - See/See.webp",
         "sscPath": "./Songs/21-PHOENIX/18034 - See/See.ssc"
     },
     {
@@ -172,7 +172,7 @@
         "songIndex": 643,
         "name": "18040 - MURDOCH",
         "songPath": "./Songs/21-PHOENIX/18040 - MURDOCH",
-        "banner": "./Songs/21-PHOENIX/18040 - MURDOCH/16A9.png",
+        "banner": "./Songs/21-PHOENIX/18040 - MURDOCH/16A9.webp",
         "sscPath": "./Songs/21-PHOENIX/18040 - MURDOCH/16A9 - MURDOCH.ssc"
     },
     {
@@ -180,7 +180,7 @@
         "songIndex": 652,
         "name": "18046 - PRiMA MATERiA",
         "songPath": "./Songs/21-PHOENIX/18046 - PRiMA MATERiA",
-        "banner": "./Songs/21-PHOENIX/18046 - PRiMA MATERiA/PRiMA MATERiA.png",
+        "banner": "./Songs/21-PHOENIX/18046 - PRiMA MATERiA/PRiMA MATERiA.webp",
         "sscPath": "./Songs/21-PHOENIX/18046 - PRiMA MATERiA/PRiMA MATERiA.ssc"
     },
     {
@@ -188,7 +188,7 @@
         "songIndex": 654,
         "name": "18047 - Neo Catharsis",
         "songPath": "./Songs/21-PHOENIX/18047 - Neo Catharsis",
-        "banner": "./Songs/21-PHOENIX/18047 - Neo Catharsis/Neo Catharsis.png",
+        "banner": "./Songs/21-PHOENIX/18047 - Neo Catharsis/Neo Catharsis.webp",
         "sscPath": "./Songs/21-PHOENIX/18047 - Neo Catharsis/Neo Catharsis.ssc"
     },
     {
@@ -196,7 +196,7 @@
         "songIndex": 655,
         "name": "18048 - Appassionata",
         "songPath": "./Songs/21-PHOENIX/18048 - Appassionata",
-        "banner": "./Songs/21-PHOENIX/18048 - Appassionata/Appassionata.png",
+        "banner": "./Songs/21-PHOENIX/18048 - Appassionata/Appassionata.webp",
         "sscPath": "./Songs/21-PHOENIX/18048 - Appassionata/Appassionata.ssc"
     },
     {
@@ -204,7 +204,7 @@
         "songIndex": 656,
         "name": "18048.5 - Super Akuma Emperor",
         "songPath": "./Songs/21-PHOENIX/18048.5 - Super Akuma Emperor",
-        "banner": "./Songs/21-PHOENIX/18048.5 - Super Akuma Emperor/Super Akuma Emperor.png",
+        "banner": "./Songs/21-PHOENIX/18048.5 - Super Akuma Emperor/Super Akuma Emperor.webp",
         "sscPath": "./Songs/21-PHOENIX/18048.5 - Super Akuma Emperor/Super Akuma Emperor.ssc"
     },
     {
@@ -212,7 +212,7 @@
         "songIndex": 659,
         "name": "18049.5 - MEGAHEARTZ",
         "songPath": "./Songs/21-PHOENIX/18049.5 - MEGAHEARTZ",
-        "banner": "./Songs/21-PHOENIX/18049.5 - MEGAHEARTZ/MEGAHEARTZ.png",
+        "banner": "./Songs/21-PHOENIX/18049.5 - MEGAHEARTZ/MEGAHEARTZ.webp",
         "sscPath": "./Songs/21-PHOENIX/18049.5 - MEGAHEARTZ/MEGAHEARTZ.ssc"
     },
     {
@@ -220,7 +220,7 @@
         "songIndex": 662,
         "name": "18050 - CHAOS AGAIN",
         "songPath": "./Songs/21-PHOENIX/18050 - CHAOS AGAIN",
-        "banner": "./Songs/21-PHOENIX/18050 - CHAOS AGAIN/CHAOS AGAIN.png",
+        "banner": "./Songs/21-PHOENIX/18050 - CHAOS AGAIN/CHAOS AGAIN.webp",
         "sscPath": "./Songs/21-PHOENIX/18050 - CHAOS AGAIN/CHAOS AGAIN.ssc"
     },
     {
@@ -228,7 +228,7 @@
         "songIndex": 668,
         "name": "18065 - Uh-Heung",
         "songPath": "./Songs/21-PHOENIX/18065 - Uh-Heung",
-        "banner": "./Songs/21-PHOENIX/18065 - Uh-Heung/Uh-Heung.png",
+        "banner": "./Songs/21-PHOENIX/18065 - Uh-Heung/Uh-Heung.webp",
         "sscPath": "./Songs/21-PHOENIX/18065 - Uh-Heung/Uh-Heung.ssc"
     },
     {
@@ -236,7 +236,7 @@
         "songIndex": 683,
         "name": "18129 - WHISPER",
         "songPath": "./Songs/21-PHOENIX/18129 - WHISPER",
-        "banner": "./Songs/21-PHOENIX/18129 - WHISPER/WHISPER.png",
+        "banner": "./Songs/21-PHOENIX/18129 - WHISPER/WHISPER.webp",
         "sscPath": "./Songs/21-PHOENIX/18129 - WHISPER/WHISPER.ssc"
     },
     {
@@ -244,7 +244,7 @@
         "songIndex": 691,
         "name": "18200 - GOODTEK",
         "songPath": "./Songs/21-PHOENIX/18200 - GOODTEK",
-        "banner": "./Songs/21-PHOENIX/18200 - GOODTEK/GOODTEK.png",
+        "banner": "./Songs/21-PHOENIX/18200 - GOODTEK/GOODTEK.webp",
         "sscPath": "./Songs/21-PHOENIX/18200 - GOODTEK/GOODTEK.ssc"
     },
     {
@@ -252,7 +252,7 @@
         "songIndex": 698,
         "name": "18233 - iRELLiA",
         "songPath": "./Songs/21-PHOENIX/18233 - iRELLiA",
-        "banner": "./Songs/21-PHOENIX/18233 - iRELLiA/iRELLiA.png",
+        "banner": "./Songs/21-PHOENIX/18233 - iRELLiA/iRELLiA.webp",
         "sscPath": "./Songs/21-PHOENIX/18233 - iRELLiA/iRELLiA.ssc"
     },
     {
@@ -260,7 +260,7 @@
         "songIndex": 703,
         "name": "18238 - PUPA",
         "songPath": "./Songs/21-PHOENIX/18238 - PUPA",
-        "banner": "./Songs/21-PHOENIX/18238 - PUPA/PUPA.png",
+        "banner": "./Songs/21-PHOENIX/18238 - PUPA/PUPA.webp",
         "sscPath": "./Songs/21-PHOENIX/18238 - PUPA/PUPA.ssc"
     },
     {
@@ -268,7 +268,7 @@
         "songIndex": 707,
         "name": "18238.7.1 - this game does not exist",
         "songPath": "./Songs/21-PHOENIX/18238.7.1 - this game does not exist",
-        "banner": "./Songs/21-PHOENIX/18238.7.1 - this game does not exist/this game does not exist.png",
+        "banner": "./Songs/21-PHOENIX/18238.7.1 - this game does not exist/this game does not exist.webp",
         "sscPath": "./Songs/21-PHOENIX/18238.7.1 - this game does not exist/this game does not exist.ssc"
     },
     {
@@ -276,7 +276,7 @@
         "songIndex": 711,
         "name": "18239 - Aragami",
         "songPath": "./Songs/21-PHOENIX/18239 - Aragami",
-        "banner": "./Songs/21-PHOENIX/18239 - Aragami/Aragami.png",
+        "banner": "./Songs/21-PHOENIX/18239 - Aragami/Aragami.webp",
         "sscPath": "./Songs/21-PHOENIX/18239 - Aragami/Aragami.ssc"
     },
     {
@@ -284,7 +284,7 @@
         "songIndex": 713,
         "name": "18242 - Destr0yer",
         "songPath": "./Songs/21-PHOENIX/18242 - Destr0yer",
-        "banner": "./Songs/21-PHOENIX/18242 - Destr0yer/Destr0yer.png",
+        "banner": "./Songs/21-PHOENIX/18242 - Destr0yer/Destr0yer.webp",
         "sscPath": "./Songs/21-PHOENIX/18242 - Destr0yer/Destr0yer.ssc"
     },
     {
@@ -292,7 +292,7 @@
         "songIndex": 724,
         "name": "18244 - TRICKL4SH 220",
         "songPath": "./Songs/21-PHOENIX/18244 - TRICKL4SH 220",
-        "banner": "./Songs/21-PHOENIX/18244 - TRICKL4SH 220/TRICKL4SH 220.png",
+        "banner": "./Songs/21-PHOENIX/18244 - TRICKL4SH 220/TRICKL4SH 220.webp",
         "sscPath": "./Songs/21-PHOENIX/18244 - TRICKL4SH 220/TRICKL4SH 220.ssc"
     },
     {
@@ -300,7 +300,7 @@
         "songIndex": 726,
         "name": "18244.5 - Extreme Music School 2nd period feat. Nanahira",
         "songPath": "./Songs/21-PHOENIX/18244.5 - Extreme Music School 2nd period feat. Nanahira",
-        "banner": "./Songs/21-PHOENIX/18244.5 - Extreme Music School 2nd period feat. Nanahira/Extreme Music School 2nd period feat. Nanahira.png",
+        "banner": "./Songs/21-PHOENIX/18244.5 - Extreme Music School 2nd period feat. Nanahira/Extreme Music School 2nd period feat. Nanahira.webp",
         "sscPath": "./Songs/21-PHOENIX/18244.5 - Extreme Music School 2nd period feat. Nanahira/Extreme Music School 2nd period feat. Nanahira.ssc"
     },
     {
@@ -308,7 +308,7 @@
         "songIndex": 732,
         "name": "18A10 - Hercules",
         "songPath": "./Songs/21-PHOENIX/18A10 - Hercules",
-        "banner": "./Songs/21-PHOENIX/18A10 - Hercules/Hercules.png",
+        "banner": "./Songs/21-PHOENIX/18A10 - Hercules/Hercules.webp",
         "sscPath": "./Songs/21-PHOENIX/18A10 - Hercules/Hercules.ssc"
     },
     {
@@ -316,7 +316,7 @@
         "songIndex": 737,
         "name": "18A60 - Murdoch vs Otada",
         "songPath": "./Songs/21-PHOENIX/18A60 - Murdoch vs Otada",
-        "banner": "./Songs/21-PHOENIX/18A60 - Murdoch vs Otada/Murdoch vs Otada.png",
+        "banner": "./Songs/21-PHOENIX/18A60 - Murdoch vs Otada/Murdoch vs Otada.webp",
         "sscPath": "./Songs/21-PHOENIX/18A60 - Murdoch vs Otada/Murdoch vs Otada.ssc"
     },
     {
@@ -324,7 +324,7 @@
         "songIndex": 740,
         "name": "18A90 - Crimson hood",
         "songPath": "./Songs/21-PHOENIX/18A90 - Crimson hood",
-        "banner": "./Songs/21-PHOENIX/18A90 - Crimson hood/Crimson hood.png",
+        "banner": "./Songs/21-PHOENIX/18A90 - Crimson hood/Crimson hood.webp",
         "sscPath": "./Songs/21-PHOENIX/18A90 - Crimson hood/Crimson hood.ssc"
     },
     {
@@ -332,7 +332,7 @@
         "songIndex": 741,
         "name": "18A99 - Doppelganger",
         "songPath": "./Songs/21-PHOENIX/18A99 - Doppelganger",
-        "banner": "./Songs/21-PHOENIX/18A99 - Doppelganger/Doppelganger.png",
+        "banner": "./Songs/21-PHOENIX/18A99 - Doppelganger/Doppelganger.webp",
         "sscPath": "./Songs/21-PHOENIX/18A99 - Doppelganger/Doppelganger.ssc"
     },
     {
@@ -340,7 +340,7 @@
         "songIndex": 755,
         "name": "18F83 - [Short Cut] Solve My Hurt",
         "songPath": "./Songs/21-PHOENIX/18F83 - [Short Cut] Solve My Hurt",
-        "banner": "./Songs/21-PHOENIX/18F83 - [Short Cut] Solve My Hurt/[Short Cut] Solve My Hurt.png",
+        "banner": "./Songs/21-PHOENIX/18F83 - [Short Cut] Solve My Hurt/[Short Cut] Solve My Hurt.webp",
         "sscPath": "./Songs/21-PHOENIX/18F83 - [Short Cut] Solve My Hurt/[Short Cut] Solve My Hurt.ssc"
     },
     {
@@ -348,7 +348,7 @@
         "songIndex": 757,
         "name": "19001 - Enjoy the Show",
         "songPath": "./Songs/22-PHOENIX 2/19001 - Enjoy the Show",
-        "banner": "./Songs/22-PHOENIX 2/19001 - Enjoy the Show/Enjoy The Show_B.png",
+        "banner": "./Songs/22-PHOENIX 2/19001 - Enjoy the Show/Enjoy The Show_B.webp",
         "sscPath": "./Songs/22-PHOENIX 2/19001 - Enjoy the Show/19001 - Enjoy the Show.ssc"
     },
     {
@@ -356,7 +356,7 @@
         "songIndex": 767,
         "name": "19060 - OVERNIGHT FLOWER",
         "songPath": "./Songs/22-PHOENIX 2/19060 - OVERNIGHT FLOWER",
-        "banner": "./Songs/22-PHOENIX 2/19060 - OVERNIGHT FLOWER/OVERNIGHT FLOWER_B.png",
+        "banner": "./Songs/22-PHOENIX 2/19060 - OVERNIGHT FLOWER/OVERNIGHT FLOWER_B.webp",
         "sscPath": "./Songs/22-PHOENIX 2/19060 - OVERNIGHT FLOWER/19060 - OVERNIGHT FLOWER.ssc"
     },
     {
@@ -364,7 +364,7 @@
         "songIndex": 777,
         "name": "19240 - PHYSALIS",
         "songPath": "./Songs/22-PHOENIX 2/19240 - PHYSALIS",
-        "banner": "./Songs/22-PHOENIX 2/19240 - PHYSALIS/PHYSALIS_B.png",
+        "banner": "./Songs/22-PHOENIX 2/19240 - PHYSALIS/PHYSALIS_B.webp",
         "sscPath": "./Songs/22-PHOENIX 2/19240 - PHYSALIS/19240 - PHYSALIS.ssc"
     },
     {
@@ -372,7 +372,7 @@
         "songIndex": 781,
         "name": "19260 - QUATTUORUX",
         "songPath": "./Songs/22-PHOENIX 2/19260 - QUATTUORUX",
-        "banner": "./Songs/22-PHOENIX 2/19260 - QUATTUORUX/QUATTUORUX_B.png",
+        "banner": "./Songs/22-PHOENIX 2/19260 - QUATTUORUX/QUATTUORUX_B.webp",
         "sscPath": "./Songs/22-PHOENIX 2/19260 - QUATTUORUX/19260 - QUATTUORUX.ssc"
     },
     {
@@ -380,7 +380,7 @@
         "songIndex": 900,
         "name": "DROP FRONT!ER - xi",
         "songPath": "./Songs/RISE MIX/DROP FRONT!ER - xi",
-        "banner": "./Songs/RISE MIX/DROP FRONT!ER - xi/TITLE.png",
+        "banner": "./Songs/RISE MIX/DROP FRONT!ER - xi/TITLE.webp",
         "sscPath": "./Songs/RISE MIX/DROP FRONT!ER - xi/Single Lv.24.ssc"
     },
     {
@@ -396,7 +396,7 @@
         "songIndex": 904,
         "name": "Galactic Metronome - Essbee",
         "songPath": "./Songs/RISE MIX/Galactic Metronome - Essbee",
-        "banner": "./Songs/RISE MIX/Galactic Metronome - Essbee/TITLE.png",
+        "banner": "./Songs/RISE MIX/Galactic Metronome - Essbee/TITLE.webp",
         "sscPath": "./Songs/RISE MIX/Galactic Metronome - Essbee/Single Lv24.ssc"
     }
 ]

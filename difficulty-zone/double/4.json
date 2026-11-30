@@ -780,7 +780,7 @@
         "songIndex": 16,
         "name": "17 Funky Tonight",
         "songPath": "./Songs/08-1ST~ZERO/17 Funky Tonight",
-        "banner": "./Songs/08-1ST~ZERO/17 Funky Tonight/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/17 Funky Tonight/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/17 Funky Tonight/Funky Tonight.ssc"
     },
     {
@@ -788,7 +788,7 @@
         "songIndex": 625,
         "name": "18010 - Showdown",
         "songPath": "./Songs/21-PHOENIX/18010 - Showdown",
-        "banner": "./Songs/21-PHOENIX/18010 - Showdown/Showdown.png",
+        "banner": "./Songs/21-PHOENIX/18010 - Showdown/Showdown.webp",
         "sscPath": "./Songs/21-PHOENIX/18010 - Showdown/Showdown.ssc"
     },
     {
@@ -796,7 +796,7 @@
         "songIndex": 654,
         "name": "18047 - Neo Catharsis",
         "songPath": "./Songs/21-PHOENIX/18047 - Neo Catharsis",
-        "banner": "./Songs/21-PHOENIX/18047 - Neo Catharsis/Neo Catharsis.png",
+        "banner": "./Songs/21-PHOENIX/18047 - Neo Catharsis/Neo Catharsis.webp",
         "sscPath": "./Songs/21-PHOENIX/18047 - Neo Catharsis/Neo Catharsis.ssc"
     },
     {
@@ -804,7 +804,7 @@
         "songIndex": 22,
         "name": "22 Pump Jump",
         "songPath": "./Songs/08-1ST~ZERO/22 Pump Jump",
-        "banner": "./Songs/08-1ST~ZERO/22 Pump Jump/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/22 Pump Jump/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/22 Pump Jump/Pump Jump.ssc"
     },
     {
@@ -812,7 +812,7 @@
         "songIndex": 28,
         "name": "28 First Love",
         "songPath": "./Songs/08-1ST~ZERO/28 First Love",
-        "banner": "./Songs/08-1ST~ZERO/28 First Love/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/28 First Love/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/28 First Love/First Love.ssc"
     },
     {
@@ -820,7 +820,7 @@
         "songIndex": 58,
         "name": "58 Set Me Up",
         "songPath": "./Songs/08-1ST~ZERO/58 Set Me Up",
-        "banner": "./Songs/08-1ST~ZERO/58 Set Me Up/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/58 Set Me Up/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/58 Set Me Up/Set Me Up.ssc"
     },
     {
@@ -828,7 +828,7 @@
         "songIndex": 59,
         "name": "59 Dance With Me",
         "songPath": "./Songs/08-1ST~ZERO/59 Dance With Me",
-        "banner": "./Songs/08-1ST~ZERO/59 Dance With Me/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/59 Dance With Me/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/59 Dance With Me/Dance With Me.ssc"
     },
     {
@@ -836,7 +836,7 @@
         "songIndex": 62,
         "name": "62 Empire Of The Sun",
         "songPath": "./Songs/08-1ST~ZERO/62 Empire Of The Sun",
-        "banner": "./Songs/08-1ST~ZERO/62 Empire Of The Sun/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/62 Empire Of The Sun/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/62 Empire Of The Sun/Empire Of The Sun.ssc"
     },
     {

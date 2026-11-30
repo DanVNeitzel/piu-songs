@@ -1,12 +1,66 @@
 'use strict';
+if (typeof location !== 'undefined' && new URLSearchParams(location.search).get('embedded') === '1') document.documentElement.dataset.embedded = 'true';
 let token = '', preview = null, rows = [], page = 0;
 const size = 40;
 const $ = id => document.getElementById(id);
 const staticMode = document.documentElement?.dataset.mode === 'static';
+let activeAudio = null, audioPlayers = [];
+function audioTime(seconds) {
+  if (!Number.isFinite(seconds)) return '0:00';
+  return `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`;
+}
+function createAudioPlayer(container, source, title) {
+  const audio = document.createElement('audio');
+  audio.preload = 'none'; audio.src = source; audio.hidden = true;
+  const player = document.createElement('div'); player.className = 'song-player';
+  player.setAttribute('role', 'group'); player.setAttribute('aria-label', `Ouvir ${title}`);
+  const buttons = document.createElement('div'); buttons.className = 'song-player-buttons';
+  const play = document.createElement('button'), stop = document.createElement('button');
+  play.type = stop.type = 'button'; play.className = 'song-play';
+  stop.textContent = '■ Parar'; stop.setAttribute('aria-label', `Parar ${title} e voltar ao início`);
+  const seek = document.createElement('input'); seek.type = 'range'; seek.min = '0'; seek.max = '0'; seek.step = '.1'; seek.value = '0';
+  seek.setAttribute('aria-label', `Posição da música ${title}`);
+  const time = document.createElement('span'); time.className = 'song-player-time';
+  const feedback = document.createElement('span'); feedback.className = 'song-player-feedback'; feedback.setAttribute('role', 'status');
+  let pending = false, disposed = false, request = 0;
+  function sync() {
+    const playing = pending || !audio.paused;
+    play.textContent = playing ? 'Ⅱ Pausar' : '▶ Play';
+    play.setAttribute('aria-label', `${playing ? 'Pausar' : 'Reproduzir'} ${title}`);
+    play.setAttribute('aria-pressed', String(playing));
+    stop.disabled = !playing && !(audio.currentTime > 0);
+    seek.disabled = !Number.isFinite(audio.duration) || audio.duration <= 0;
+    seek.max = seek.disabled ? '0' : String(audio.duration);
+    seek.value = String(audio.currentTime || 0);
+    time.textContent = `${audioTime(audio.currentTime)} / ${audioTime(audio.duration)}`;
+  }
+  play.onclick = async () => {
+    feedback.textContent = '';
+    if (pending || !audio.paused) { request++; pending = false; audio.pause(); sync(); return; }
+    if (activeAudio && activeAudio !== audio) activeAudio.pause();
+    activeAudio = audio;
+    const current = ++request; pending = true; sync();
+    try { await audio.play(); }
+    catch (error) { if (!disposed && current === request && error.name !== 'AbortError') feedback.textContent = 'Não foi possível tocar. Tente novamente.'; }
+    finally { if (!disposed && current === request) { pending = false; sync(); } }
+  };
+  stop.onclick = () => { request++; pending = false; audio.pause(); audio.currentTime = 0; if (activeAudio === audio) activeAudio = null; feedback.textContent = ''; sync(); };
+  seek.addEventListener('input', () => { if (Number.isFinite(audio.duration)) { audio.currentTime = Math.max(0, Math.min(audio.duration, Number(seek.value))); sync(); } });
+  audio.addEventListener('play', () => { if (activeAudio && activeAudio !== audio) activeAudio.pause(); activeAudio = audio; sync(); });
+  audio.addEventListener('pause', () => { pending = false; request++; sync(); });
+  for (const event of ['timeupdate', 'loadedmetadata', 'durationchange']) audio.addEventListener(event, sync);
+  audio.addEventListener('ended', () => { pending = false; audio.currentTime = 0; if (activeAudio === audio) activeAudio = null; sync(); });
+  audio.addEventListener('error', () => { if (!disposed) { pending = false; feedback.textContent = 'Áudio indisponível. Confira o arquivo.'; sync(); } });
+  buttons.append(play, stop); player.append(buttons, seek, time, feedback); container.className = 'song-audio-cell'; container.append(audio, player); sync();
+  audioPlayers.push(() => { disposed = true; request++; audio.pause(); if (activeAudio === audio) activeAudio = null; audio.removeAttribute('src'); audio.load(); });
+}
 function status(message, error = false) { $('status').textContent = message; $('status').className = error ? 'warning' : 'ok'; }
 async function request(data) {
   const response = await fetch('api_generate_songs.php', data ? { method: 'POST', headers: { 'X-CSRF-Token': token }, body: new URLSearchParams(data) } : { cache: 'no-store' });
-  const result = await response.json();
+  if (response.headers?.get('Content-Type')?.includes('text/html')) throw new Error(`A API retornou HTML (HTTP ${response.status}). Entre no gerenciador no mesmo servidor PHP.`);
+  let result;
+  try { result = await response.json(); }
+  catch { throw new Error(`A API retornou JSON inválido (HTTP ${response.status}). Confira os logs do servidor PHP.`); }
   if (!response.ok || !result.success) throw new Error(result.error || 'Falha ao processar a solicitação.');
   return result;
 }
@@ -50,6 +104,8 @@ function filter() {
 function cell(row, text) { const td = document.createElement('td'); td.textContent = text; row.append(td); return td; }
 function mediaUrl(path) {
   if (typeof path !== 'string' || !/^\.\/Songs\//.test(path) || path.split('/').includes('..')) return null;
+  const optimized = preview?.media_map?.[path] || globalThis.piuMediaMap?.[path];
+  if (typeof optimized === 'string' && /^\.\/optimized\/[a-f0-9]{64}\.(mp3|webp)$/.test(optimized)) path = optimized;
   const encoded = path.split('/').map(part => encodeURIComponent(part)).join('/');
   const base = preview?.media_base_url;
   if (!base) return encoded;
@@ -58,6 +114,8 @@ function mediaUrl(path) {
   return new URL(encoded, url).href;
 }
 function render() {
+  for (const dispose of audioPlayers) dispose();
+  audioPlayers = [];
   $('songs').replaceChildren();
   for (const song of rows.slice(page * size, (page + 1) * size)) {
     const row = document.createElement('tr');
@@ -69,9 +127,7 @@ function render() {
     const audioCell = cell(row, '');
     const source = song.audio.length ? mediaUrl(song.audio[0]) : null;
     if (source) {
-      const audio = document.createElement('audio'); audio.controls = true; audio.preload = 'none';
-      audio.src = source;
-      audio.setAttribute('aria-label', `Ouvir ${song.title}`); audioCell.append(audio);
+      createAudioPlayer(audioCell, source, song.title);
     }
     $('songs').append(row);
   }
@@ -111,6 +167,7 @@ async function loadStatic() {
   $('scan').disabled = true;
   status('Carregando biblioteca…');
   try {
+    await globalThis.piuMediaMapReady;
     const result = await globalThis.piuLoadStaticCatalog();
     update(result);
     status(result.partial ? 'Biblioteca carregada. Alguns índices de dificuldade não estão disponíveis.' : 'Biblioteca pronta para consulta.');

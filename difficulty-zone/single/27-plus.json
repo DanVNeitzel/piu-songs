@@ -20,7 +20,7 @@
         "songIndex": 788,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
-        "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.png",
+        "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
         "sscPath": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5 - Harmagedon.ssc"
     },
     {
@@ -28,7 +28,7 @@
         "songIndex": 785,
         "name": "19290 - FREEDOM DiVE",
         "songPath": "./Songs/22-PHOENIX 2/19290 - FREEDOM DiVE",
-        "banner": "./Songs/22-PHOENIX 2/19290 - FREEDOM DiVE/FREEDOM DiVE_B.png",
+        "banner": "./Songs/22-PHOENIX 2/19290 - FREEDOM DiVE/FREEDOM DiVE_B.webp",
         "sscPath": "./Songs/22-PHOENIX 2/19290 - FREEDOM DiVE/19290 - FREEDOM DiVE.ssc"
     }
 ]

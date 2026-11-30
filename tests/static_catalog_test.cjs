@@ -9,7 +9,9 @@ async function load(responses) {
   const context = vm.createContext({ fetch: async url => {
     calls.push(url); active++; maximum = Math.max(maximum, active);
     await Promise.resolve(); active--;
-    return { ok: Object.hasOwn(responses, url), status: Object.hasOwn(responses, url) ? 200 : 404, json: async () => responses[url] };
+    return { ok: Object.hasOwn(responses, url), status: Object.hasOwn(responses, url) ? 200 : 404,
+      headers: { get: () => responses[url]?.__html ? 'text/html; charset=utf-8' : 'application/json' },
+      json: async () => { if (responses[url]?.__html) throw new SyntaxError('Unexpected token <'); return responses[url]; } };
   } });
   vm.runInContext(loader, context);
   const result = await context.piuLoadStaticCatalog();
@@ -44,6 +46,9 @@ async function load(responses) {
   const minimal = await load({ 'songs.json': tree });
   assert.equal(minimal.result.library.length, 1, 'Missing difficulty index blocked the library');
   assert.equal(minimal.result.partial, true);
+  const htmlFallback = await load({ 'library-public.json': {__html:true}, 'songs.json': tree });
+  assert.equal(htmlFallback.result.library.length, 1, 'HTML fallback page must not block optional snapshot loading');
+  await assert.rejects(load({ 'songs.json': {__html:true} }), /HTML em vez de JSON/);
   await assert.rejects(load({ 'library-public.json': { version: 99 } }), /inválida/);
   await assert.rejects(load({ 'songs.json': {} }), /inválida/);
   // Smoke-test the actual HTML entry in static mode, including cross-origin media URLs.
@@ -55,6 +60,9 @@ async function load(responses) {
     add(value) { this.options.push(value); }
     addEventListener() {}
     setAttribute() {}
+    pause() {}
+    load() {}
+    removeAttribute(name) { delete this[name]; }
   }
   let requests = 0;
   const publicResult = { version:1, published:true, library:[{title:'Song', artist:'Artist', name:'Song', category:'Test', channels:['Test'], path:song.path,

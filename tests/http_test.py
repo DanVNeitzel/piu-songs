@@ -25,6 +25,10 @@ before = (ROOT / "songs.json").read_bytes()
 assert request("/files_config.json")[0] == 403
 assert request("/.runtime/metadata.json")[0] == 403
 assert request("/app/config.php")[0] == 403
+assert request('/missing-resource-test.json')[0] == 404
+if not (ROOT / 'library-public.json').is_file():
+    code, body = request('/library-public.json')
+    assert code == 404 and b'<!DOCTYPE' not in body
 assert request("/api_generate_songs.php")[0] == 401
 assert request("/generate_difficulty_zone.php")[0] == 401
 assert b'name="p"' in request("/index.php?do=emptytrash")[1]

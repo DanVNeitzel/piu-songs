@@ -12,8 +12,11 @@ function piu_export_static(string $baseDir, array $result, string $mediaBase): a
     $mediaBase = rtrim($mediaBase, '/') . '/';
     $output = piu_safe_path($baseDir, '_site');
     // Refuse links and foreign files in the public output, even on a repeated build.
-    $allowed = ['index.html', 'regenerate_songs.html', '.nojekyll', 'library-public.json', 'songs.json',
-        'assets', 'assets/catalog.css', 'assets/catalog.js', 'assets/static-catalog.js'];
+    $publicFiles = ['index.html', 'admin.html', 'optimize_media.html', 'assets/catalog.css', 'assets/catalog.js',
+        'assets/static-catalog.js', 'assets/media-map.js', 'assets/admin.css', 'assets/admin-core.js', 'assets/admin-media.js', 'assets/admin.js',
+        'assets/vendor/ffmpeg/ffmpeg.js', 'assets/vendor/ffmpeg/814.ffmpeg.js', 'assets/vendor/ffmpeg/ffmpeg-core.js',
+        'assets/vendor/ffmpeg/ffmpeg-core.wasm', 'assets/vendor/ffmpeg/README.md', 'assets/vendor/ffmpeg/LICENSE.wrapper', 'assets/vendor/ffmpeg/COPYING.GPLv2'];
+    $allowed = array_merge($publicFiles, ['regenerate_songs.html', '.nojekyll', 'library-public.json', 'songs.json', 'assets', 'assets/vendor', 'assets/vendor/ffmpeg']);
     if (is_link($output)) throw new RuntimeException('O destino de exportação não pode ser um link.');
     if (is_dir($output)) {
         $files = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($output, FilesystemIterator::SKIP_DOTS), RecursiveIteratorIterator::SELF_FIRST);
@@ -24,7 +27,8 @@ function piu_export_static(string $baseDir, array $result, string $mediaBase): a
     }
     if (!is_dir($output . '/assets') && !mkdir($output . '/assets', 0755, true)) throw new RuntimeException('Falha ao criar pasta pública.');
     $source = dirname(__DIR__);
-    foreach (['index.html', 'assets/catalog.css', 'assets/catalog.js', 'assets/static-catalog.js'] as $file) {
+    foreach ($publicFiles as $file) {
+        if (!is_dir(dirname($output . '/' . $file)) && !mkdir(dirname($output . '/' . $file), 0755, true)) throw new RuntimeException('Falha ao criar diretório público.');
         if (!copy($source . '/' . $file, $output . '/' . $file)) throw new RuntimeException('Falha ao exportar ' . $file);
     }
     // Old bookmarks also open the public library, without admin controls.
@@ -33,6 +37,18 @@ function piu_export_static(string $baseDir, array $result, string $mediaBase): a
     $snapshot = ['version' => 1, 'published' => true, 'generated_at' => gmdate('Y-m-d\TH:i:s\Z'),
         'media_base_url' => $mediaBase, 'partial' => false, 'library' => $result['library'], 'stats' => $result['stats'],
         'issues' => $result['issues'], 'changes' => ['added' => [], 'removed' => [], 'changed' => []]];
+    $mapFile = $baseDir . '/optimized/media-map.json';
+    $snapshot['media_map'] = (object)[];
+    if (is_file($mapFile)) {
+        $map = json_decode(file_get_contents($mapFile), true, 512, JSON_THROW_ON_ERROR);
+        $safeMap = [];
+        foreach ($map as $original => $target) {
+            if (str_starts_with($original, './Songs/') && is_string($target)
+                && preg_match('~^\./optimized/[a-f0-9]{64}\.(mp3|webp)$~D', $target)
+                && is_file(piu_safe_path($baseDir, substr($target, 2)))) $safeMap[$original] = $target;
+        }
+        $snapshot['media_map'] = (object)$safeMap;
+    }
     piu_atomic_json($output . '/library-public.json', $snapshot);
     $catalog = $result['catalog'];
     $rewrite = function (&$node) use (&$rewrite, $mediaBase): void {

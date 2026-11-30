@@ -60,7 +60,7 @@
         "songIndex": 0,
         "name": "01 Final Audition 2",
         "songPath": "./Songs/08-1ST~ZERO/01 Final Audition 2",
-        "banner": "./Songs/08-1ST~ZERO/01 Final Audition 2/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/01 Final Audition 2/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/01 Final Audition 2/Final Audition 2.ssc"
     },
     {
@@ -68,7 +68,7 @@
         "songIndex": 4,
         "name": "05 Close Your Eyes",
         "songPath": "./Songs/08-1ST~ZERO/05 Close Your Eyes",
-        "banner": "./Songs/08-1ST~ZERO/05 Close Your Eyes/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/05 Close Your Eyes/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/05 Close Your Eyes/Close Your Eyes.ssc"
     },
     {
@@ -76,7 +76,7 @@
         "songIndex": 5,
         "name": "06 Free Style",
         "songPath": "./Songs/08-1ST~ZERO/06 Free Style",
-        "banner": "./Songs/08-1ST~ZERO/06 Free Style/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/06 Free Style/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/06 Free Style/Free Style.ssc"
     },
     {
@@ -84,7 +84,7 @@
         "songIndex": 9,
         "name": "10 Final Audition",
         "songPath": "./Songs/08-1ST~ZERO/10 Final Audition",
-        "banner": "./Songs/08-1ST~ZERO/10 Final Audition/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/10 Final Audition/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/10 Final Audition/Final Audition.ssc"
     },
     {
@@ -700,7 +700,7 @@
         "songIndex": 622,
         "name": "18000 - VECTOR",
         "songPath": "./Songs/21-PHOENIX/18000 - VECTOR",
-        "banner": "./Songs/21-PHOENIX/18000 - VECTOR/VECTOR.png",
+        "banner": "./Songs/21-PHOENIX/18000 - VECTOR/VECTOR.webp",
         "sscPath": "./Songs/21-PHOENIX/18000 - VECTOR/VECTOR.ssc"
     },
     {
@@ -708,7 +708,7 @@
         "songIndex": 628,
         "name": "18022 - Halloween Party ~Multiverse~",
         "songPath": "./Songs/21-PHOENIX/18022 - Halloween Party ~Multiverse~",
-        "banner": "./Songs/21-PHOENIX/18022 - Halloween Party ~Multiverse~/Halloween Party ~Multiverse~.png",
+        "banner": "./Songs/21-PHOENIX/18022 - Halloween Party ~Multiverse~/Halloween Party ~Multiverse~.webp",
         "sscPath": "./Songs/21-PHOENIX/18022 - Halloween Party ~Multiverse~/Halloween Party ~Multiverse~.ssc"
     },
     {
@@ -716,7 +716,7 @@
         "songIndex": 676,
         "name": "18110 - Teddy Bear",
         "songPath": "./Songs/21-PHOENIX/18110 - Teddy Bear",
-        "banner": "./Songs/21-PHOENIX/18110 - Teddy Bear/Teddy Bear.png",
+        "banner": "./Songs/21-PHOENIX/18110 - Teddy Bear/Teddy Bear.webp",
         "sscPath": "./Songs/21-PHOENIX/18110 - Teddy Bear/Teddy Bear.ssc"
     },
     {
@@ -724,7 +724,7 @@
         "songIndex": 681,
         "name": "18127 - Pirate",
         "songPath": "./Songs/21-PHOENIX/18127 - Pirate",
-        "banner": "./Songs/21-PHOENIX/18127 - Pirate/Pirate.png",
+        "banner": "./Songs/21-PHOENIX/18127 - Pirate/Pirate.webp",
         "sscPath": "./Songs/21-PHOENIX/18127 - Pirate/Pirate.ssc"
     },
     {
@@ -732,7 +732,7 @@
         "songIndex": 695,
         "name": "18220 - Acquire",
         "songPath": "./Songs/21-PHOENIX/18220 - Acquire",
-        "banner": "./Songs/21-PHOENIX/18220 - Acquire/Acquire.png",
+        "banner": "./Songs/21-PHOENIX/18220 - Acquire/Acquire.webp",
         "sscPath": "./Songs/21-PHOENIX/18220 - Acquire/Acquire.ssc"
     },
     {
@@ -740,7 +740,7 @@
         "songIndex": 26,
         "name": "26 Beethoven Virus",
         "songPath": "./Songs/08-1ST~ZERO/26 Beethoven Virus",
-        "banner": "./Songs/08-1ST~ZERO/26 Beethoven Virus/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/26 Beethoven Virus/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/26 Beethoven Virus/Beethoven Virus.ssc"
     },
     {
@@ -748,7 +748,7 @@
         "songIndex": 43,
         "name": "43 Emperor",
         "songPath": "./Songs/08-1ST~ZERO/43 Emperor",
-        "banner": "./Songs/08-1ST~ZERO/43 Emperor/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/43 Emperor/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/43 Emperor/Emperor.ssc"
     },
     {
@@ -756,7 +756,7 @@
         "songIndex": 54,
         "name": "54 Till The End Of Time",
         "songPath": "./Songs/08-1ST~ZERO/54 Till The End Of Time",
-        "banner": "./Songs/08-1ST~ZERO/54 Till The End Of Time/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/54 Till The End Of Time/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/54 Till The End Of Time/Till The End Of Time.ssc"
     },
     {
@@ -764,7 +764,7 @@
         "songIndex": 55,
         "name": "55 Oy Oy Oy",
         "songPath": "./Songs/08-1ST~ZERO/55 Oy Oy Oy",
-        "banner": "./Songs/08-1ST~ZERO/55 Oy Oy Oy/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/55 Oy Oy Oy/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/55 Oy Oy Oy/Oy Oy Oy.ssc"
     },
     {

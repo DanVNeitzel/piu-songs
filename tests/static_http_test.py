@@ -48,6 +48,17 @@ try:
     for asset in parser.paths:
         assert not asset.startswith("/"), "Asset path must preserve the repository prefix"
         assert urllib.request.urlopen(urllib.parse.urljoin(base, asset)).status == 200
+    for page in ['admin.html', 'optimize_media.html']:
+        content = urllib.request.urlopen(base + page).read().decode('utf-8')
+        assert '.php' not in content, 'Static administration links to PHP'
+        admin_assets = Assets()
+        admin_assets.feed(content)
+        for asset in admin_assets.paths:
+            assert not asset.startswith('/')
+            assert urllib.request.urlopen(urllib.parse.urljoin(base, asset)).status == 200
+    wasm = urllib.request.urlopen(base + 'assets/vendor/ffmpeg/ffmpeg-core.wasm')
+    assert wasm.read(4) == b'\x00asm', 'Missing browser audio converter'
+    assert urllib.request.urlopen(base + 'assets/vendor/ffmpeg/814.ffmpeg.js').status == 200
     data = json.load(urllib.request.urlopen(base + "library-public.json"))
     assert data["version"] == 1 and data["published"]
     assert data["stats"]["total_songs"] > 0 and data["library"]

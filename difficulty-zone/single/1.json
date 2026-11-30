@@ -4,7 +4,7 @@
         "songIndex": 851,
         "name": "(01)E00001661-Bon Bon Chocolat",
         "songPath": "./Songs/ORIGINAL/(01)E00001661-Bon Bon Chocolat",
-        "banner": "./Songs/ORIGINAL/(01)E00001661-Bon Bon Chocolat/1661.png",
+        "banner": "./Songs/ORIGINAL/(01)E00001661-Bon Bon Chocolat/1661.webp",
         "sscPath": "./Songs/ORIGINAL/(01)E00001661-Bon Bon Chocolat/1661 - Bon Bon Chocolat.ssc"
     },
     {
@@ -204,7 +204,7 @@
         "songIndex": 889,
         "name": "(18)E00001210-Kitty Cat",
         "songPath": "./Songs/ORIGINAL/(18)E00001210-Kitty Cat",
-        "banner": "./Songs/ORIGINAL/(18)E00001210-Kitty Cat/1210.png",
+        "banner": "./Songs/ORIGINAL/(18)E00001210-Kitty Cat/1210.webp",
         "sscPath": "./Songs/ORIGINAL/(18)E00001210-Kitty Cat/1210 - Kitty Cat.ssc"
     },
     {
@@ -268,7 +268,7 @@
         "songIndex": 3,
         "name": "04 Nightmare",
         "songPath": "./Songs/08-1ST~ZERO/04 Nightmare",
-        "banner": "./Songs/08-1ST~ZERO/04 Nightmare/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/04 Nightmare/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/04 Nightmare/Nightmare.ssc"
     },
     {
@@ -276,7 +276,7 @@
         "songIndex": 5,
         "name": "06 Free Style",
         "songPath": "./Songs/08-1ST~ZERO/06 Free Style",
-        "banner": "./Songs/08-1ST~ZERO/06 Free Style/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/06 Free Style/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/06 Free Style/Free Style.ssc"
     },
     {
@@ -492,7 +492,7 @@
         "songIndex": 637,
         "name": "18036 - Stardream -Eurobeat Remix-",
         "songPath": "./Songs/21-PHOENIX/18036 - Stardream -Eurobeat Remix-",
-        "banner": "./Songs/21-PHOENIX/18036 - Stardream -Eurobeat Remix-/Stardream -Eurobeat Remix-.png",
+        "banner": "./Songs/21-PHOENIX/18036 - Stardream -Eurobeat Remix-/Stardream -Eurobeat Remix-.webp",
         "sscPath": "./Songs/21-PHOENIX/18036 - Stardream -Eurobeat Remix-/Stardream -Eurobeat Remix-.ssc"
     },
     {
@@ -500,7 +500,7 @@
         "songIndex": 677,
         "name": "18115 - Alone",
         "songPath": "./Songs/21-PHOENIX/18115 - Alone",
-        "banner": "./Songs/21-PHOENIX/18115 - Alone/Alone.png",
+        "banner": "./Songs/21-PHOENIX/18115 - Alone/Alone.webp",
         "sscPath": "./Songs/21-PHOENIX/18115 - Alone/Alone.ssc"
     },
     {
@@ -508,7 +508,7 @@
         "songIndex": 679,
         "name": "18125 - After LIKE",
         "songPath": "./Songs/21-PHOENIX/18125 - After LIKE",
-        "banner": "./Songs/21-PHOENIX/18125 - After LIKE/After LIKE.png",
+        "banner": "./Songs/21-PHOENIX/18125 - After LIKE/After LIKE.webp",
         "sscPath": "./Songs/21-PHOENIX/18125 - After LIKE/After LIKE.ssc"
     },
     {
@@ -516,7 +516,7 @@
         "songIndex": 688,
         "name": "18140 - Airplane",
         "songPath": "./Songs/21-PHOENIX/18140 - Airplane",
-        "banner": "./Songs/21-PHOENIX/18140 - Airplane/Airplane.png",
+        "banner": "./Songs/21-PHOENIX/18140 - Airplane/Airplane.webp",
         "sscPath": "./Songs/21-PHOENIX/18140 - Airplane/Airplane.ssc"
     },
     {
@@ -524,7 +524,7 @@
         "songIndex": 732,
         "name": "18A10 - Hercules",
         "songPath": "./Songs/21-PHOENIX/18A10 - Hercules",
-        "banner": "./Songs/21-PHOENIX/18A10 - Hercules/Hercules.png",
+        "banner": "./Songs/21-PHOENIX/18A10 - Hercules/Hercules.webp",
         "sscPath": "./Songs/21-PHOENIX/18A10 - Hercules/Hercules.ssc"
     },
     {
@@ -532,7 +532,7 @@
         "songIndex": 772,
         "name": "19110 - Do the Dance",
         "songPath": "./Songs/22-PHOENIX 2/19110 - Do the Dance",
-        "banner": "./Songs/22-PHOENIX 2/19110 - Do the Dance/Do the Dance_B.png",
+        "banner": "./Songs/22-PHOENIX 2/19110 - Do the Dance/Do the Dance_B.webp",
         "sscPath": "./Songs/22-PHOENIX 2/19110 - Do the Dance/19110 - Do the Dance.ssc"
     },
     {
@@ -540,7 +540,7 @@
         "songIndex": 774,
         "name": "19130 - 404 (New Era)",
         "songPath": "./Songs/22-PHOENIX 2/19130 - 404 (New Era)",
-        "banner": "./Songs/22-PHOENIX 2/19130 - 404 (New Era)/404 (New Era)_B.png",
+        "banner": "./Songs/22-PHOENIX 2/19130 - 404 (New Era)/404 (New Era)_B.webp",
         "sscPath": "./Songs/22-PHOENIX 2/19130 - 404 (New Era)/19130 - 404 (New Era).ssc"
     },
     {
@@ -548,7 +548,7 @@
         "songIndex": 775,
         "name": "19135 - CALL ME BACK",
         "songPath": "./Songs/22-PHOENIX 2/19135 - CALL ME BACK",
-        "banner": "./Songs/22-PHOENIX 2/19135 - CALL ME BACK/CALL ME BACK_B.png",
+        "banner": "./Songs/22-PHOENIX 2/19135 - CALL ME BACK/CALL ME BACK_B.webp",
         "sscPath": "./Songs/22-PHOENIX 2/19135 - CALL ME BACK/CALL ME BACK.ssc"
     },
     {
@@ -556,7 +556,7 @@
         "songIndex": 28,
         "name": "28 First Love",
         "songPath": "./Songs/08-1ST~ZERO/28 First Love",
-        "banner": "./Songs/08-1ST~ZERO/28 First Love/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/28 First Love/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/28 First Love/First Love.ssc"
     },
     {
@@ -564,7 +564,7 @@
         "songIndex": 32,
         "name": "32 Starian",
         "songPath": "./Songs/08-1ST~ZERO/32 Starian",
-        "banner": "./Songs/08-1ST~ZERO/32 Starian/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/32 Starian/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/32 Starian/Starian.ssc"
     },
     {
@@ -572,7 +572,7 @@
         "songIndex": 33,
         "name": "33 Mistake",
         "songPath": "./Songs/08-1ST~ZERO/33 Mistake",
-        "banner": "./Songs/08-1ST~ZERO/33 Mistake/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/33 Mistake/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/33 Mistake/Mistake.ssc"
     },
     {
@@ -580,7 +580,7 @@
         "songIndex": 38,
         "name": "38 D Gang",
         "songPath": "./Songs/08-1ST~ZERO/38 D Gang",
-        "banner": "./Songs/08-1ST~ZERO/38 D Gang/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/38 D Gang/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/38 D Gang/D Gang.ssc"
     },
     {
@@ -588,7 +588,7 @@
         "songIndex": 39,
         "name": "39 Hello",
         "songPath": "./Songs/08-1ST~ZERO/39 Hello",
-        "banner": "./Songs/08-1ST~ZERO/39 Hello/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/39 Hello/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/39 Hello/Hello.ssc"
     },
     {
@@ -596,7 +596,7 @@
         "songIndex": 44,
         "name": "44 Get Your Groove On",
         "songPath": "./Songs/08-1ST~ZERO/44 Get Your Groove On",
-        "banner": "./Songs/08-1ST~ZERO/44 Get Your Groove On/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/44 Get Your Groove On/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/44 Get Your Groove On/Get Your Groove On.ssc"
     },
     {
@@ -604,7 +604,7 @@
         "songIndex": 62,
         "name": "62 Empire Of The Sun",
         "songPath": "./Songs/08-1ST~ZERO/62 Empire Of The Sun",
-        "banner": "./Songs/08-1ST~ZERO/62 Empire Of The Sun/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/62 Empire Of The Sun/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/62 Empire Of The Sun/Empire Of The Sun.ssc"
     },
     {

@@ -132,7 +132,7 @@
         "songIndex": 1,
         "name": "02 Naissance",
         "songPath": "./Songs/08-1ST~ZERO/02 Naissance",
-        "banner": "./Songs/08-1ST~ZERO/02 Naissance/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/02 Naissance/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/02 Naissance/Naissance.ssc"
     },
     {
@@ -172,7 +172,7 @@
         "songIndex": 14,
         "name": "15 Com Back",
         "songPath": "./Songs/08-1ST~ZERO/15 Com Back",
-        "banner": "./Songs/08-1ST~ZERO/15 Com Back/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/15 Com Back/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/15 Com Back/Com Back.ssc"
     },
     {
@@ -260,7 +260,7 @@
         "songIndex": 15,
         "name": "16 Mobius Strip",
         "songPath": "./Songs/08-1ST~ZERO/16 Mobius Strip",
-        "banner": "./Songs/08-1ST~ZERO/16 Mobius Strip/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/16 Mobius Strip/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/16 Mobius Strip/Mobius Strip.ssc"
     },
     {
@@ -364,7 +364,7 @@
         "songIndex": 790,
         "name": "16A7 - The Reverie",
         "songPath": "./Songs/NEW TUNES/16A7 - The Reverie",
-        "banner": "./Songs/NEW TUNES/16A7 - The Reverie/16A7.png",
+        "banner": "./Songs/NEW TUNES/16A7 - The Reverie/16A7.webp",
         "sscPath": "./Songs/NEW TUNES/16A7 - The Reverie/16A7 - The Reverie.ssc"
     },
     {
@@ -372,7 +372,7 @@
         "songIndex": 17,
         "name": "18 Hatred",
         "songPath": "./Songs/08-1ST~ZERO/18 Hatred",
-        "banner": "./Songs/08-1ST~ZERO/18 Hatred/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/18 Hatred/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/18 Hatred/Hatred.ssc"
     },
     {
@@ -380,7 +380,7 @@
         "songIndex": 632,
         "name": "18033 - Flavor Step!",
         "songPath": "./Songs/21-PHOENIX/18033 - Flavor Step!",
-        "banner": "./Songs/21-PHOENIX/18033 - Flavor Step!/Flavor Step!.png",
+        "banner": "./Songs/21-PHOENIX/18033 - Flavor Step!/Flavor Step!.webp",
         "sscPath": "./Songs/21-PHOENIX/18033 - Flavor Step!/Flavor Step!.ssc"
     },
     {
@@ -388,7 +388,7 @@
         "songIndex": 666,
         "name": "18057 - Deca Dance",
         "songPath": "./Songs/21-PHOENIX/18057 - Deca Dance",
-        "banner": "./Songs/21-PHOENIX/18057 - Deca Dance/Deca Dance.png",
+        "banner": "./Songs/21-PHOENIX/18057 - Deca Dance/Deca Dance.webp",
         "sscPath": "./Songs/21-PHOENIX/18057 - Deca Dance/Deca Dance.ssc"
     },
     {
@@ -396,7 +396,7 @@
         "songIndex": 676,
         "name": "18110 - Teddy Bear",
         "songPath": "./Songs/21-PHOENIX/18110 - Teddy Bear",
-        "banner": "./Songs/21-PHOENIX/18110 - Teddy Bear/Teddy Bear.png",
+        "banner": "./Songs/21-PHOENIX/18110 - Teddy Bear/Teddy Bear.webp",
         "sscPath": "./Songs/21-PHOENIX/18110 - Teddy Bear/Teddy Bear.ssc"
     },
     {
@@ -404,7 +404,7 @@
         "songIndex": 679,
         "name": "18125 - After LIKE",
         "songPath": "./Songs/21-PHOENIX/18125 - After LIKE",
-        "banner": "./Songs/21-PHOENIX/18125 - After LIKE/After LIKE.png",
+        "banner": "./Songs/21-PHOENIX/18125 - After LIKE/After LIKE.webp",
         "sscPath": "./Songs/21-PHOENIX/18125 - After LIKE/After LIKE.ssc"
     },
     {
@@ -412,7 +412,7 @@
         "songIndex": 697,
         "name": "18230 - Altale",
         "songPath": "./Songs/21-PHOENIX/18230 - Altale",
-        "banner": "./Songs/21-PHOENIX/18230 - Altale/Altale.png",
+        "banner": "./Songs/21-PHOENIX/18230 - Altale/Altale.webp",
         "sscPath": "./Songs/21-PHOENIX/18230 - Altale/Altale.ssc"
     },
     {
@@ -420,7 +420,7 @@
         "songIndex": 772,
         "name": "19110 - Do the Dance",
         "songPath": "./Songs/22-PHOENIX 2/19110 - Do the Dance",
-        "banner": "./Songs/22-PHOENIX 2/19110 - Do the Dance/Do the Dance_B.png",
+        "banner": "./Songs/22-PHOENIX 2/19110 - Do the Dance/Do the Dance_B.webp",
         "sscPath": "./Songs/22-PHOENIX 2/19110 - Do the Dance/19110 - Do the Dance.ssc"
     },
     {
@@ -428,7 +428,7 @@
         "songIndex": 25,
         "name": "25 All I Want For X Mas",
         "songPath": "./Songs/08-1ST~ZERO/25 All I Want For X Mas",
-        "banner": "./Songs/08-1ST~ZERO/25 All I Want For X Mas/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/25 All I Want For X Mas/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/25 All I Want For X Mas/All I Want For X Mas.ssc"
     },
     {
@@ -436,7 +436,7 @@
         "songIndex": 27,
         "name": "27 Oh Rosa",
         "songPath": "./Songs/08-1ST~ZERO/27 Oh Rosa",
-        "banner": "./Songs/08-1ST~ZERO/27 Oh Rosa/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/27 Oh Rosa/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/27 Oh Rosa/Oh Rosa.ssc"
     },
     {
@@ -444,7 +444,7 @@
         "songIndex": 30,
         "name": "30 Solitary",
         "songPath": "./Songs/08-1ST~ZERO/30 Solitary",
-        "banner": "./Songs/08-1ST~ZERO/30 Solitary/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/30 Solitary/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/30 Solitary/Solitary.ssc"
     },
     {
@@ -452,7 +452,7 @@
         "songIndex": 38,
         "name": "38 D Gang",
         "songPath": "./Songs/08-1ST~ZERO/38 D Gang",
-        "banner": "./Songs/08-1ST~ZERO/38 D Gang/Title.PNG",
+        "banner": "./Songs/08-1ST~ZERO/38 D Gang/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/38 D Gang/D Gang.ssc"
     },
     {
@@ -460,7 +460,7 @@
         "songIndex": 55,
         "name": "55 Oy Oy Oy",
         "songPath": "./Songs/08-1ST~ZERO/55 Oy Oy Oy",
-        "banner": "./Songs/08-1ST~ZERO/55 Oy Oy Oy/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/55 Oy Oy Oy/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/55 Oy Oy Oy/Oy Oy Oy.ssc"
     },
     {
@@ -468,7 +468,7 @@
         "songIndex": 58,
         "name": "58 Set Me Up",
         "songPath": "./Songs/08-1ST~ZERO/58 Set Me Up",
-        "banner": "./Songs/08-1ST~ZERO/58 Set Me Up/Title.png",
+        "banner": "./Songs/08-1ST~ZERO/58 Set Me Up/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/58 Set Me Up/Set Me Up.ssc"
     },
     {

@@ -1,5 +1,21 @@
 # PIU Songs
 
+## Central de administração em HTML (sem PHP)
+
+Abra **Administração** na biblioteca ou acesse `admin.html`. A central oferece visão geral, biblioteca, gerenciador de arquivos, otimização de mídia e download/importação de `songs.json`. `optimize_media.html` abre diretamente a seção de otimização. Não há chamadas a APIs PHP nessas telas.
+
+- **Catálogo publicado:** consulta e downloads funcionam em hospedagem estática, incluindo GitHub Pages. A central não dá acesso de escrita ao servidor nem publica alterações automaticamente.
+- **Conectar pasta local:** escolha a pasta do projeto que contém `Songs`, ou `Songs` diretamente, em Chrome/Edge/Brave com suporte à File System Access API. A edição exige HTTPS ou localhost e a permissão concedida pelo navegador. A pasta não é enviada para a rede.
+- **Gerenciador:** busca, filtro por tipo, seleção, download, adição de arquivos e movimentação para backup. Sem acesso de escrita, **Importar pasta para consulta** permite ler os arquivos locais e baixar resultados em outros navegadores.
+- **Otimização:** imagens usam Canvas/WebP e áudio usa FFmpeg WebAssembly hospedado em `assets/vendor/ffmpeg/`. O conversor de áudio (aproximadamente 31 MiB) só é carregado ao converter áudio; não exige chave, serviço externo ou isolamento de múltiplas threads. Arquivos que não ficam menores são preservados. Em lotes grandes, prefira conectar a pasta para gravar os resultados progressivamente; na importação somente para consulta, cópias aguardando download ficam na memória da aba.
+- **Preservar:** com pasta conectada, grava as cópias em `optimized/` dentro da pasta selecionada; sem pasta conectada, disponibiliza downloads individuais. Essas cópias não são ativadas automaticamente no site. Para usá-las, publique os arquivos e ajuste os caminhos do catálogo ou use a substituição local.
+- **Substituir:** requer pasta com permissão de escrita. Guarda backups em `.piu-admin-backups/ID/`, atualiza tags MUSIC/BANNER/BACKGROUND/CDTITLE/JACKET/PREVIEW dos charts e caminhos nos JSONs locais conhecidos. Mantém a grafia de extensões existentes quando o formato não muda, evitando conflitos `.MP3`/`.mp3`. Destinos já existentes não são sobrescritos. Referências personalizadas em Lua e outros formatos exigem revisão. Se selecionar apenas `Songs`, os JSONs externos à pasta não podem ser editados: baixe o catálogo atualizado na central.
+- **Catálogo JSON:** baixe o catálogo carregado ou gere um novo pela estrutura física da pasta. Essa geração não recria canais virtuais nem índices por nível; preserve os existentes quando precisar dessa organização. Alterações só são publicadas quando você enviar o JSON e as mídias à hospedagem.
+
+Para recuperação manual, o `manifest.json` de cada backup relaciona caminhos originais a arquivos `.bak`; restaure somente após conferir alterações posteriores. A movimentação para backup não remove referências dos charts automaticamente. A central não altera arquivos até uma ação explícita do usuário após selecionar a pasta.
+
+Para servir **o artefato público** sem PHP, exporte-o uma vez e use qualquer servidor estático, por exemplo `python -m http.server 8000 --directory _site`. A exportação inclui a administração, os scripts e o conversor WASM. Os arquivos PHP e as configurações privadas permanecem fora do artefato. Os testes `node tests/admin_core_test.cjs` e `python tests/static_http_test.py` verificam os caminhos, referências, backups, rollback e disponibilização estática dos arquivos.
+
 Biblioteca de músicas e ferramentas PHP para organizar arquivos do Pump It Up e gerar os catálogos consumidos pelo PIU Web. O projeto reúne um gerenciador de arquivos, a geração de `songs.json` e índices de dificuldade para charts Single e Double.
 
 ## Acessar em HTML no GitHub Pages
@@ -30,6 +46,28 @@ Abra `http://localhost:8000/`. A base de mídia deve ser a pasta pública que co
 Também é possível servir o projeto original em HTTP e abrir `index.html`: sem `library-public.json`, a interface lê `songs.json` e os índices em `difficulty-zone/`, deduplica os canais virtuais e agrupa níveis altos em `27+`. Nesse modo de compatibilidade, nome/artista vêm do nome da pasta, só Single/Double possuem níveis indexados e o diagnóstico se limita aos arquivos catalogados. O build do Pages oferece os metadados completos extraídos dos SSC. Use um servidor HTTP para testar; abrir via `file://` bloqueia a leitura de JSON em navegadores comuns.
 
 ## Recursos
+
+### Otimizar imagens e áudio
+
+No gerenciador, abra **Otimizar biblioteca**, ou acesse `optimize_media.php` após entrar em `index.php`.
+A tela usa `api_optimize_media.php`, uma API local autenticada com proteção CSRF, e o FFmpeg já disponível no projeto. Não exige serviço externo nem chave de API.
+
+1. Clique em **Analisar Songs** e selecione as imagens e os áudios desejados.
+2. Escolha Equilibrado (WebP 75 / 1280 px / MP3 128 kbps), Mais leve (60 / 960 px / 96 kbps) ou Máxima redução (45 / 640 px / 64 kbps).
+3. Em **Após converter os arquivos selecionados**, escolha **Preservar originais e criar cópias leves** (padrão) ou **Substituir originais pelas versões leves**. Clique em **Converter selecionados**. A fila processa um arquivo por requisição; pode ser pausada após o arquivo atual. Uma nova análise recupera as cópias concluídas. O tamanho final e a economia são medidos após a conversão, sem promessas de redução fixa.
+4. Confira as prévias, ouça os áudios e use **Ativar versões leves** para a biblioteca HTML deste projeto usar os MP3 menores. **Voltar aos originais** desativa esse mapeamento. Após novas conversões, ative novamente.
+
+No modo de preservação, os originais, SSC/SM e `songs.json` permanecem preservados. Cópias menores ficam em `optimized/`; resultados maiores que os originais são descartados nos dois modos. Isso reduz o tráfego de reprodução, mas aumenta o espaço local usado pelas cópias. A redução máxima tem perdas audíveis/visíveis; avalie uma pequena seleção primeiro. O áudio não é cortado. Esta tela converte PNG/JPG/JPEG/WebP/BMP estáticos e MP3/OGG/WAV; vídeos e GIF/AVIF ficam fora da fila. O perfil escolhido pode ser aplicado somente a imagens ou somente a áudio usando os filtros.
+
+No modo de substituição, a cópia menor passa a ocupar o lugar do arquivo em `Songs/`. A extensão passa a ser `.webp` ou `.mp3`; destinos já existentes com outro nome/extensão não são sobrescritos. São atualizadas referências exatas nos JSONs `songs.json`, `base_songs.json`, `channels.json`, índices de `difficulty-zone/` e tags MUSIC/BANNER/BACKGROUND/CDTITLE/JACKET/PREVIEW dos charts SSC/SM, inclusive referências relativas entre pastas. Referências em scripts Lua ou outros formatos personalizados precisam de revisão manual. Gere novamente o catálogo/índices antes de publicar para atualizar metadados de tamanho e diagnósticos.
+
+Cada substituição guarda, antes de alterar qualquer arquivo, os originais e as referências afetadas em `.runtime/media-backups/ID/`. O ID aparece na tela e no relatório; `manifest.json` associa cada caminho ao seu arquivo `.bak`. Em uma falha de gravação, as mudanças já feitas são revertidas a partir desses backups. Para recuperação manual posterior, restaure os arquivos `.bak` nos caminhos correspondentes e remova o destino criado somente se o manifesto indicar `backup: null`; verifique mudanças posteriores antes de restaurar. **Desativar cópias leves** somente desativa o mapa, sem desfazer substituições. Backups e cópias em `optimized/` continuam ocupando espaço local.
+
+`optimized/media-map.json` relaciona caminhos originais às cópias ativadas no modo de preservação; outros players precisam integrar esse mapa para também usar essas cópias. A ativação não reescreve referências dos charts. Após alterar originais, analise/converta e ative novamente para atualizar o mapa. Substituições removem do mapa as entradas envolvidas e não exigem ativar cópias.
+
+A exportação estática inclui o mapa ativado em `library-public.json`. Para Pages, publique/versione também `optimized/` no servidor de mídia indicado por `--media-base` e execute novamente a exportação. A API de conversão funciona apenas em PHP, não no GitHub Pages. Resultados não utilizados de perfis anteriores permanecem em `optimized/`.
+
+Validação: `php tests/media_optimizer_test.php` cria mídias sintéticas isoladas, executa FFmpeg e testa redução, dimensões, preservação, cache, ativação e reversão. Com o servidor local ativo, `python tests/media_optimizer_http_test.py` verifica autenticação, CSRF, inventário e acesso à interface sem converter a biblioteca real.
 
 - Gerenciamento de arquivos pelo navegador, com upload, download, criação de pastas e compartilhamento.
 - Catalogação de músicas, áudios, stepfiles e imagens em `Songs/`.

@@ -422,6 +422,14 @@
                 <span class="menu-desc">Google Drive, Dropbox, OneDrive</span>
               </span>
             </button>
+            <button class="menu-item menu-item-success" onclick="window.open('admin.html', '_blank')" title="Administração da biblioteca em HTML">
+              <i class="fa fa-th-large"></i>
+              <span class="menu-text"><span class="menu-label">Central da biblioteca</span><span class="menu-desc">Arquivos, catálogo e otimização sem PHP</span></span>
+            </button>
+            <button class="menu-item menu-item-success" onclick="window.open('optimize_media.html', '_blank')" title="Otimizar imagens e áudio de Songs">
+              <i class="fa fa-compress"></i>
+              <span class="menu-text"><span class="menu-label">Otimizar biblioteca</span><span class="menu-desc">Imagens e áudio mais leves</span></span>
+            </button>
             <button id="regenerateSongsBtn" class="menu-item menu-item-success"
               onclick="window.open('regenerate_songs.html', '_blank')" title="Regenerar songs.json">
               <i class="fa fa-music"></i>
