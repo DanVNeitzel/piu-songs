@@ -4,7 +4,7 @@ piu_require_auth();
 ?>
 <!doctype html>
 <html lang="pt-BR">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Otimizar mídia · PIU Songs</title><link rel="stylesheet" href="assets/optimizer.css"><script src="assets/optimizer.js" defer></script></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Otimizar mídia · PIU Songs</title><link rel="stylesheet" href="assets/optimizer.css"><link rel="stylesheet" href="assets/phoenix2.css"><script src="assets/optimizer.js" defer></script></head>
 <body><main>
 <nav><a href="index.php">← Gerenciador</a><a href="index.html">Abrir biblioteca ↗</a></nav>
 <header><span class="eyebrow">PIU SONGS / FERRAMENTAS</span><h1>Sua biblioteca, mais leve.</h1><p>Converta imagens e áudio de Songs pela API local com FFmpeg. Compare o resultado e use versões menores no carregamento da biblioteca.</p></header>

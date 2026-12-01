@@ -1,0 +1,56 @@
+/* Phoenix 2-inspired arcade surfaces. CSS only: no image or font downloads. */
+:root{color-scheme:dark;--bg:#050c14;--panel:#0c1c29;--border:#245451;--muted:#b0c9d0;--accent:#aaff19;--phx-cyan:#29edff;--phx-yellow:#f2ff26;--phx-blue:#116cff;--phx-red:#ff4b45;background:var(--bg);color:#f1fbff;font-family:"Bahnschrift","Segoe UI",system-ui,sans-serif}
+body{background:radial-gradient(ellipse at 95% 0%,#12526455,transparent 46%),radial-gradient(ellipse at 5% 95%,#24732222,transparent 44%),linear-gradient(128deg,transparent 49.8%,#31d5ed08 50%,transparent 50.2%),#050c14;background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 5px,#0000000a 5px 6px);z-index:0}
+main,aside{position:relative}main{isolation:isolate}a{color:var(--phx-cyan)}p{color:var(--muted)}
+h1,h2,h3,.stats strong,.brand{font-family:"Bahnschrift","Arial Narrow","Segoe UI",sans-serif}
+h1{font-weight:900;font-style:italic;text-transform:uppercase;letter-spacing:-.025em;text-shadow:2px 2px 0 #0d5594,0 0 22px #29edff22}
+h2{font-weight:700;color:#f2fbff}h3{font-weight:700}button,input,select{font-family:inherit}
+:focus-visible{outline:3px solid #fff!important;outline-offset:4px!important}
+/* Angular console and the green/yellow selection band. */
+aside{position:fixed;background:linear-gradient(160deg,#102d35 0%,#081322 40%,#07101a 100%);border-right:2px solid #67ee3055;box-shadow:8px 0 40px #0005;z-index:3}
+aside::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--phx-cyan),var(--accent),var(--phx-yellow));box-shadow:0 0 18px #aaff1966}
+.brand{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-decoration:none;transform:skew(-7deg);padding:2px 8px 12px;line-height:1.05;letter-spacing:-1px}
+.brand .phoenix-pretitle{font-size:14px;font-weight:900;letter-spacing:3px;color:#e9fdff;text-shadow:1px 1px 0 #1263b0}
+.brand .phoenix-title{font-size:32px;font-weight:950;font-style:italic;color:#d6ff3a;text-shadow:2px 2px 0 #136134,3px 3px 0 #052339,0 0 20px #9cff1930;white-space:nowrap}
+.brand .phoenix-title b{font-size:43px;color:#fff;text-shadow:2px 2px 0 #148cb3,0 0 15px #29edff55;vertical-align:-2px;margin-left:3px}
+.brand .phoenix-caption{font-size:10px;letter-spacing:4px;color:#71dbe4;margin-top:5px}
+.nav-label{color:#789ba8;font-size:11px;letter-spacing:2px;margin-top:30px}
+aside nav{gap:8px}aside nav a{border:1px solid transparent;border-left:3px solid transparent;border-radius:2px;color:#b8d5df;font-weight:600;padding:12px 13px;transition:background .15s,border-color .15s}
+aside nav a:hover{background:#174048;border-color:#29edff55;color:#fff}
+aside nav a[aria-current=page]{background:linear-gradient(90deg,#61e82426,#124b324d);color:#d9ff8c;border:1px solid #79ef3770;border-left:3px solid var(--accent);box-shadow:inset 0 0 20px #70e9240a,0 0 12px #70e92409}
+.sidebar-note{border-top:1px solid #29edff22;margin-top:auto}.sidebar-note b{color:#aaff89}
+header{position:relative;background:linear-gradient(100deg,#0c2637,#102b3455);border-top:3px solid var(--phx-cyan);border-bottom:1px solid #2bf2d955;padding:22px 26px;margin-top:0;box-shadow:0 -5px 22px #29edff0b}
+header::after{content:"";position:absolute;top:-3px;right:0;width:26%;height:3px;background:var(--accent);box-shadow:0 0 14px #aaff1960}
+header .eyebrow{color:#caff33;letter-spacing:2px;font-weight:700}.eyebrow{color:var(--accent)}
+.source{border:1px solid #42c7c354;border-left:4px solid var(--accent);border-radius:2px;background:linear-gradient(90deg,#193d334a,#071c2f);color:#a9d6df}.source #source{color:#c8ff53;font-weight:600}.source #mode{color:#83dced}
+/* Framed song-selection panels, without obscuring their content. */
+.stats article,.panel,.card{border-radius:3px;border:1px solid #2f7d786b;background:linear-gradient(135deg,#112b37ed,#091724f5);box-shadow:0 6px 22px #0004,inset 0 1px 0 #78c8d10a}
+.panel{border-top:2px solid #40d8bf88}.stats article{position:relative;border-top:3px solid var(--accent);overflow:hidden}
+.stats article::after{content:"";position:absolute;right:-19px;bottom:-18px;width:62px;height:62px;transform:rotate(45deg);border:1px solid #aaff1925;background:#aaff1908}
+.stats article:nth-child(2){border-top-color:var(--phx-cyan)}.stats article:nth-child(3){border-top-color:#f0ff28}.stats article:nth-child(4){border-top-color:#3b96ff}
+.stats span{color:#acd2d8}.stats strong{font-size:34px;font-weight:800;font-style:italic;color:#f4ffe7;line-height:1.15;text-shadow:2px 2px 0 #143d44}
+.stats article:nth-child(2) strong{color:#91f9ff}.stats article:nth-child(3) strong{color:#edff84}
+.card{border-bottom:3px solid #6cd94377;transition:border-color .15s,transform .15s,box-shadow .15s}
+.card:hover{border-color:var(--accent);box-shadow:0 0 18px #86ff1617;transform:translateY(-2px)}.card:nth-child(2){border-bottom-color:#27eaff99}.card:nth-child(3){border-bottom-color:#3a80ffbb}
+.card-icon{border-radius:0;background:linear-gradient(135deg,#9fff23,#27bd60);color:#092219;font-weight:800;clip-path:polygon(0 0,76% 0,100% 24%,100% 100%,24% 100%,0 76%)}
+.card:nth-child(2) .card-icon{background:linear-gradient(135deg,#57f9ff,#1583e5);color:#031e35}.card:nth-child(3) .card-icon{background:linear-gradient(135deg,#588dff,#1350a4);color:#eaffff}.card b{color:#cbff69}.card p,.muted,td small{color:#afccd4}
+/* High-contrast controls follow the lime selection / cyan secondary colors. */
+button,.button,select,input[type=search],input[type=text]{border-radius:3px;border-color:#368f9c80;background-color:#0b2535;color:#e4f8ff}
+button,.button{font-weight:600}button:hover:enabled,.button:hover{background-color:#16424e;border-color:#51f4ff;filter:none}
+button.primary,.song-player .song-play{background:linear-gradient(135deg,#dcff39,#8beb16);border:1px solid #e4ff87;border-bottom:3px solid #438c1e;color:#142b0c;box-shadow:0 0 14px #aaff191a;font-weight:800}
+button.primary:hover:enabled,.song-player .song-play:hover{background:linear-gradient(135deg,#efff84,#bcff38);border-color:#f4ffa9;color:#102606}
+button.danger{color:#ffb4a4;border-color:#b8434b;background:#351c28}button:disabled{opacity:.42;box-shadow:none}
+input[type=checkbox],input[type=radio],progress,.song-player input[type=range]{accent-color:#b3ff21}
+input[type=search]:focus,select:focus{border-color:#58f6ff}select option{background:#0c2030;color:#edfaff}
+fieldset label{border-radius:3px;border-color:#31879066;background:#0a2030}fieldset label:has(:checked){background:linear-gradient(110deg,#61c92022,#124139);border-color:#aeff39;box-shadow:inset 0 0 20px #91ff1b0a}fieldset label:has(:checked) b{color:#d9ff8d}
+/* Dense lists remain readable; bright framing is reserved for controls. */
+table{color:#e2f2f7}th{background:#12343d;color:#b6ffdf;font-weight:700;border-bottom:2px solid #71d82a88;white-space:nowrap}td{border-bottom-color:#2c64714d}tbody tr:nth-child(even){background:#2d6e7c09}tbody tr:hover{background:#398c7820}
+pre{color:#c0e2e7;background:#061521;border-left:2px solid #29edff77;padding:14px}.pagination{color:#8fd3dd}.badge{background:#1d4952;border:1px solid #3d9eb5;color:#c4f7ff;border-radius:3px}
+.ok{color:#baff69}.warning,.song-player-feedback{color:#ffdb70}#status.error{color:#ffaaa1}.song-player .song-play[aria-pressed=true]{background:linear-gradient(135deg,#154752,#0c2e3a);color:#a5fcff;border-color:#32efff;box-shadow:0 0 10px #29edff18}.song-player-time{color:#93cdd7}
+#libraryFrame{background:#050c14;border-radius:3px;border:1px solid #327c7c66}
+html[data-embedded=true],html[data-embedded=true] body{background:#050c14}html[data-embedded=true] body::before{display:none}
+html[data-embedded=true] .panel{background:linear-gradient(135deg,#102834,#091823)}
+@media(max-width:1000px){.brand .phoenix-title{font-size:27px}.brand .phoenix-title b{font-size:36px}.brand .phoenix-caption{letter-spacing:3px}}
+@media(max-width:650px){aside{position:static;border-right:0;border-bottom:2px solid #87ed3e77}aside .brand{padding-bottom:2px}.brand .phoenix-title{font-size:29px}.brand .phoenix-title b{font-size:38px}.brand .phoenix-caption{display:none}aside nav{gap:6px}aside nav a{font-size:13px;padding:9px 10px}header{padding:18px 16px}h1{font-size:29px}.stats strong{font-size:28px}.card:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.card,aside nav a{transition:none}.card:hover{transform:none}}

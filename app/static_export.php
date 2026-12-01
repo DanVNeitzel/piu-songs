@@ -12,7 +12,7 @@ function piu_export_static(string $baseDir, array $result, string $mediaBase): a
     $mediaBase = rtrim($mediaBase, '/') . '/';
     $output = piu_safe_path($baseDir, '_site');
     // Refuse links and foreign files in the public output, even on a repeated build.
-    $publicFiles = ['index.html', 'admin.html', 'optimize_media.html', 'assets/catalog.css', 'assets/catalog.js',
+    $publicFiles = ['index.html', 'admin.html', 'library.html', 'optimize_media.html', 'assets/phoenix2.css', 'assets/catalog.css', 'assets/catalog.js',
         'assets/static-catalog.js', 'assets/media-map.js', 'assets/admin.css', 'assets/admin-core.js', 'assets/admin-media.js', 'assets/admin.js',
         'assets/vendor/ffmpeg/ffmpeg.js', 'assets/vendor/ffmpeg/814.ffmpeg.js', 'assets/vendor/ffmpeg/ffmpeg-core.js',
         'assets/vendor/ffmpeg/ffmpeg-core.wasm', 'assets/vendor/ffmpeg/README.md', 'assets/vendor/ffmpeg/LICENSE.wrapper', 'assets/vendor/ffmpeg/COPYING.GPLv2'];
@@ -32,7 +32,7 @@ function piu_export_static(string $baseDir, array $result, string $mediaBase): a
         if (!copy($source . '/' . $file, $output . '/' . $file)) throw new RuntimeException('Falha ao exportar ' . $file);
     }
     // Old bookmarks also open the public library, without admin controls.
-    if (!copy($source . '/index.html', $output . '/regenerate_songs.html')) throw new RuntimeException('Falha ao exportar página alternativa.');
+    if (!copy($source . '/library.html', $output . '/regenerate_songs.html')) throw new RuntimeException('Falha ao exportar página alternativa.');
     if (file_put_contents($output . '/.nojekyll', '') === false) throw new RuntimeException('Falha ao criar .nojekyll.');
     $snapshot = ['version' => 1, 'published' => true, 'generated_at' => gmdate('Y-m-d\TH:i:s\Z'),
         'media_base_url' => $mediaBase, 'partial' => false, 'library' => $result['library'], 'stats' => $result['stats'],

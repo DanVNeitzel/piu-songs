@@ -2,6 +2,8 @@
 
 ## Central de administração em HTML (sem PHP)
 
+`admin.html` é a página inicial. A raiz do servidor local, o Apache e `index.html` levam à central. A biblioteca permanece integrada no menu **Biblioteca** e também pode ser acessada diretamente em `library.html`. A exportação estática mantém essa mesma navegação.
+
 Abra **Administração** na biblioteca ou acesse `admin.html`. A central oferece visão geral, biblioteca, gerenciador de arquivos, otimização de mídia e download/importação de `songs.json`. `optimize_media.html` abre diretamente a seção de otimização. Não há chamadas a APIs PHP nessas telas.
 
 - **Catálogo publicado:** consulta e downloads funcionam em hospedagem estática, incluindo GitHub Pages. A central não dá acesso de escrita ao servidor nem publica alterações automaticamente.

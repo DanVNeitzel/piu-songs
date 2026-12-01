@@ -13,3 +13,4 @@
 <IfModule mod_deflate.c>
     AddOutputFilterByType DEFLATE application/json text/css application/javascript
 </IfModule>
+DirectoryIndex admin.html index.html index.php

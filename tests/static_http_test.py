@@ -42,13 +42,13 @@ thread.start()
 base = f"http://127.0.0.1:{server.server_port}{PREFIX}"
 try:
     html = urllib.request.urlopen(base).read().decode("utf-8-sig")
-    assert 'data-mode="static"' in html and ".php" not in html
+    assert 'url=admin.html' in html and ".php" not in html
     parser = Assets()
     parser.feed(html)
     for asset in parser.paths:
         assert not asset.startswith("/"), "Asset path must preserve the repository prefix"
         assert urllib.request.urlopen(urllib.parse.urljoin(base, asset)).status == 200
-    for page in ['admin.html', 'optimize_media.html']:
+    for page in ['admin.html', 'library.html', 'optimize_media.html']:
         content = urllib.request.urlopen(base + page).read().decode('utf-8')
         assert '.php' not in content, 'Static administration links to PHP'
         admin_assets = Assets()
