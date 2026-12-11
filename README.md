@@ -1,5 +1,7 @@
 # PIU Songs
 
+Na publicação direta da raiz pelo GitHub Pages, mantenha o arquivo `.nojekyll` versionado. Ele desativa o Jekyll, que ignora arquivos e pastas com nomes terminados em `~`, como `Halloween Party ~Multiverse~`, causando erros 404 nos charts e nas mídias dessas músicas. A exportação para `_site/` já gera seu próprio `.nojekyll`.
+
 ## Central de administração em HTML (sem PHP)
 
 `admin.html` é a página inicial. A raiz do servidor local, o Apache e `index.html` levam à central. A biblioteca permanece integrada no menu **Biblioteca** e também pode ser acessada diretamente em `library.html`. A exportação estática mantém essa mesma navegação.
