@@ -345,6 +345,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1033,
+        "name": "1052 - Love is a Danger Zone 2",
+        "songPath": "./Songs/SHORT CUT/1052 - Love is a Danger Zone 2",
+        "banner": "./Songs/SHORT CUT/1052 - Love is a Danger Zone 2/1052.webp",
+        "sscPath": "./Songs/SHORT CUT/1052 - Love is a Danger Zone 2/1052 - [Short Cut] Love is a Danger Zone 2.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 248,
         "name": "1095 - Napalm",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1095 - Napalm",
@@ -366,6 +374,14 @@
         "songPath": "./Songs/16-FIESTA~FIESTA2/1152 - Pavane",
         "banner": "./Songs/16-FIESTA~FIESTA2/1152 - Pavane/1152.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1152 - Pavane/1152 - Pavane.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1056,
+        "name": "1154 - Energizer",
+        "songPath": "./Songs/SHORT CUT/1154 - Energizer",
+        "banner": "./Songs/SHORT CUT/1154 - Energizer/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1154 - Energizer/STEPS (1).ssc"
     },
     {
         "stageIndex": 0,
@@ -753,7 +769,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -761,7 +777,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 789,
+        "songIndex": 797,
         "name": "16A6 - Repentance",
         "songPath": "./Songs/NEW TUNES/16A6 - Repentance",
         "banner": "./Songs/NEW TUNES/16A6 - Repentance/16A6.webp",
@@ -825,7 +841,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 798,
+        "songIndex": 806,
         "name": "1700 - Red Blossom",
         "songPath": "./Songs/NEW TUNES/1700 - Red Blossom",
         "banner": "./Songs/NEW TUNES/1700 - Red Blossom/1700.webp",
@@ -833,7 +849,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 800,
+        "songIndex": 808,
         "name": "1702 - God Mode 2.0 feat. Skizzo",
         "songPath": "./Songs/NEW TUNES/1702 - God Mode 2.0 feat. Skizzo",
         "banner": "./Songs/NEW TUNES/1702 - God Mode 2.0 feat. Skizzo/1702.webp",
@@ -849,7 +865,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 802,
+        "songIndex": 810,
         "name": "1704 - Autumn Break",
         "songPath": "./Songs/NEW TUNES/1704 - Autumn Break",
         "banner": "./Songs/NEW TUNES/1704 - Autumn Break/1704.webp",
@@ -865,7 +881,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 805,
+        "songIndex": 813,
         "name": "1707 - Novatail",
         "songPath": "./Songs/NEW TUNES/1707 - Novatail",
         "banner": "./Songs/NEW TUNES/1707 - Novatail/1707.webp",
@@ -881,7 +897,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 807,
+        "songIndex": 815,
         "name": "1709 - Bestest Frenemy!",
         "songPath": "./Songs/NEW TUNES/1709 - Bestest Frenemy!",
         "banner": "./Songs/NEW TUNES/1709 - Bestest Frenemy!/1709.webp",
@@ -889,7 +905,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 812,
+        "songIndex": 820,
         "name": "1714 - Quantum Hyperspace",
         "songPath": "./Songs/NEW TUNES/1714 - Quantum Hyperspace",
         "banner": "./Songs/NEW TUNES/1714 - Quantum Hyperspace/1714.webp",
@@ -897,7 +913,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 813,
+        "songIndex": 821,
         "name": "1715 - New World",
         "songPath": "./Songs/NEW TUNES/1715 - New World",
         "banner": "./Songs/NEW TUNES/1715 - New World/1715.webp",
@@ -1553,7 +1569,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 896,
+        "songIndex": 1007,
         "name": "Burning SuperNova feat. neur6sia - Palami",
         "songPath": "./Songs/RISE MIX/Burning SuperNova feat. neur6sia - Palami",
         "banner": "./Songs/RISE MIX/Burning SuperNova feat. neur6sia - Palami/TITLE.webp",
@@ -1561,7 +1577,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 897,
+        "songIndex": 1008,
         "name": "Can I friend you on Bassbook lol - Camellia & Nanahira",
         "songPath": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira",
         "banner": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira/TITLE.webp",
@@ -1569,7 +1585,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 900,
+        "songIndex": 1011,
         "name": "DROP FRONT!ER - xi",
         "songPath": "./Songs/RISE MIX/DROP FRONT!ER - xi",
         "banner": "./Songs/RISE MIX/DROP FRONT!ER - xi/TITLE.webp",
@@ -1577,7 +1593,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 903,
+        "songIndex": 1014,
         "name": "Ercitite - Doin x neur6sia",
         "songPath": "./Songs/RISE MIX/Ercitite - Doin x neur6sia",
         "banner": "./Songs/RISE MIX/Ercitite - Doin x neur6sia/TITLE.webp",
@@ -1601,7 +1617,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 904,
+        "songIndex": 1015,
         "name": "Galactic Metronome - Essbee",
         "songPath": "./Songs/RISE MIX/Galactic Metronome - Essbee",
         "banner": "./Songs/RISE MIX/Galactic Metronome - Essbee/TITLE.webp",
@@ -1609,7 +1625,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 906,
+        "songIndex": 1017,
         "name": "Lucky Star - INFX feat. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta",
         "banner": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta/TITLE.webp",
@@ -1617,10 +1633,202 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 910,
+        "songIndex": 1085,
+        "name": "N003 Lunatic Sounds - Future Dive",
+        "songPath": "./Songs/UCS/N003 Lunatic Sounds - Future Dive",
+        "banner": "./Songs/UCS/N003 Lunatic Sounds - Future Dive/Title.webp",
+        "sscPath": "./Songs/UCS/N003 Lunatic Sounds - Future Dive/Lunatic Sounds - Future Dive.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1086,
+        "name": "N004 MAX - Bleed",
+        "songPath": "./Songs/UCS/N004 MAX - Bleed",
+        "banner": "./Songs/UCS/N004 MAX - Bleed/Title.webp",
+        "sscPath": "./Songs/UCS/N004 MAX - Bleed/MAX - Bleed.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1087,
+        "name": "N007 S.I.D-Sound - Rage of Fire",
+        "songPath": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire",
+        "banner": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire/Title.webp",
+        "sscPath": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire/S.I.D-Sound - Rage of Fire.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1021,
         "name": "Pull me up (Feat. Monya) - Applesoda",
         "songPath": "./Songs/RISE MIX/Pull me up (Feat. Monya) - Applesoda",
         "banner": "./Songs/RISE MIX/Pull me up (Feat. Monya) - Applesoda/TITLE.webp",
         "sscPath": "./Songs/RISE MIX/Pull me up (Feat. Monya) - Applesoda/Single Llv.19.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 906,
+        "name": "Remix (12)",
+        "songPath": "./Songs/REMIX/Remix (12)",
+        "banner": "./Songs/REMIX/Remix (12)/E928.webp",
+        "sscPath": "./Songs/REMIX/Remix (12)/928 - [Remix] EXTRA BanYa Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 909,
+        "name": "Remix (15)",
+        "songPath": "./Songs/REMIX/Remix (15)",
+        "banner": "./Songs/REMIX/Remix (15)/C44-zero.webp",
+        "sscPath": "./Songs/REMIX/Remix (15)/C44 (327) - [Remix] Banya Hard Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 912,
+        "name": "Remix (18)",
+        "songPath": "./Songs/REMIX/Remix (18)",
+        "banner": "./Songs/REMIX/Remix (18)/E54.webp",
+        "sscPath": "./Songs/REMIX/Remix (18)/E54 - [Remix] NX2 K-pop Remix 1.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 918,
+        "name": "Remix (23)",
+        "songPath": "./Songs/REMIX/Remix (23)",
+        "banner": "./Songs/REMIX/Remix (23)/E61.webp",
+        "sscPath": "./Songs/REMIX/Remix (23)/(1) E61 - [Remix] Chopstix & Dance Vibrations Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 920,
+        "name": "Remix (25)",
+        "songPath": "./Songs/REMIX/Remix (25)",
+        "banner": "./Songs/REMIX/Remix (25)/E64.webp",
+        "sscPath": "./Songs/REMIX/Remix (25)/E64 - [Remix] Red Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 930,
+        "name": "Remix (34)",
+        "songPath": "./Songs/REMIX/Remix (34)",
+        "banner": "./Songs/REMIX/Remix (34)/B28.webp",
+        "sscPath": "./Songs/REMIX/Remix (34)/B28 - [Remix] Tream Vook of the War.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 931,
+        "name": "Remix (35)",
+        "songPath": "./Songs/REMIX/Remix (35)",
+        "banner": "./Songs/REMIX/Remix (35)/B29.webp",
+        "sscPath": "./Songs/REMIX/Remix (35)/B29 - [Remix] Banya Classic Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 936,
+        "name": "Remix (4)",
+        "songPath": "./Songs/REMIX/Remix (4)",
+        "banner": "./Songs/REMIX/Remix (4)/13A3.webp",
+        "sscPath": "./Songs/REMIX/Remix (4)/13A3 - [Remix] What Are You Doin.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 944,
+        "name": "Remix (47)",
+        "songPath": "./Songs/REMIX/Remix (47)",
+        "banner": "./Songs/REMIX/Remix (47)/D34.webp",
+        "sscPath": "./Songs/REMIX/Remix (47)/D34 - [Remix] Wi-Ex-Doc-Va.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 946,
+        "name": "Remix (49)",
+        "songPath": "./Songs/REMIX/Remix (49)",
+        "banner": "./Songs/REMIX/Remix (49)/D36.webp",
+        "sscPath": "./Songs/REMIX/Remix (49)/D36 - [Remix] Banya-P Classic Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 960,
+        "name": "Remix (61)",
+        "songPath": "./Songs/REMIX/Remix (61)",
+        "banner": "./Songs/REMIX/Remix (61)/14A1-wide.webp",
+        "sscPath": "./Songs/REMIX/Remix (61)/14A1 - [Remix] Avalanquiem.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 964,
+        "name": "Remix (65)",
+        "songPath": "./Songs/REMIX/Remix (65)",
+        "banner": "./Songs/REMIX/Remix (65)/1033.webp",
+        "sscPath": "./Songs/REMIX/Remix (65)/1033 - [Remix] Papa Helloizing.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 975,
+        "name": "Remix (75)",
+        "songPath": "./Songs/REMIX/Remix (75)",
+        "banner": "./Songs/REMIX/Remix (75)/1132.webp",
+        "sscPath": "./Songs/REMIX/Remix (75)/1132 - [Remix] Everybody Got 2 Know.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 976,
+        "name": "Remix (76)",
+        "songPath": "./Songs/REMIX/Remix (76)",
+        "banner": "./Songs/REMIX/Remix (76)/1133.webp",
+        "sscPath": "./Songs/REMIX/Remix (76)/1133 - [Remix] The Historic Classic Remix A.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 978,
+        "name": "Remix (78)",
+        "songPath": "./Songs/REMIX/Remix (78)",
+        "banner": "./Songs/REMIX/Remix (78)/BANNER.webp",
+        "sscPath": "./Songs/REMIX/Remix (78)/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 979,
+        "name": "Remix (79)",
+        "songPath": "./Songs/REMIX/Remix (79)",
+        "banner": "./Songs/REMIX/Remix (79)/BANNER.webp",
+        "sscPath": "./Songs/REMIX/Remix (79)/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 982,
+        "name": "Remix (81)",
+        "songPath": "./Songs/REMIX/Remix (81)",
+        "banner": "./Songs/REMIX/Remix (81)/F31.webp",
+        "sscPath": "./Songs/REMIX/Remix (81)/F31 - [Remix] The People Didn't Know ''Pumping Up''.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 984,
+        "name": "Remix (83)",
+        "songPath": "./Songs/REMIX/Remix (83)",
+        "banner": "./Songs/REMIX/Remix (83)/F33.webp",
+        "sscPath": "./Songs/REMIX/Remix (83)/F33 - [Remix] Caprice of DJ Otada.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 989,
+        "name": "Remix (88)",
+        "songPath": "./Songs/REMIX/Remix (88)",
+        "banner": "./Songs/REMIX/Remix (88)/F38.webp",
+        "sscPath": "./Songs/REMIX/Remix (88)/F38 - [Remix] Big Metra Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1001,
+        "name": "Remix.4",
+        "songPath": "./Songs/REMIX/Remix.4",
+        "banner": "./Songs/REMIX/Remix.4/F72.webp",
+        "sscPath": "./Songs/REMIX/Remix.4/F72 - [Remix] msgoon RMX Pt.4.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1090,
+        "name": "Yamajet - Over The Ocean",
+        "songPath": "./Songs/UCS/Yamajet - Over The Ocean",
+        "banner": "./Songs/UCS/Yamajet - Over The Ocean/title.webp",
+        "sscPath": "./Songs/UCS/Yamajet - Over The Ocean/41 - Yamajet - Over The Ocean.ssc"
     }
 ]

@@ -225,6 +225,38 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1031,
+        "name": "1050 - Final Audition Episode 2-X",
+        "songPath": "./Songs/SHORT CUT/1050 - Final Audition Episode 2-X",
+        "banner": "./Songs/SHORT CUT/1050 - Final Audition Episode 2-X/1050.webp",
+        "sscPath": "./Songs/SHORT CUT/1050 - Final Audition Episode 2-X/1050 - [Short Cut] Final Audition 2-X.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1032,
+        "name": "1051 - Love is a Danger Zone",
+        "songPath": "./Songs/SHORT CUT/1051 - Love is a Danger Zone",
+        "banner": "./Songs/SHORT CUT/1051 - Love is a Danger Zone/1051.webp",
+        "sscPath": "./Songs/SHORT CUT/1051 - Love is a Danger Zone/1051 - [Short Cut] Love is a Danger Zone.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1035,
+        "name": "1054 - Chiken Wing",
+        "songPath": "./Songs/SHORT CUT/1054 - Chiken Wing",
+        "banner": "./Songs/SHORT CUT/1054 - Chiken Wing/1054.webp",
+        "sscPath": "./Songs/SHORT CUT/1054 - Chiken Wing/1054 - [Short Cut] Chicken Wing.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1039,
+        "name": "1058 - Witch Doctor",
+        "songPath": "./Songs/SHORT CUT/1058 - Witch Doctor",
+        "banner": "./Songs/SHORT CUT/1058 - Witch Doctor/1058.webp",
+        "sscPath": "./Songs/SHORT CUT/1058 - Witch Doctor/1058 - [Short Cut] Witch Doctor.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 253,
         "name": "1104 - Take Out",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1104 - Take Out",
@@ -294,6 +326,14 @@
         "songPath": "./Songs/16-FIESTA~FIESTA2/1157 - Energy (Alternate Version)",
         "banner": "./Songs/16-FIESTA~FIESTA2/1157 - Energy (Alternate Version)/1157.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1157 - Energy (Alternate Version)/1157 - Energy (Alternate Version).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1060,
+        "name": "1158 - Kill Them",
+        "songPath": "./Songs/SHORT CUT/1158 - Kill Them",
+        "banner": "./Songs/SHORT CUT/1158 - Kill Them/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1158 - Kill Them/STEPS (1).ssc"
     },
     {
         "stageIndex": 0,
@@ -641,7 +681,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 791,
+        "songIndex": 799,
         "name": "16A8 - Solfeggietto",
         "songPath": "./Songs/NEW TUNES/16A8 - Solfeggietto",
         "banner": "./Songs/NEW TUNES/16A8 - Solfeggietto/16A8.webp",
@@ -681,7 +721,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 805,
+        "songIndex": 813,
         "name": "1707 - Novatail",
         "songPath": "./Songs/NEW TUNES/1707 - Novatail",
         "banner": "./Songs/NEW TUNES/1707 - Novatail/1707.webp",
@@ -697,7 +737,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 810,
+        "songIndex": 818,
         "name": "1712 - Parapara Achuku Dancing2Night",
         "songPath": "./Songs/NEW TUNES/1712 - Parapara Achuku Dancing2Night",
         "banner": "./Songs/NEW TUNES/1712 - Parapara Achuku Dancing2Night/1712.webp",
@@ -705,7 +745,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 814,
+        "songIndex": 822,
         "name": "1716 - Fairy Dash",
         "songPath": "./Songs/NEW TUNES/1716 - Fairy Dash",
         "banner": "./Songs/NEW TUNES/1716 - Fairy Dash/1716.webp",
@@ -713,7 +753,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 816,
+        "songIndex": 824,
         "name": "1718 - Kokugen Kairou Labyrinth",
         "songPath": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth",
         "banner": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth/1718.webp",
@@ -769,7 +809,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 829,
+        "songIndex": 837,
         "name": "1746 - Dead Soul",
         "songPath": "./Songs/NEW TUNES/1746 - Dead Soul",
         "banner": "./Songs/NEW TUNES/1746 - Dead Soul/1746.webp",
@@ -777,7 +817,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 830,
+        "songIndex": 838,
         "name": "1747 - Reveil a",
         "songPath": "./Songs/NEW TUNES/1747 - Reveil a",
         "banner": "./Songs/NEW TUNES/1747 - Reveil a/1747.webp",
@@ -1465,7 +1505,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 898,
+        "songIndex": 1009,
         "name": "Chess and Chase - litmus ft. CielA",
         "songPath": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA",
         "banner": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA/TITLE.webp",
@@ -1473,7 +1513,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 901,
+        "songIndex": 1012,
         "name": "Dizzy Dance, Street Light - WyvernP feat. Chobom1221",
         "songPath": "./Songs/RISE MIX/Dizzy Dance, Street Light - WyvernP feat. Chobom1221",
         "banner": "./Songs/RISE MIX/Dizzy Dance, Street Light - WyvernP feat. Chobom1221/TITLE.webp",
@@ -1481,7 +1521,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 902,
+        "songIndex": 1013,
         "name": "Entrance - ICE",
         "songPath": "./Songs/RISE MIX/Entrance - ICE",
         "banner": "./Songs/RISE MIX/Entrance - ICE/TITLE.webp",
@@ -1505,7 +1545,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 905,
+        "songIndex": 1016,
         "name": "Kings Tomb - r300k",
         "songPath": "./Songs/RISE MIX/Kings Tomb - r300k",
         "banner": "./Songs/RISE MIX/Kings Tomb - r300k/TITLE.webp",
@@ -1513,7 +1553,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 907,
+        "songIndex": 1018,
         "name": "Morrighan - ryhki",
         "songPath": "./Songs/RISE MIX/Morrighan - ryhki",
         "banner": "./Songs/RISE MIX/Morrighan - ryhki/10045.webp",
@@ -1537,7 +1577,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 909,
+        "songIndex": 1020,
         "name": "Pastry mix - Sobrem",
         "songPath": "./Songs/RISE MIX/Pastry mix - Sobrem",
         "banner": "./Songs/RISE MIX/Pastry mix - Sobrem/TITLE.webp",
@@ -1545,7 +1585,95 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 912,
+        "songIndex": 918,
+        "name": "Remix (23)",
+        "songPath": "./Songs/REMIX/Remix (23)",
+        "banner": "./Songs/REMIX/Remix (23)/E61.webp",
+        "sscPath": "./Songs/REMIX/Remix (23)/(1) E61 - [Remix] Chopstix & Dance Vibrations Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 922,
+        "name": "Remix (27)",
+        "songPath": "./Songs/REMIX/Remix (27)",
+        "banner": "./Songs/REMIX/Remix (27)/EF921.webp",
+        "sscPath": "./Songs/REMIX/Remix (27)/EF921 - [Remix] Mr. Firefighter & Beat of The War 2 Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 925,
+        "name": "Remix (3)",
+        "songPath": "./Songs/REMIX/Remix (3)",
+        "banner": "./Songs/REMIX/Remix (3)/13A2.webp",
+        "sscPath": "./Songs/REMIX/Remix (3)/13A2 - [Remix] Infinity RMX.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 937,
+        "name": "Remix (40)",
+        "songPath": "./Songs/REMIX/Remix (40)",
+        "banner": "./Songs/REMIX/Remix (40)/119.webp",
+        "sscPath": "./Songs/REMIX/Remix (40)/B53 (119) - [Remix] Turbo Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 944,
+        "name": "Remix (47)",
+        "songPath": "./Songs/REMIX/Remix (47)",
+        "banner": "./Songs/REMIX/Remix (47)/D34.webp",
+        "sscPath": "./Songs/REMIX/Remix (47)/D34 - [Remix] Wi-Ex-Doc-Va.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 955,
+        "name": "Remix (57)",
+        "songPath": "./Songs/REMIX/Remix (57)",
+        "banner": "./Songs/REMIX/Remix (57)/122.webp",
+        "sscPath": "./Songs/REMIX/Remix (57)/122 - [Remix] 1st Battle Techno.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 957,
+        "name": "Remix (59)",
+        "songPath": "./Songs/REMIX/Remix (59)",
+        "banner": "./Songs/REMIX/Remix (59)/415.webp",
+        "sscPath": "./Songs/REMIX/Remix (59)/415 - [Remix] Sechskies Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 974,
+        "name": "Remix (74)",
+        "songPath": "./Songs/REMIX/Remix (74)",
+        "banner": "./Songs/REMIX/Remix (74)/1131.webp",
+        "sscPath": "./Songs/REMIX/Remix (74)/1131 - [Remix] Vacuum Cleaner.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 997,
+        "name": "Remix (95)",
+        "songPath": "./Songs/REMIX/Remix (95)",
+        "banner": "./Songs/REMIX/Remix (95)/F71.webp",
+        "sscPath": "./Songs/REMIX/Remix (95)/F71 - Scream Song.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1003,
+        "name": "Remix.6",
+        "songPath": "./Songs/REMIX/Remix.6",
+        "banner": "./Songs/REMIX/Remix.6/1039.webp",
+        "sscPath": "./Songs/REMIX/Remix.6/1039 - [Remix] msgoon RMX pt.6.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1005,
+        "name": "Remix.M",
+        "songPath": "./Songs/REMIX/Remix.M",
+        "banner": "./Songs/REMIX/Remix.M/C41.webp",
+        "sscPath": "./Songs/REMIX/Remix.M/C41 - [Remix] Love Is A Danger Zone - Try To B.P.M.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1023,
         "name": "Save Yourself  litmus ft. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta",
         "banner": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta/10109.webp",
@@ -1553,7 +1681,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 913,
+        "songIndex": 1024,
         "name": "Skybound - Yamajet",
         "songPath": "./Songs/RISE MIX/Skybound - Yamajet",
         "banner": "./Songs/RISE MIX/Skybound - Yamajet/TITLE.webp",
@@ -1561,7 +1689,15 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 916,
+        "songIndex": 1088,
+        "name": "Two Faced Lovers",
+        "songPath": "./Songs/UCS/Two Faced Lovers",
+        "banner": "./Songs/UCS/Two Faced Lovers/Two Faced Lovers.webp",
+        "sscPath": "./Songs/UCS/Two Faced Lovers/Two Faced Lovers.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1027,
         "name": "Unfelicitas - Fiverwater",
         "songPath": "./Songs/RISE MIX/Unfelicitas - Fiverwater",
         "banner": "./Songs/RISE MIX/Unfelicitas - Fiverwater/TITLE.webp",
@@ -1569,7 +1705,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 917,
+        "songIndex": 1028,
         "name": "We Love Your Step - EmoCosine",
         "songPath": "./Songs/RISE MIX/We Love Your Step - EmoCosine",
         "banner": "./Songs/RISE MIX/We Love Your Step - EmoCosine/title.webp",

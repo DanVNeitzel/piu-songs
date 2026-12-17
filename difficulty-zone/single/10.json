@@ -281,7 +281,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 877,
+        "songIndex": 885,
         "name": "(10)E0000B19-Canon D",
         "songPath": "./Songs/ORIGINAL/(10)E0000B19-Canon D",
         "banner": "./Songs/ORIGINAL/(10)E0000B19-Canon D/B19.webp",
@@ -289,7 +289,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 879,
+        "songIndex": 887,
         "name": "(11)E0000711-Winter",
         "songPath": "./Songs/ORIGINAL/(11)E0000711-Winter",
         "banner": "./Songs/ORIGINAL/(11)E0000711-Winter/711.webp",
@@ -297,7 +297,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 891,
+        "songIndex": 899,
         "name": "(19)E00001122-Allegro Con Fuoco",
         "songPath": "./Songs/ORIGINAL/(19)E00001122-Allegro Con Fuoco",
         "banner": "./Songs/ORIGINAL/(19)E00001122-Allegro Con Fuoco/1122.webp",
@@ -465,6 +465,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1053,
+        "name": "1151 - Bullfighter's Song",
+        "songPath": "./Songs/SHORT CUT/1151 - Bullfighter's Song",
+        "banner": "./Songs/SHORT CUT/1151 - Bullfighter's Song/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1151 - Bullfighter's Song/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 280,
         "name": "1152 - Pavane",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1152 - Pavane",
@@ -478,6 +486,14 @@
         "songPath": "./Songs/08-1ST~ZERO/13 Caution",
         "banner": "./Songs/08-1ST~ZERO/13 Caution/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/13 Caution/Caution.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1076,
+        "name": "14F0 - Heavy Rotation (cover)",
+        "songPath": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)",
+        "banner": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)/14F0.webp",
+        "sscPath": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)/14F0 - Heavy Rotation (cover).ssc"
     },
     {
         "stageIndex": 0,
@@ -801,7 +817,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -809,7 +825,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 789,
+        "songIndex": 797,
         "name": "16A6 - Repentance",
         "songPath": "./Songs/NEW TUNES/16A6 - Repentance",
         "banner": "./Songs/NEW TUNES/16A6 - Repentance/16A6.webp",
@@ -825,7 +841,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 809,
+        "songIndex": 817,
         "name": "1711 - NEVER GIVE UP!",
         "songPath": "./Songs/NEW TUNES/1711 - NEVER GIVE UP!",
         "banner": "./Songs/NEW TUNES/1711 - NEVER GIVE UP!/1711.webp",
@@ -833,7 +849,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 811,
+        "songIndex": 819,
         "name": "1713 - 2step baby",
         "songPath": "./Songs/NEW TUNES/1713 - 2step baby",
         "banner": "./Songs/NEW TUNES/1713 - 2step baby/1713.webp",
@@ -849,7 +865,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 829,
+        "songIndex": 837,
         "name": "1746 - Dead Soul",
         "songPath": "./Songs/NEW TUNES/1746 - Dead Soul",
         "banner": "./Songs/NEW TUNES/1746 - Dead Soul/1746.webp",
@@ -1129,7 +1145,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 897,
+        "songIndex": 1008,
         "name": "Can I friend you on Bassbook lol - Camellia & Nanahira",
         "songPath": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira",
         "banner": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira/TITLE.webp",
@@ -1193,10 +1209,114 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 904,
+        "songIndex": 1015,
         "name": "Galactic Metronome - Essbee",
         "songPath": "./Songs/RISE MIX/Galactic Metronome - Essbee",
         "banner": "./Songs/RISE MIX/Galactic Metronome - Essbee/TITLE.webp",
         "sscPath": "./Songs/RISE MIX/Galactic Metronome - Essbee/Single Lv24.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 789,
+        "name": "N001 Brown Eyed Girls - Abracadabra",
+        "songPath": "./Songs/K-POP/N001 Brown Eyed Girls - Abracadabra",
+        "banner": "./Songs/K-POP/N001 Brown Eyed Girls - Abracadabra/Title.webp",
+        "sscPath": "./Songs/K-POP/N001 Brown Eyed Girls - Abracadabra/Brown Eyed Girls - Abracadabra.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1087,
+        "name": "N007 S.I.D-Sound - Rage of Fire",
+        "songPath": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire",
+        "banner": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire/Title.webp",
+        "sscPath": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire/S.I.D-Sound - Rage of Fire.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 920,
+        "name": "Remix (25)",
+        "songPath": "./Songs/REMIX/Remix (25)",
+        "banner": "./Songs/REMIX/Remix (25)/E64.webp",
+        "sscPath": "./Songs/REMIX/Remix (25)/E64 - [Remix] Red Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 926,
+        "name": "Remix (30)",
+        "songPath": "./Songs/REMIX/Remix (30)",
+        "banner": "./Songs/REMIX/Remix (30)/223.webp",
+        "sscPath": "./Songs/REMIX/Remix (30)/223 - [Remix] SM Town Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 930,
+        "name": "Remix (34)",
+        "songPath": "./Songs/REMIX/Remix (34)",
+        "banner": "./Songs/REMIX/Remix (34)/B28.webp",
+        "sscPath": "./Songs/REMIX/Remix (34)/B28 - [Remix] Tream Vook of the War.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 931,
+        "name": "Remix (35)",
+        "songPath": "./Songs/REMIX/Remix (35)",
+        "banner": "./Songs/REMIX/Remix (35)/B29.webp",
+        "sscPath": "./Songs/REMIX/Remix (35)/B29 - [Remix] Banya Classic Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 944,
+        "name": "Remix (47)",
+        "songPath": "./Songs/REMIX/Remix (47)",
+        "banner": "./Songs/REMIX/Remix (47)/D34.webp",
+        "sscPath": "./Songs/REMIX/Remix (47)/D34 - [Remix] Wi-Ex-Doc-Va.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 974,
+        "name": "Remix (74)",
+        "songPath": "./Songs/REMIX/Remix (74)",
+        "banner": "./Songs/REMIX/Remix (74)/1131.webp",
+        "sscPath": "./Songs/REMIX/Remix (74)/1131 - [Remix] Vacuum Cleaner.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 975,
+        "name": "Remix (75)",
+        "songPath": "./Songs/REMIX/Remix (75)",
+        "banner": "./Songs/REMIX/Remix (75)/1132.webp",
+        "sscPath": "./Songs/REMIX/Remix (75)/1132 - [Remix] Everybody Got 2 Know.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 978,
+        "name": "Remix (78)",
+        "songPath": "./Songs/REMIX/Remix (78)",
+        "banner": "./Songs/REMIX/Remix (78)/BANNER.webp",
+        "sscPath": "./Songs/REMIX/Remix (78)/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 999,
+        "name": "Remix.2",
+        "songPath": "./Songs/REMIX/Remix.2",
+        "banner": "./Songs/REMIX/Remix.2/F45.webp",
+        "sscPath": "./Songs/REMIX/Remix.2/F45 - [Remix] Msgoon RMX Pt.2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1001,
+        "name": "Remix.4",
+        "songPath": "./Songs/REMIX/Remix.4",
+        "banner": "./Songs/REMIX/Remix.4/F72.webp",
+        "sscPath": "./Songs/REMIX/Remix.4/F72 - [Remix] msgoon RMX Pt.4.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 794,
+        "name": "SN104 - Jumping",
+        "songPath": "./Songs/K-POP/SN104 - Jumping",
+        "banner": "./Songs/K-POP/SN104 - Jumping/SN104.webp",
+        "sscPath": "./Songs/K-POP/SN104 - Jumping/SN104 - Jumping.ssc"
     }
 ]

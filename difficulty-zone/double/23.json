@@ -401,7 +401,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -409,7 +409,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 789,
+        "songIndex": 797,
         "name": "16A6 - Repentance",
         "songPath": "./Songs/NEW TUNES/16A6 - Repentance",
         "banner": "./Songs/NEW TUNES/16A6 - Repentance/16A6.webp",
@@ -417,7 +417,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 790,
+        "songIndex": 798,
         "name": "16A7 - The Reverie",
         "songPath": "./Songs/NEW TUNES/16A7 - The Reverie",
         "banner": "./Songs/NEW TUNES/16A7 - The Reverie/16A7.webp",
@@ -481,7 +481,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 802,
+        "songIndex": 810,
         "name": "1704 - Autumn Break",
         "songPath": "./Songs/NEW TUNES/1704 - Autumn Break",
         "banner": "./Songs/NEW TUNES/1704 - Autumn Break/1704.webp",
@@ -497,7 +497,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 812,
+        "songIndex": 820,
         "name": "1714 - Quantum Hyperspace",
         "songPath": "./Songs/NEW TUNES/1714 - Quantum Hyperspace",
         "banner": "./Songs/NEW TUNES/1714 - Quantum Hyperspace/1714.webp",
@@ -505,7 +505,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 814,
+        "songIndex": 822,
         "name": "1716 - Fairy Dash",
         "songPath": "./Songs/NEW TUNES/1716 - Fairy Dash",
         "banner": "./Songs/NEW TUNES/1716 - Fairy Dash/1716.webp",
@@ -1145,7 +1145,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 899,
+        "songIndex": 1010,
         "name": "Cynical - RiraN ft. Negoto Bunnyla",
         "songPath": "./Songs/RISE MIX/Cynical - RiraN ft. Negoto Bunnyla",
         "banner": "./Songs/RISE MIX/Cynical - RiraN ft. Negoto Bunnyla/TITLE.webp",
@@ -1153,7 +1153,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 901,
+        "songIndex": 1012,
         "name": "Dizzy Dance, Street Light - WyvernP feat. Chobom1221",
         "songPath": "./Songs/RISE MIX/Dizzy Dance, Street Light - WyvernP feat. Chobom1221",
         "banner": "./Songs/RISE MIX/Dizzy Dance, Street Light - WyvernP feat. Chobom1221/TITLE.webp",
@@ -1161,7 +1161,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 903,
+        "songIndex": 1014,
         "name": "Ercitite - Doin x neur6sia",
         "songPath": "./Songs/RISE MIX/Ercitite - Doin x neur6sia",
         "banner": "./Songs/RISE MIX/Ercitite - Doin x neur6sia/TITLE.webp",
@@ -1169,7 +1169,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 908,
+        "songIndex": 1019,
         "name": "PHYSALIS  - TAG",
         "songPath": "./Songs/RISE MIX/PHYSALIS  - TAG",
         "banner": "./Songs/RISE MIX/PHYSALIS  - TAG/TITLE.webp",
@@ -1177,7 +1177,47 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 911,
+        "songIndex": 921,
+        "name": "Remix (26)",
+        "songPath": "./Songs/REMIX/Remix (26)",
+        "banner": "./Songs/REMIX/Remix (26)/E100.webp",
+        "sscPath": "./Songs/REMIX/Remix (26)/E100 - [Remix] Final Audition 3 & Chimera Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 940,
+        "name": "Remix (43)",
+        "songPath": "./Songs/REMIX/Remix (43)",
+        "banner": "./Songs/REMIX/Remix (43)/B56.webp",
+        "sscPath": "./Songs/REMIX/Remix (43)/B56 - [Remix] Banya Hip Hop Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 944,
+        "name": "Remix (47)",
+        "songPath": "./Songs/REMIX/Remix (47)",
+        "banner": "./Songs/REMIX/Remix (47)/D34.webp",
+        "sscPath": "./Songs/REMIX/Remix (47)/D34 - [Remix] Wi-Ex-Doc-Va.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 971,
+        "name": "Remix (71)",
+        "songPath": "./Songs/REMIX/Remix (71)",
+        "banner": "./Songs/REMIX/Remix (71)/1047.webp",
+        "sscPath": "./Songs/REMIX/Remix (71)/1047 - [Remix] Pump It Up With You.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1005,
+        "name": "Remix.M",
+        "songPath": "./Songs/REMIX/Remix.M",
+        "banner": "./Songs/REMIX/Remix.M/C41.webp",
+        "sscPath": "./Songs/REMIX/Remix.M/C41 - [Remix] Love Is A Danger Zone - Try To B.P.M.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1022,
         "name": "Rise Up (feat. Miori Celesta) - memme",
         "songPath": "./Songs/RISE MIX/Rise Up (feat. Miori Celesta) - memme",
         "banner": "./Songs/RISE MIX/Rise Up (feat. Miori Celesta) - memme/TITLE.webp",
@@ -1185,7 +1225,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 914,
+        "songIndex": 1025,
         "name": "Sylaphz - onoken",
         "songPath": "./Songs/RISE MIX/Sylaphz - onoken",
         "banner": "./Songs/RISE MIX/Sylaphz - onoken/TITLE.webp",
@@ -1193,7 +1233,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 916,
+        "songIndex": 1027,
         "name": "Unfelicitas - Fiverwater",
         "songPath": "./Songs/RISE MIX/Unfelicitas - Fiverwater",
         "banner": "./Songs/RISE MIX/Unfelicitas - Fiverwater/TITLE.webp",
@@ -1201,7 +1241,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 917,
+        "songIndex": 1028,
         "name": "We Love Your Step - EmoCosine",
         "songPath": "./Songs/RISE MIX/We Love Your Step - EmoCosine",
         "banner": "./Songs/RISE MIX/We Love Your Step - EmoCosine/title.webp",

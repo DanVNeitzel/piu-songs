@@ -137,6 +137,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1040,
+        "name": "1059 - Exceed 2 Opening",
+        "songPath": "./Songs/SHORT CUT/1059 - Exceed 2 Opening",
+        "banner": "./Songs/SHORT CUT/1059 - Exceed 2 Opening/1059.webp",
+        "sscPath": "./Songs/SHORT CUT/1059 - Exceed 2 Opening/1059 - [Short Cut] Exceed 2 Opening.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 253,
         "name": "1104 - Take Out",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1104 - Take Out",
@@ -166,6 +174,14 @@
         "songPath": "./Songs/16-FIESTA~FIESTA2/1117 - No.3",
         "banner": "./Songs/16-FIESTA~FIESTA2/1117 - No.3/1117.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1117 - No.3/1117 - No.3.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1074,
+        "name": "14E6 - Prime Opening",
+        "songPath": "./Songs/SHORT CUT/14E6 - Prime Opening",
+        "banner": "./Songs/SHORT CUT/14E6 - Prime Opening/14E6.webp",
+        "sscPath": "./Songs/SHORT CUT/14E6 - Prime Opening/14E6 - [Short Cut] Prime Opening.ssc"
     },
     {
         "stageIndex": 0,
@@ -713,7 +729,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -721,7 +737,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 789,
+        "songIndex": 797,
         "name": "16A6 - Repentance",
         "songPath": "./Songs/NEW TUNES/16A6 - Repentance",
         "banner": "./Songs/NEW TUNES/16A6 - Repentance/16A6.webp",
@@ -729,7 +745,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 790,
+        "songIndex": 798,
         "name": "16A7 - The Reverie",
         "songPath": "./Songs/NEW TUNES/16A7 - The Reverie",
         "banner": "./Songs/NEW TUNES/16A7 - The Reverie/16A7.webp",
@@ -761,7 +777,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 803,
+        "songIndex": 811,
         "name": "1705 - Ultimatum",
         "songPath": "./Songs/NEW TUNES/1705 - Ultimatum",
         "banner": "./Songs/NEW TUNES/1705 - Ultimatum/1705.webp",
@@ -1614,5 +1630,37 @@
         "songPath": "./Songs/13-NX~NXA/F11 - Uprock",
         "banner": "./Songs/13-NX~NXA/F11 - Uprock/F11.webp",
         "sscPath": "./Songs/13-NX~NXA/F11 - Uprock/F11 - Uprock.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 918,
+        "name": "Remix (23)",
+        "songPath": "./Songs/REMIX/Remix (23)",
+        "banner": "./Songs/REMIX/Remix (23)/E61.webp",
+        "sscPath": "./Songs/REMIX/Remix (23)/(1) E61 - [Remix] Chopstix & Dance Vibrations Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 961,
+        "name": "Remix (62)",
+        "songPath": "./Songs/REMIX/Remix (62)",
+        "banner": "./Songs/REMIX/Remix (62)/14A2-wide.webp",
+        "sscPath": "./Songs/REMIX/Remix (62)/14A2 - PARADOXX.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 974,
+        "name": "Remix (74)",
+        "songPath": "./Songs/REMIX/Remix (74)",
+        "banner": "./Songs/REMIX/Remix (74)/1131.webp",
+        "sscPath": "./Songs/REMIX/Remix (74)/1131 - [Remix] Vacuum Cleaner.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 977,
+        "name": "Remix (77)",
+        "songPath": "./Songs/REMIX/Remix (77)",
+        "banner": "./Songs/REMIX/Remix (77)/1134.webp",
+        "sscPath": "./Songs/REMIX/Remix (77)/1134 - [Remix] The Historic Classic Remix B.ssc"
     }
 ]

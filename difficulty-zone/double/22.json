@@ -153,6 +153,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1044,
+        "name": "1063 - Pumptris 8bit Ver",
+        "songPath": "./Songs/SHORT CUT/1063 - Pumptris 8bit Ver",
+        "banner": "./Songs/SHORT CUT/1063 - Pumptris 8bit Ver/1063.webp",
+        "sscPath": "./Songs/SHORT CUT/1063 - Pumptris 8bit Ver/1063 - [Short Cut] Pumptris 8bit Ver.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 247,
         "name": "1094 - Tepris",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1094 - Tepris",
@@ -190,6 +198,14 @@
         "songPath": "./Songs/16-FIESTA~FIESTA2/1152 - Pavane",
         "banner": "./Songs/16-FIESTA~FIESTA2/1152 - Pavane/1152.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1152 - Pavane/1152 - Pavane.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1056,
+        "name": "1154 - Energizer",
+        "songPath": "./Songs/SHORT CUT/1154 - Energizer",
+        "banner": "./Songs/SHORT CUT/1154 - Energizer/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1154 - Energizer/STEPS (1).ssc"
     },
     {
         "stageIndex": 0,
@@ -601,7 +617,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 816,
+        "songIndex": 824,
         "name": "1718 - Kokugen Kairou Labyrinth",
         "songPath": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth",
         "banner": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth/1718.webp",
@@ -1177,7 +1193,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 895,
+        "songIndex": 1006,
         "name": "Antique Serenade - Abel",
         "songPath": "./Songs/RISE MIX/Antique Serenade - Abel",
         "banner": "./Songs/RISE MIX/Antique Serenade - Abel/TITLE.webp",
@@ -1185,7 +1201,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 896,
+        "songIndex": 1007,
         "name": "Burning SuperNova feat. neur6sia - Palami",
         "songPath": "./Songs/RISE MIX/Burning SuperNova feat. neur6sia - Palami",
         "banner": "./Songs/RISE MIX/Burning SuperNova feat. neur6sia - Palami/TITLE.webp",
@@ -1209,7 +1225,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 907,
+        "songIndex": 1018,
         "name": "Morrighan - ryhki",
         "songPath": "./Songs/RISE MIX/Morrighan - ryhki",
         "banner": "./Songs/RISE MIX/Morrighan - ryhki/10045.webp",
@@ -1233,7 +1249,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 909,
+        "songIndex": 1020,
         "name": "Pastry mix - Sobrem",
         "songPath": "./Songs/RISE MIX/Pastry mix - Sobrem",
         "banner": "./Songs/RISE MIX/Pastry mix - Sobrem/TITLE.webp",
@@ -1241,7 +1257,63 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 913,
+        "songIndex": 918,
+        "name": "Remix (23)",
+        "songPath": "./Songs/REMIX/Remix (23)",
+        "banner": "./Songs/REMIX/Remix (23)/E61.webp",
+        "sscPath": "./Songs/REMIX/Remix (23)/(1) E61 - [Remix] Chopstix & Dance Vibrations Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 930,
+        "name": "Remix (34)",
+        "songPath": "./Songs/REMIX/Remix (34)",
+        "banner": "./Songs/REMIX/Remix (34)/B28.webp",
+        "sscPath": "./Songs/REMIX/Remix (34)/B28 - [Remix] Tream Vook of the War.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 978,
+        "name": "Remix (78)",
+        "songPath": "./Songs/REMIX/Remix (78)",
+        "banner": "./Songs/REMIX/Remix (78)/BANNER.webp",
+        "sscPath": "./Songs/REMIX/Remix (78)/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 979,
+        "name": "Remix (79)",
+        "songPath": "./Songs/REMIX/Remix (79)",
+        "banner": "./Songs/REMIX/Remix (79)/BANNER.webp",
+        "sscPath": "./Songs/REMIX/Remix (79)/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 984,
+        "name": "Remix (83)",
+        "songPath": "./Songs/REMIX/Remix (83)",
+        "banner": "./Songs/REMIX/Remix (83)/F33.webp",
+        "sscPath": "./Songs/REMIX/Remix (83)/F33 - [Remix] Caprice of DJ Otada.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 991,
+        "name": "Remix (9)",
+        "songPath": "./Songs/REMIX/Remix (9)",
+        "banner": "./Songs/REMIX/Remix (9)/925.webp",
+        "sscPath": "./Songs/REMIX/Remix (9)/925 - [Remix] E-Pak-Sa Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 997,
+        "name": "Remix (95)",
+        "songPath": "./Songs/REMIX/Remix (95)",
+        "banner": "./Songs/REMIX/Remix (95)/F71.webp",
+        "sscPath": "./Songs/REMIX/Remix (95)/F71 - Scream Song.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1024,
         "name": "Skybound - Yamajet",
         "songPath": "./Songs/RISE MIX/Skybound - Yamajet",
         "banner": "./Songs/RISE MIX/Skybound - Yamajet/TITLE.webp",
@@ -1249,7 +1321,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 917,
+        "songIndex": 1028,
         "name": "We Love Your Step - EmoCosine",
         "songPath": "./Songs/RISE MIX/We Love Your Step - EmoCosine",
         "banner": "./Songs/RISE MIX/We Love Your Step - EmoCosine/title.webp",

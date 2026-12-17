@@ -1,7 +1,7 @@
 [
     {
         "stageIndex": 0,
-        "songIndex": 851,
+        "songIndex": 859,
         "name": "(01)E00001661-Bon Bon Chocolat",
         "songPath": "./Songs/ORIGINAL/(01)E00001661-Bon Bon Chocolat",
         "banner": "./Songs/ORIGINAL/(01)E00001661-Bon Bon Chocolat/1661.webp",
@@ -473,7 +473,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 877,
+        "songIndex": 885,
         "name": "(10)E0000B19-Canon D",
         "songPath": "./Songs/ORIGINAL/(10)E0000B19-Canon D",
         "banner": "./Songs/ORIGINAL/(10)E0000B19-Canon D/B19.webp",
@@ -481,7 +481,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 882,
+        "songIndex": 890,
         "name": "(13)E0000405-Mr. Larpus",
         "songPath": "./Songs/ORIGINAL/(13)E0000405-Mr. Larpus",
         "banner": "./Songs/ORIGINAL/(13)E0000405-Mr. Larpus/405.webp",
@@ -489,7 +489,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 889,
+        "songIndex": 897,
         "name": "(18)E00001210-Kitty Cat",
         "songPath": "./Songs/ORIGINAL/(18)E00001210-Kitty Cat",
         "banner": "./Songs/ORIGINAL/(18)E00001210-Kitty Cat/1210.webp",
@@ -689,7 +689,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 892,
+        "songIndex": 900,
         "name": "(20)E00001481-Bad Apple!! feat. Nomico",
         "songPath": "./Songs/ORIGINAL/(20)E00001481-Bad Apple!! feat. Nomico",
         "banner": "./Songs/ORIGINAL/(20)E00001481-Bad Apple!! feat. Nomico/1481.webp",
@@ -702,6 +702,14 @@
         "songPath": "./Songs/17-PRIME/(3) 1403 - Latino Virus",
         "banner": "./Songs/17-PRIME/(3) 1403 - Latino Virus/1403.webp",
         "sscPath": "./Songs/17-PRIME/(3) 1403 - Latino Virus/1403 - Latino-Virus.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 788,
+        "name": "01.- 9MUSES - Dolls",
+        "songPath": "./Songs/K-POP/01.- 9MUSES - Dolls",
+        "banner": "./Songs/K-POP/01.- 9MUSES - Dolls/IMAGE.webp",
+        "sscPath": "./Songs/K-POP/01.- 9MUSES - Dolls/01 - Dolls.ssc"
     },
     {
         "stageIndex": 0,
@@ -1385,7 +1393,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 789,
+        "songIndex": 797,
         "name": "16A6 - Repentance",
         "songPath": "./Songs/NEW TUNES/16A6 - Repentance",
         "banner": "./Songs/NEW TUNES/16A6 - Repentance/16A6.webp",
@@ -1425,7 +1433,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 802,
+        "songIndex": 810,
         "name": "1704 - Autumn Break",
         "songPath": "./Songs/NEW TUNES/1704 - Autumn Break",
         "banner": "./Songs/NEW TUNES/1704 - Autumn Break/1704.webp",
@@ -1441,7 +1449,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 811,
+        "songIndex": 819,
         "name": "1713 - 2step baby",
         "songPath": "./Songs/NEW TUNES/1713 - 2step baby",
         "banner": "./Songs/NEW TUNES/1713 - 2step baby/1713.webp",
@@ -1449,7 +1457,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 813,
+        "songIndex": 821,
         "name": "1715 - New World",
         "songPath": "./Songs/NEW TUNES/1715 - New World",
         "banner": "./Songs/NEW TUNES/1715 - New World/1715.webp",
@@ -1777,7 +1785,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 897,
+        "songIndex": 1008,
         "name": "Can I friend you on Bassbook lol - Camellia & Nanahira",
         "songPath": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira",
         "banner": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira/TITLE.webp",
@@ -1889,10 +1897,18 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 910,
+        "songIndex": 1021,
         "name": "Pull me up (Feat. Monya) - Applesoda",
         "songPath": "./Songs/RISE MIX/Pull me up (Feat. Monya) - Applesoda",
         "banner": "./Songs/RISE MIX/Pull me up (Feat. Monya) - Applesoda/TITLE.webp",
         "sscPath": "./Songs/RISE MIX/Pull me up (Feat. Monya) - Applesoda/Single Llv.19.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1002,
+        "name": "Remix.5",
+        "songPath": "./Songs/REMIX/Remix.5",
+        "banner": "./Songs/REMIX/Remix.5/1038.webp",
+        "sscPath": "./Songs/REMIX/Remix.5/1038 - [Remix] msgoon RMX pt.5.ssc"
     }
 ]

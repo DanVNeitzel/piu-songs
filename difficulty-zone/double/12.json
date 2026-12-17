@@ -585,7 +585,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -593,7 +593,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 789,
+        "songIndex": 797,
         "name": "16A6 - Repentance",
         "songPath": "./Songs/NEW TUNES/16A6 - Repentance",
         "banner": "./Songs/NEW TUNES/16A6 - Repentance/16A6.webp",
@@ -625,7 +625,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 816,
+        "songIndex": 824,
         "name": "1718 - Kokugen Kairou Labyrinth",
         "songPath": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth",
         "banner": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth/1718.webp",
@@ -865,10 +865,58 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 906,
+        "songIndex": 1017,
         "name": "Lucky Star - INFX feat. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta",
         "banner": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta/TITLE.webp",
         "sscPath": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta/Single Lv.19.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 928,
+        "name": "Remix (32)",
+        "songPath": "./Songs/REMIX/Remix (32)",
+        "banner": "./Songs/REMIX/Remix (32)/B26.webp",
+        "sscPath": "./Songs/REMIX/Remix (32)/B26 - [Remix] Novarash Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 930,
+        "name": "Remix (34)",
+        "songPath": "./Songs/REMIX/Remix (34)",
+        "banner": "./Songs/REMIX/Remix (34)/B28.webp",
+        "sscPath": "./Songs/REMIX/Remix (34)/B28 - [Remix] Tream Vook of the War.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 948,
+        "name": "Remix (50)",
+        "songPath": "./Songs/REMIX/Remix (50)",
+        "banner": "./Songs/REMIX/Remix (50)/D37.webp",
+        "sscPath": "./Songs/REMIX/Remix (50)/D37 - [Remix] Chicago Club Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 978,
+        "name": "Remix (78)",
+        "songPath": "./Songs/REMIX/Remix (78)",
+        "banner": "./Songs/REMIX/Remix (78)/BANNER.webp",
+        "sscPath": "./Songs/REMIX/Remix (78)/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 794,
+        "name": "SN104 - Jumping",
+        "songPath": "./Songs/K-POP/SN104 - Jumping",
+        "banner": "./Songs/K-POP/SN104 - Jumping/SN104.webp",
+        "sscPath": "./Songs/K-POP/SN104 - Jumping/SN104 - Jumping.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1088,
+        "name": "Two Faced Lovers",
+        "songPath": "./Songs/UCS/Two Faced Lovers",
+        "banner": "./Songs/UCS/Two Faced Lovers/Two Faced Lovers.webp",
+        "sscPath": "./Songs/UCS/Two Faced Lovers/Two Faced Lovers.ssc"
     }
 ]

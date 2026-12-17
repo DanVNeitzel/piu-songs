@@ -201,6 +201,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1076,
+        "name": "14F0 - Heavy Rotation (cover)",
+        "songPath": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)",
+        "banner": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)/14F0.webp",
+        "sscPath": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)/14F0 - Heavy Rotation (cover).ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 387,
         "name": "1503 - Hellfire",
         "songPath": "./Songs/18-PRIME 2/1503 - Hellfire",
@@ -353,7 +361,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 789,
+        "songIndex": 797,
         "name": "16A6 - Repentance",
         "songPath": "./Songs/NEW TUNES/16A6 - Repentance",
         "banner": "./Songs/NEW TUNES/16A6 - Repentance/16A6.webp",
@@ -510,5 +518,29 @@
         "songPath": "./Songs/13-NX~NXA/F24 - K.O.A. -Alice in Wonderworld-",
         "banner": "./Songs/13-NX~NXA/F24 - K.O.A. -Alice in Wonderworld-/F24.webp",
         "sscPath": "./Songs/13-NX~NXA/F24 - K.O.A. -Alice in Wonderworld-/F24 - K.O.A. -Alice in Wonderworld-.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 911,
+        "name": "Remix (17)",
+        "songPath": "./Songs/REMIX/Remix (17)",
+        "banner": "./Songs/REMIX/Remix (17)/E52.webp",
+        "sscPath": "./Songs/REMIX/Remix (17)/E52 - [Remix] Money Fingers.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 941,
+        "name": "Remix (44)",
+        "songPath": "./Songs/REMIX/Remix (44)",
+        "banner": "./Songs/REMIX/Remix (44)/D31.webp",
+        "sscPath": "./Songs/REMIX/Remix (44)/D31 - [Remix] K-Pop Dance.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 993,
+        "name": "Remix (91)",
+        "songPath": "./Songs/REMIX/Remix (91)",
+        "banner": "./Songs/REMIX/Remix (91)/F41.webp",
+        "sscPath": "./Songs/REMIX/Remix (91)/F41 - [Remix] Mr. Fire Figther Falls In Love With Me.ssc"
     }
 ]

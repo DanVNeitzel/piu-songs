@@ -1,7 +1,7 @@
 [
     {
         "stageIndex": 0,
-        "songIndex": 862,
+        "songIndex": 870,
         "name": "(02)E00001561-PICK ME",
         "songPath": "./Songs/ORIGINAL/(02)E00001561-PICK ME",
         "banner": "./Songs/ORIGINAL/(02)E00001561-PICK ME/1561.webp",
@@ -1417,7 +1417,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -1441,7 +1441,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 802,
+        "songIndex": 810,
         "name": "1704 - Autumn Break",
         "songPath": "./Songs/NEW TUNES/1704 - Autumn Break",
         "banner": "./Songs/NEW TUNES/1704 - Autumn Break/1704.webp",
@@ -1449,7 +1449,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 803,
+        "songIndex": 811,
         "name": "1705 - Ultimatum",
         "songPath": "./Songs/NEW TUNES/1705 - Ultimatum",
         "banner": "./Songs/NEW TUNES/1705 - Ultimatum/1705.webp",
@@ -1465,7 +1465,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 808,
+        "songIndex": 816,
         "name": "1710 - Lifestreaming",
         "songPath": "./Songs/NEW TUNES/1710 - Lifestreaming",
         "banner": "./Songs/NEW TUNES/1710 - Lifestreaming/1710.webp",
@@ -2233,6 +2233,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1080,
+        "name": "Breaking The Habit",
+        "songPath": "./Songs/UCS/Breaking The Habit",
+        "banner": "./Songs/UCS/Breaking The Habit/Breaking The Habit.webp",
+        "sscPath": "./Songs/UCS/Breaking The Habit/Breaking The Habit.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 134,
         "name": "F06 - Slightly",
         "songPath": "./Songs/13-NX~NXA/F06 - Slightly",
@@ -2329,7 +2337,71 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 915,
+        "songIndex": 1091,
+        "name": "glory_day",
+        "songPath": "./Songs/UCS/glory_day",
+        "banner": "./Songs/UCS/glory_day/glory_day.webp",
+        "sscPath": "./Songs/UCS/glory_day/glory_day.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 917,
+        "name": "Remix (22)",
+        "songPath": "./Songs/REMIX/Remix (22)",
+        "banner": "./Songs/REMIX/Remix (22)/E60.webp",
+        "sscPath": "./Songs/REMIX/Remix (22)/E60 - [Remix] NX2 Diva Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 924,
+        "name": "Remix (29)",
+        "songPath": "./Songs/REMIX/Remix (29)",
+        "banner": "./Songs/REMIX/Remix (29)/220.webp",
+        "sscPath": "./Songs/REMIX/Remix (29)/220 - [Remix] Uhm Jung Hwa Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 947,
+        "name": "Remix (5)",
+        "songPath": "./Songs/REMIX/Remix (5)",
+        "banner": "./Songs/REMIX/Remix (5)/322.webp",
+        "sscPath": "./Songs/REMIX/Remix (5)/322 - [Remix] 3rd O.B.G Diva Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 951,
+        "name": "Remix (53)",
+        "songPath": "./Songs/REMIX/Remix (53)",
+        "banner": "./Songs/REMIX/Remix (53)/117.webp",
+        "sscPath": "./Songs/REMIX/Remix (53)/117 - [Remix] 1st Disco Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 958,
+        "name": "Remix (6)",
+        "songPath": "./Songs/REMIX/Remix (6)",
+        "banner": "./Songs/REMIX/Remix (6)/323.webp",
+        "sscPath": "./Songs/REMIX/Remix (6)/323 - [Remix] Park Mee Kyung Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 794,
+        "name": "SN104 - Jumping",
+        "songPath": "./Songs/K-POP/SN104 - Jumping",
+        "banner": "./Songs/K-POP/SN104 - Jumping/SN104.webp",
+        "sscPath": "./Songs/K-POP/SN104 - Jumping/SN104 - Jumping.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1088,
+        "name": "Two Faced Lovers",
+        "songPath": "./Songs/UCS/Two Faced Lovers",
+        "banner": "./Songs/UCS/Two Faced Lovers/Two Faced Lovers.webp",
+        "sscPath": "./Songs/UCS/Two Faced Lovers/Two Faced Lovers.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1026,
         "name": "Under the Christmas Stars - MAX",
         "songPath": "./Songs/RISE MIX/Under the Christmas Stars - MAX",
         "banner": "./Songs/RISE MIX/Under the Christmas Stars - MAX/10016.webp",
@@ -2337,7 +2409,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 916,
+        "songIndex": 1027,
         "name": "Unfelicitas - Fiverwater",
         "songPath": "./Songs/RISE MIX/Unfelicitas - Fiverwater",
         "banner": "./Songs/RISE MIX/Unfelicitas - Fiverwater/TITLE.webp",

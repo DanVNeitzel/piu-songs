@@ -281,7 +281,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -462,5 +462,29 @@
         "songPath": "./Songs/13-NX~NXA/F15 - Digan lo que Digan",
         "banner": "./Songs/13-NX~NXA/F15 - Digan lo que Digan/F15.webp",
         "sscPath": "./Songs/13-NX~NXA/F15 - Digan lo que Digan/F15 - Digan Lo Que Digan.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 929,
+        "name": "Remix (33)",
+        "songPath": "./Songs/REMIX/Remix (33)",
+        "banner": "./Songs/REMIX/Remix (33)/B27.webp",
+        "sscPath": "./Songs/REMIX/Remix (33)/B27 - [Remix] Lexy & 1TYM Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 933,
+        "name": "Remix (37)",
+        "songPath": "./Songs/REMIX/Remix (37)",
+        "banner": "./Songs/REMIX/Remix (37)/B31.webp",
+        "sscPath": "./Songs/REMIX/Remix (37)/B31 - [Remix] Diva's Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 988,
+        "name": "Remix (87)",
+        "songPath": "./Songs/REMIX/Remix (87)",
+        "banner": "./Songs/REMIX/Remix (87)/F37.webp",
+        "sscPath": "./Songs/REMIX/Remix (87)/F37 - [Remix] Nina Pxndx Mix.ssc"
     }
 ]

@@ -361,7 +361,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -417,7 +417,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 814,
+        "songIndex": 822,
         "name": "1716 - Fairy Dash",
         "songPath": "./Songs/NEW TUNES/1716 - Fairy Dash",
         "banner": "./Songs/NEW TUNES/1716 - Fairy Dash/1716.webp",
@@ -497,7 +497,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 830,
+        "songIndex": 838,
         "name": "1747 - Reveil a",
         "songPath": "./Songs/NEW TUNES/1747 - Reveil a",
         "banner": "./Songs/NEW TUNES/1747 - Reveil a/1747.webp",
@@ -1025,7 +1025,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 897,
+        "songIndex": 1008,
         "name": "Can I friend you on Bassbook lol - Camellia & Nanahira",
         "songPath": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira",
         "banner": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira/TITLE.webp",
@@ -1033,7 +1033,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 900,
+        "songIndex": 1011,
         "name": "DROP FRONT!ER - xi",
         "songPath": "./Songs/RISE MIX/DROP FRONT!ER - xi",
         "banner": "./Songs/RISE MIX/DROP FRONT!ER - xi/TITLE.webp",
@@ -1041,7 +1041,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 902,
+        "songIndex": 1013,
         "name": "Entrance - ICE",
         "songPath": "./Songs/RISE MIX/Entrance - ICE",
         "banner": "./Songs/RISE MIX/Entrance - ICE/TITLE.webp",
@@ -1057,7 +1057,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 904,
+        "songIndex": 1015,
         "name": "Galactic Metronome - Essbee",
         "songPath": "./Songs/RISE MIX/Galactic Metronome - Essbee",
         "banner": "./Songs/RISE MIX/Galactic Metronome - Essbee/TITLE.webp",
@@ -1065,7 +1065,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 905,
+        "songIndex": 1016,
         "name": "Kings Tomb - r300k",
         "songPath": "./Songs/RISE MIX/Kings Tomb - r300k",
         "banner": "./Songs/RISE MIX/Kings Tomb - r300k/TITLE.webp",
@@ -1073,7 +1073,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 907,
+        "songIndex": 1018,
         "name": "Morrighan - ryhki",
         "songPath": "./Songs/RISE MIX/Morrighan - ryhki",
         "banner": "./Songs/RISE MIX/Morrighan - ryhki/10045.webp",
@@ -1081,7 +1081,47 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 912,
+        "songIndex": 910,
+        "name": "Remix (16)",
+        "songPath": "./Songs/REMIX/Remix (16)",
+        "banner": "./Songs/REMIX/Remix (16)/E50.webp",
+        "sscPath": "./Songs/REMIX/Remix (16)/E50 - [Remix] Banya P-Guitar Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 936,
+        "name": "Remix (4)",
+        "songPath": "./Songs/REMIX/Remix (4)",
+        "banner": "./Songs/REMIX/Remix (4)/13A3.webp",
+        "sscPath": "./Songs/REMIX/Remix (4)/13A3 - [Remix] What Are You Doin.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 978,
+        "name": "Remix (78)",
+        "songPath": "./Songs/REMIX/Remix (78)",
+        "banner": "./Songs/REMIX/Remix (78)/BANNER.webp",
+        "sscPath": "./Songs/REMIX/Remix (78)/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 996,
+        "name": "Remix (94)",
+        "songPath": "./Songs/REMIX/Remix (94)",
+        "banner": "./Songs/REMIX/Remix (94)/F70.webp",
+        "sscPath": "./Songs/REMIX/Remix (94)/F70 - Yasangma 2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 997,
+        "name": "Remix (95)",
+        "songPath": "./Songs/REMIX/Remix (95)",
+        "banner": "./Songs/REMIX/Remix (95)/F71.webp",
+        "sscPath": "./Songs/REMIX/Remix (95)/F71 - Scream Song.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1023,
         "name": "Save Yourself  litmus ft. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta",
         "banner": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta/10109.webp",

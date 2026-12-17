@@ -161,11 +161,43 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1043,
+        "name": "1062 - Beemera",
+        "songPath": "./Songs/SHORT CUT/1062 - Beemera",
+        "banner": "./Songs/SHORT CUT/1062 - Beemera/1062.webp",
+        "sscPath": "./Songs/SHORT CUT/1062 - Beemera/1062 - [Short Cut] Beemera.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 10,
         "name": "11 Extravaganza",
         "songPath": "./Songs/08-1ST~ZERO/11 Extravaganza",
         "banner": "./Songs/08-1ST~ZERO/11 Extravaganza/Title.webp",
         "sscPath": "./Songs/08-1ST~ZERO/11 Extravaganza/Extravaganza.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1048,
+        "name": "1146 - Cleaner",
+        "songPath": "./Songs/SHORT CUT/1146 - Cleaner",
+        "banner": "./Songs/SHORT CUT/1146 - Cleaner/1146.webp",
+        "sscPath": "./Songs/SHORT CUT/1146 - Cleaner/1146 - [Short Cut] Cleaner.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1061,
+        "name": "1159 - What Happen",
+        "songPath": "./Songs/SHORT CUT/1159 - What Happen",
+        "banner": "./Songs/SHORT CUT/1159 - What Happen/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1159 - What Happen/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1064,
+        "name": "13E2 - Ignis Fatuus",
+        "songPath": "./Songs/SHORT CUT/13E2 - Ignis Fatuus",
+        "banner": "./Songs/SHORT CUT/13E2 - Ignis Fatuus/13E2.webp",
+        "sscPath": "./Songs/SHORT CUT/13E2 - Ignis Fatuus/13E2 - [Short Cut] Ignis Fatuus.ssc"
     },
     {
         "stageIndex": 0,
@@ -489,7 +521,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -585,7 +617,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 802,
+        "songIndex": 810,
         "name": "1704 - Autumn Break",
         "songPath": "./Songs/NEW TUNES/1704 - Autumn Break",
         "banner": "./Songs/NEW TUNES/1704 - Autumn Break/1704.webp",
@@ -593,7 +625,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 803,
+        "songIndex": 811,
         "name": "1705 - Ultimatum",
         "songPath": "./Songs/NEW TUNES/1705 - Ultimatum",
         "banner": "./Songs/NEW TUNES/1705 - Ultimatum/1705.webp",
@@ -617,7 +649,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 807,
+        "songIndex": 815,
         "name": "1709 - Bestest Frenemy!",
         "songPath": "./Songs/NEW TUNES/1709 - Bestest Frenemy!",
         "banner": "./Songs/NEW TUNES/1709 - Bestest Frenemy!/1709.webp",
@@ -625,7 +657,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 812,
+        "songIndex": 820,
         "name": "1714 - Quantum Hyperspace",
         "songPath": "./Songs/NEW TUNES/1714 - Quantum Hyperspace",
         "banner": "./Songs/NEW TUNES/1714 - Quantum Hyperspace/1714.webp",
@@ -633,7 +665,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 813,
+        "songIndex": 821,
         "name": "1715 - New World",
         "songPath": "./Songs/NEW TUNES/1715 - New World",
         "banner": "./Songs/NEW TUNES/1715 - New World/1715.webp",
@@ -1433,7 +1465,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 895,
+        "songIndex": 1006,
         "name": "Antique Serenade - Abel",
         "songPath": "./Songs/RISE MIX/Antique Serenade - Abel",
         "banner": "./Songs/RISE MIX/Antique Serenade - Abel/TITLE.webp",
@@ -1441,7 +1473,23 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 896,
+        "songIndex": 1078,
+        "name": "Apparitions Stalk The Night",
+        "songPath": "./Songs/UCS/Apparitions Stalk The Night",
+        "banner": "./Songs/UCS/Apparitions Stalk The Night/Apparitions Stalk The Night_bg.webp",
+        "sscPath": "./Songs/UCS/Apparitions Stalk The Night/Apparitions Stalk The Night.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1080,
+        "name": "Breaking The Habit",
+        "songPath": "./Songs/UCS/Breaking The Habit",
+        "banner": "./Songs/UCS/Breaking The Habit/Breaking The Habit.webp",
+        "sscPath": "./Songs/UCS/Breaking The Habit/Breaking The Habit.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1007,
         "name": "Burning SuperNova feat. neur6sia - Palami",
         "songPath": "./Songs/RISE MIX/Burning SuperNova feat. neur6sia - Palami",
         "banner": "./Songs/RISE MIX/Burning SuperNova feat. neur6sia - Palami/TITLE.webp",
@@ -1449,7 +1497,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 899,
+        "songIndex": 1010,
         "name": "Cynical - RiraN ft. Negoto Bunnyla",
         "songPath": "./Songs/RISE MIX/Cynical - RiraN ft. Negoto Bunnyla",
         "banner": "./Songs/RISE MIX/Cynical - RiraN ft. Negoto Bunnyla/TITLE.webp",
@@ -1457,7 +1505,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 903,
+        "songIndex": 1014,
         "name": "Ercitite - Doin x neur6sia",
         "songPath": "./Songs/RISE MIX/Ercitite - Doin x neur6sia",
         "banner": "./Songs/RISE MIX/Ercitite - Doin x neur6sia/TITLE.webp",
@@ -1481,7 +1529,71 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 914,
+        "songIndex": 910,
+        "name": "Remix (16)",
+        "songPath": "./Songs/REMIX/Remix (16)",
+        "banner": "./Songs/REMIX/Remix (16)/E50.webp",
+        "sscPath": "./Songs/REMIX/Remix (16)/E50 - [Remix] Banya P-Guitar Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 919,
+        "name": "Remix (24)",
+        "songPath": "./Songs/REMIX/Remix (24)",
+        "banner": "./Songs/REMIX/Remix (24)/E63.webp",
+        "sscPath": "./Songs/REMIX/Remix (24)/E63 - [Remix] May Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 944,
+        "name": "Remix (47)",
+        "songPath": "./Songs/REMIX/Remix (47)",
+        "banner": "./Songs/REMIX/Remix (47)/D34.webp",
+        "sscPath": "./Songs/REMIX/Remix (47)/D34 - [Remix] Wi-Ex-Doc-Va.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 959,
+        "name": "Remix (60)",
+        "songPath": "./Songs/REMIX/Remix (60)",
+        "banner": "./Songs/REMIX/Remix (60)/14A0-wide.webp",
+        "sscPath": "./Songs/REMIX/Remix (60)/14A0 - Beethoven Influenza.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 961,
+        "name": "Remix (62)",
+        "songPath": "./Songs/REMIX/Remix (62)",
+        "banner": "./Songs/REMIX/Remix (62)/14A2-wide.webp",
+        "sscPath": "./Songs/REMIX/Remix (62)/14A2 - PARADOXX.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 966,
+        "name": "Remix (67)",
+        "songPath": "./Songs/REMIX/Remix (67)",
+        "banner": "./Songs/REMIX/Remix (67)/1035.webp",
+        "sscPath": "./Songs/REMIX/Remix (67)/1035 - [Remix] Hard Core Rock Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 971,
+        "name": "Remix (71)",
+        "songPath": "./Songs/REMIX/Remix (71)",
+        "banner": "./Songs/REMIX/Remix (71)/1047.webp",
+        "sscPath": "./Songs/REMIX/Remix (71)/1047 - [Remix] Pump It Up With You.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 996,
+        "name": "Remix (94)",
+        "songPath": "./Songs/REMIX/Remix (94)",
+        "banner": "./Songs/REMIX/Remix (94)/F70.webp",
+        "sscPath": "./Songs/REMIX/Remix (94)/F70 - Yasangma 2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1025,
         "name": "Sylaphz - onoken",
         "songPath": "./Songs/RISE MIX/Sylaphz - onoken",
         "banner": "./Songs/RISE MIX/Sylaphz - onoken/TITLE.webp",

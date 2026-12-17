@@ -25,7 +25,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 789,
+        "songIndex": 797,
         "name": "16A6 - Repentance",
         "songPath": "./Songs/NEW TUNES/16A6 - Repentance",
         "banner": "./Songs/NEW TUNES/16A6 - Repentance/16A6.webp",
@@ -41,7 +41,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 803,
+        "songIndex": 811,
         "name": "1705 - Ultimatum",
         "songPath": "./Songs/NEW TUNES/1705 - Ultimatum",
         "banner": "./Songs/NEW TUNES/1705 - Ultimatum/1705.webp",
@@ -158,5 +158,13 @@
         "songPath": "./Songs/22-PHOENIX 2/19290 - FREEDOM DiVE",
         "banner": "./Songs/22-PHOENIX 2/19290 - FREEDOM DiVE/FREEDOM DiVE_B.webp",
         "sscPath": "./Songs/22-PHOENIX 2/19290 - FREEDOM DiVE/19290 - FREEDOM DiVE.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 974,
+        "name": "Remix (74)",
+        "songPath": "./Songs/REMIX/Remix (74)",
+        "banner": "./Songs/REMIX/Remix (74)/1131.webp",
+        "sscPath": "./Songs/REMIX/Remix (74)/1131 - [Remix] Vacuum Cleaner.ssc"
     }
 ]

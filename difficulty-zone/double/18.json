@@ -601,6 +601,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1063,
+        "name": "13E1 - Passacaglia",
+        "songPath": "./Songs/SHORT CUT/13E1 - Passacaglia",
+        "banner": "./Songs/SHORT CUT/13E1 - Passacaglia/13E1.webp",
+        "sscPath": "./Songs/SHORT CUT/13E1 - Passacaglia/13E1 - [Short Cut] Passacaglia.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 385,
         "name": "1501 - Last Rebirth",
         "songPath": "./Songs/18-PRIME 2/1501 - Last Rebirth",
@@ -1185,7 +1193,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 802,
+        "songIndex": 810,
         "name": "1704 - Autumn Break",
         "songPath": "./Songs/NEW TUNES/1704 - Autumn Break",
         "banner": "./Songs/NEW TUNES/1704 - Autumn Break/1704.webp",
@@ -1193,7 +1201,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 803,
+        "songIndex": 811,
         "name": "1705 - Ultimatum",
         "songPath": "./Songs/NEW TUNES/1705 - Ultimatum",
         "banner": "./Songs/NEW TUNES/1705 - Ultimatum/1705.webp",
@@ -1209,7 +1217,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 808,
+        "songIndex": 816,
         "name": "1710 - Lifestreaming",
         "songPath": "./Songs/NEW TUNES/1710 - Lifestreaming",
         "banner": "./Songs/NEW TUNES/1710 - Lifestreaming/1710.webp",
@@ -1225,7 +1233,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 816,
+        "songIndex": 824,
         "name": "1718 - Kokugen Kairou Labyrinth",
         "songPath": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth",
         "banner": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth/1718.webp",
@@ -1289,7 +1297,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 829,
+        "songIndex": 837,
         "name": "1746 - Dead Soul",
         "songPath": "./Songs/NEW TUNES/1746 - Dead Soul",
         "banner": "./Songs/NEW TUNES/1746 - Dead Soul/1746.webp",
@@ -1889,7 +1897,15 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 901,
+        "songIndex": 1080,
+        "name": "Breaking The Habit",
+        "songPath": "./Songs/UCS/Breaking The Habit",
+        "banner": "./Songs/UCS/Breaking The Habit/Breaking The Habit.webp",
+        "sscPath": "./Songs/UCS/Breaking The Habit/Breaking The Habit.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1012,
         "name": "Dizzy Dance, Street Light - WyvernP feat. Chobom1221",
         "songPath": "./Songs/RISE MIX/Dizzy Dance, Street Light - WyvernP feat. Chobom1221",
         "banner": "./Songs/RISE MIX/Dizzy Dance, Street Light - WyvernP feat. Chobom1221/TITLE.webp",
@@ -1897,7 +1913,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 900,
+        "songIndex": 1011,
         "name": "DROP FRONT!ER - xi",
         "songPath": "./Songs/RISE MIX/DROP FRONT!ER - xi",
         "banner": "./Songs/RISE MIX/DROP FRONT!ER - xi/TITLE.webp",
@@ -1905,7 +1921,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 902,
+        "songIndex": 1013,
         "name": "Entrance - ICE",
         "songPath": "./Songs/RISE MIX/Entrance - ICE",
         "banner": "./Songs/RISE MIX/Entrance - ICE/TITLE.webp",
@@ -1985,7 +2001,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 905,
+        "songIndex": 1016,
         "name": "Kings Tomb - r300k",
         "songPath": "./Songs/RISE MIX/Kings Tomb - r300k",
         "banner": "./Songs/RISE MIX/Kings Tomb - r300k/TITLE.webp",
@@ -1993,7 +2009,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 906,
+        "songIndex": 1017,
         "name": "Lucky Star - INFX feat. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta",
         "banner": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta/TITLE.webp",
@@ -2001,7 +2017,15 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 909,
+        "songIndex": 792,
+        "name": "N102 Orange Caramel - Funny Hunny",
+        "songPath": "./Songs/K-POP/N102 Orange Caramel - Funny Hunny",
+        "banner": "./Songs/K-POP/N102 Orange Caramel - Funny Hunny/Title.webp",
+        "sscPath": "./Songs/K-POP/N102 Orange Caramel - Funny Hunny/Orange Caramel - Funny Hunny [Full Song].ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1020,
         "name": "Pastry mix - Sobrem",
         "songPath": "./Songs/RISE MIX/Pastry mix - Sobrem",
         "banner": "./Songs/RISE MIX/Pastry mix - Sobrem/TITLE.webp",
@@ -2009,7 +2033,95 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 912,
+        "songIndex": 914,
+        "name": "Remix (2)",
+        "songPath": "./Songs/REMIX/Remix (2)",
+        "banner": "./Songs/REMIX/Remix (2)/13A1.webp",
+        "sscPath": "./Songs/REMIX/Remix (2)/13A1 - [Remix] Super Mackerel.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 929,
+        "name": "Remix (33)",
+        "songPath": "./Songs/REMIX/Remix (33)",
+        "banner": "./Songs/REMIX/Remix (33)/B27.webp",
+        "sscPath": "./Songs/REMIX/Remix (33)/B27 - [Remix] Lexy & 1TYM Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 933,
+        "name": "Remix (37)",
+        "songPath": "./Songs/REMIX/Remix (37)",
+        "banner": "./Songs/REMIX/Remix (37)/B31.webp",
+        "sscPath": "./Songs/REMIX/Remix (37)/B31 - [Remix] Diva's Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 945,
+        "name": "Remix (48)",
+        "songPath": "./Songs/REMIX/Remix (48)",
+        "banner": "./Songs/REMIX/Remix (48)/D35.webp",
+        "sscPath": "./Songs/REMIX/Remix (48)/D35 - [Remix] Bemera.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 957,
+        "name": "Remix (59)",
+        "songPath": "./Songs/REMIX/Remix (59)",
+        "banner": "./Songs/REMIX/Remix (59)/415.webp",
+        "sscPath": "./Songs/REMIX/Remix (59)/415 - [Remix] Sechskies Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 975,
+        "name": "Remix (75)",
+        "songPath": "./Songs/REMIX/Remix (75)",
+        "banner": "./Songs/REMIX/Remix (75)/1132.webp",
+        "sscPath": "./Songs/REMIX/Remix (75)/1132 - [Remix] Everybody Got 2 Know.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 978,
+        "name": "Remix (78)",
+        "songPath": "./Songs/REMIX/Remix (78)",
+        "banner": "./Songs/REMIX/Remix (78)/BANNER.webp",
+        "sscPath": "./Songs/REMIX/Remix (78)/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 980,
+        "name": "Remix (8)",
+        "songPath": "./Songs/REMIX/Remix (8)",
+        "banner": "./Songs/REMIX/Remix (8)/924.webp",
+        "sscPath": "./Songs/REMIX/Remix (8)/924 - [Remix] EXTRA Hip-Hop Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 993,
+        "name": "Remix (91)",
+        "songPath": "./Songs/REMIX/Remix (91)",
+        "banner": "./Songs/REMIX/Remix (91)/F41.webp",
+        "sscPath": "./Songs/REMIX/Remix (91)/F41 - [Remix] Mr. Fire Figther Falls In Love With Me.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 994,
+        "name": "Remix (92)",
+        "songPath": "./Songs/REMIX/Remix (92)",
+        "banner": "./Songs/REMIX/Remix (92)/F42.webp",
+        "sscPath": "./Songs/REMIX/Remix (92)/F42 - [Remix] J Knows That Old Bong.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1001,
+        "name": "Remix.4",
+        "songPath": "./Songs/REMIX/Remix.4",
+        "banner": "./Songs/REMIX/Remix.4/F72.webp",
+        "sscPath": "./Songs/REMIX/Remix.4/F72 - [Remix] msgoon RMX Pt.4.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1023,
         "name": "Save Yourself  litmus ft. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta",
         "banner": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta/10109.webp",

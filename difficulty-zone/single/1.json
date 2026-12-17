@@ -1,7 +1,7 @@
 [
     {
         "stageIndex": 0,
-        "songIndex": 851,
+        "songIndex": 859,
         "name": "(01)E00001661-Bon Bon Chocolat",
         "songPath": "./Songs/ORIGINAL/(01)E00001661-Bon Bon Chocolat",
         "banner": "./Songs/ORIGINAL/(01)E00001661-Bon Bon Chocolat/1661.webp",
@@ -201,7 +201,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 889,
+        "songIndex": 897,
         "name": "(18)E00001210-Kitty Cat",
         "songPath": "./Songs/ORIGINAL/(18)E00001210-Kitty Cat",
         "banner": "./Songs/ORIGINAL/(18)E00001210-Kitty Cat/1210.webp",
@@ -262,6 +262,14 @@
         "songPath": "./Songs/13-NX~NXA/(2) D21 - So",
         "banner": "./Songs/13-NX~NXA/(2) D21 - So/D21.webp",
         "sscPath": "./Songs/13-NX~NXA/(2) D21 - So/D21 - So.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 788,
+        "name": "01.- 9MUSES - Dolls",
+        "songPath": "./Songs/K-POP/01.- 9MUSES - Dolls",
+        "banner": "./Songs/K-POP/01.- 9MUSES - Dolls/IMAGE.webp",
+        "sscPath": "./Songs/K-POP/01.- 9MUSES - Dolls/01 - Dolls.ssc"
     },
     {
         "stageIndex": 0,
@@ -374,6 +382,14 @@
         "songPath": "./Songs/16-FIESTA~FIESTA2/1127 - Smells Like a Chocolate",
         "banner": "./Songs/16-FIESTA~FIESTA2/1127 - Smells Like a Chocolate/1127.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1127 - Smells Like a Chocolate/1127 - Smells Like a Chocolate.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1058,
+        "name": "1156 - Guitar Man",
+        "songPath": "./Songs/SHORT CUT/1156 - Guitar Man",
+        "banner": "./Songs/SHORT CUT/1156 - Guitar Man/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1156 - Guitar Man/STEPS (1).ssc"
     },
     {
         "stageIndex": 0,

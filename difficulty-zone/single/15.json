@@ -609,6 +609,30 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1034,
+        "name": "1053 - Extravaganza",
+        "songPath": "./Songs/SHORT CUT/1053 - Extravaganza",
+        "banner": "./Songs/SHORT CUT/1053 - Extravaganza/1053.webp",
+        "sscPath": "./Songs/SHORT CUT/1053 - Extravaganza/1053 - [Short Cut] Extravaganza.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1040,
+        "name": "1059 - Exceed 2 Opening",
+        "songPath": "./Songs/SHORT CUT/1059 - Exceed 2 Opening",
+        "banner": "./Songs/SHORT CUT/1059 - Exceed 2 Opening/1059.webp",
+        "sscPath": "./Songs/SHORT CUT/1059 - Exceed 2 Opening/1059 - [Short Cut] Exceed 2 Opening.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1045,
+        "name": "1064 - Destination",
+        "songPath": "./Songs/SHORT CUT/1064 - Destination",
+        "banner": "./Songs/SHORT CUT/1064 - Destination/1064.webp",
+        "sscPath": "./Songs/SHORT CUT/1064 - Destination/1064 - [Short Cut] Destination.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 254,
         "name": "1105 - Butterfly",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1105 - Butterfly",
@@ -649,6 +673,38 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1047,
+        "name": "1145 - Trotpris",
+        "songPath": "./Songs/SHORT CUT/1145 - Trotpris",
+        "banner": "./Songs/SHORT CUT/1145 - Trotpris/1145.webp",
+        "sscPath": "./Songs/SHORT CUT/1145 - Trotpris/1145 - [Short Cut] Trotpris.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1052,
+        "name": "1150 - Beat the Ghost",
+        "songPath": "./Songs/SHORT CUT/1150 - Beat the Ghost",
+        "banner": "./Songs/SHORT CUT/1150 - Beat the Ghost/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1150 - Beat the Ghost/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1054,
+        "name": "1152 - Dance On Fire",
+        "songPath": "./Songs/SHORT CUT/1152 - Dance On Fire",
+        "banner": "./Songs/SHORT CUT/1152 - Dance On Fire/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1152 - Dance On Fire/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1058,
+        "name": "1156 - Guitar Man",
+        "songPath": "./Songs/SHORT CUT/1156 - Guitar Man",
+        "banner": "./Songs/SHORT CUT/1156 - Guitar Man/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1156 - Guitar Man/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 286,
         "name": "1159 - Rave Until The Night is Over",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1159 - Rave Until The Night is Over",
@@ -662,6 +718,30 @@
         "songPath": "./Songs/17-PRIME/1467 - Limbo",
         "banner": "./Songs/17-PRIME/1467 - Limbo/1467.webp",
         "sscPath": "./Songs/17-PRIME/1467 - Limbo/1467 - Limbo.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1072,
+        "name": "14E4 - Rock The House",
+        "songPath": "./Songs/SHORT CUT/14E4 - Rock The House",
+        "banner": "./Songs/SHORT CUT/14E4 - Rock The House/14E4.webp",
+        "sscPath": "./Songs/SHORT CUT/14E4 - Rock The House/14E4 - [Short Cut] Rock The House.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1074,
+        "name": "14E6 - Prime Opening",
+        "songPath": "./Songs/SHORT CUT/14E6 - Prime Opening",
+        "banner": "./Songs/SHORT CUT/14E6 - Prime Opening/14E6.webp",
+        "sscPath": "./Songs/SHORT CUT/14E6 - Prime Opening/14E6 - [Short Cut] Prime Opening.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1076,
+        "name": "14F0 - Heavy Rotation (cover)",
+        "songPath": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)",
+        "banner": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)/14F0.webp",
+        "sscPath": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)/14F0 - Heavy Rotation (cover).ssc"
     },
     {
         "stageIndex": 0,
@@ -1177,7 +1257,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 805,
+        "songIndex": 813,
         "name": "1707 - Novatail",
         "songPath": "./Songs/NEW TUNES/1707 - Novatail",
         "banner": "./Songs/NEW TUNES/1707 - Novatail/1707.webp",
@@ -1185,7 +1265,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 808,
+        "songIndex": 816,
         "name": "1710 - Lifestreaming",
         "songPath": "./Songs/NEW TUNES/1710 - Lifestreaming",
         "banner": "./Songs/NEW TUNES/1710 - Lifestreaming/1710.webp",
@@ -1193,7 +1273,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 810,
+        "songIndex": 818,
         "name": "1712 - Parapara Achuku Dancing2Night",
         "songPath": "./Songs/NEW TUNES/1712 - Parapara Achuku Dancing2Night",
         "banner": "./Songs/NEW TUNES/1712 - Parapara Achuku Dancing2Night/1712.webp",
@@ -1201,7 +1281,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 811,
+        "songIndex": 819,
         "name": "1713 - 2step baby",
         "songPath": "./Songs/NEW TUNES/1713 - 2step baby",
         "banner": "./Songs/NEW TUNES/1713 - 2step baby/1713.webp",
@@ -1209,7 +1289,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 816,
+        "songIndex": 824,
         "name": "1718 - Kokugen Kairou Labyrinth",
         "songPath": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth",
         "banner": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth/1718.webp",
@@ -1273,7 +1353,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 829,
+        "songIndex": 837,
         "name": "1746 - Dead Soul",
         "songPath": "./Songs/NEW TUNES/1746 - Dead Soul",
         "banner": "./Songs/NEW TUNES/1746 - Dead Soul/1746.webp",
@@ -1857,11 +1937,19 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 895,
+        "songIndex": 1006,
         "name": "Antique Serenade - Abel",
         "songPath": "./Songs/RISE MIX/Antique Serenade - Abel",
         "banner": "./Songs/RISE MIX/Antique Serenade - Abel/TITLE.webp",
         "sscPath": "./Songs/RISE MIX/Antique Serenade - Abel/Single Lv.21.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1082,
+        "name": "DNA",
+        "songPath": "./Songs/UCS/DNA",
+        "banner": "./Songs/UCS/DNA/D_N_A.webp",
+        "sscPath": "./Songs/UCS/DNA/D_N_A.ssc"
     },
     {
         "stageIndex": 0,
@@ -1905,7 +1993,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 904,
+        "songIndex": 1015,
         "name": "Galactic Metronome - Essbee",
         "songPath": "./Songs/RISE MIX/Galactic Metronome - Essbee",
         "banner": "./Songs/RISE MIX/Galactic Metronome - Essbee/TITLE.webp",
@@ -1913,7 +2001,15 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 906,
+        "songIndex": 1084,
+        "name": "Jumper",
+        "songPath": "./Songs/UCS/Jumper",
+        "banner": "./Songs/UCS/Jumper/JUMPER.webp",
+        "sscPath": "./Songs/UCS/Jumper/JUMPER.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1017,
         "name": "Lucky Star - INFX feat. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta",
         "banner": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta/TITLE.webp",
@@ -1921,7 +2017,151 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 789,
+        "name": "N001 Brown Eyed Girls - Abracadabra",
+        "songPath": "./Songs/K-POP/N001 Brown Eyed Girls - Abracadabra",
+        "banner": "./Songs/K-POP/N001 Brown Eyed Girls - Abracadabra/Title.webp",
+        "sscPath": "./Songs/K-POP/N001 Brown Eyed Girls - Abracadabra/Brown Eyed Girls - Abracadabra.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1085,
+        "name": "N003 Lunatic Sounds - Future Dive",
+        "songPath": "./Songs/UCS/N003 Lunatic Sounds - Future Dive",
+        "banner": "./Songs/UCS/N003 Lunatic Sounds - Future Dive/Title.webp",
+        "sscPath": "./Songs/UCS/N003 Lunatic Sounds - Future Dive/Lunatic Sounds - Future Dive.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 915,
+        "name": "Remix (20)",
+        "songPath": "./Songs/REMIX/Remix (20)",
+        "banner": "./Songs/REMIX/Remix (20)/E57.webp",
+        "sscPath": "./Songs/REMIX/Remix (20)/E57 - [Remix] NX2 K-Pop Remix 2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 926,
+        "name": "Remix (30)",
+        "songPath": "./Songs/REMIX/Remix (30)",
+        "banner": "./Songs/REMIX/Remix (30)/223.webp",
+        "sscPath": "./Songs/REMIX/Remix (30)/223 - [Remix] SM Town Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 932,
+        "name": "Remix (36)",
+        "songPath": "./Songs/REMIX/Remix (36)",
+        "banner": "./Songs/REMIX/Remix (36)/B30.webp",
+        "sscPath": "./Songs/REMIX/Remix (36)/B30 - [Remix] Deux Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 934,
+        "name": "Remix (38)",
+        "songPath": "./Songs/REMIX/Remix (38)",
+        "banner": "./Songs/REMIX/Remix (38)/B50.webp",
+        "sscPath": "./Songs/REMIX/Remix (38)/B50 - [Remix] The World Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 937,
+        "name": "Remix (40)",
+        "songPath": "./Songs/REMIX/Remix (40)",
+        "banner": "./Songs/REMIX/Remix (40)/119.webp",
+        "sscPath": "./Songs/REMIX/Remix (40)/B53 (119) - [Remix] Turbo Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 943,
+        "name": "Remix (46)",
+        "songPath": "./Songs/REMIX/Remix (46)",
+        "banner": "./Songs/REMIX/Remix (46)/D33.webp",
+        "sscPath": "./Songs/REMIX/Remix (46)/D33 - [Remix] Pop House Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 944,
+        "name": "Remix (47)",
+        "songPath": "./Songs/REMIX/Remix (47)",
+        "banner": "./Songs/REMIX/Remix (47)/D34.webp",
+        "sscPath": "./Songs/REMIX/Remix (47)/D34 - [Remix] Wi-Ex-Doc-Va.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 948,
+        "name": "Remix (50)",
+        "songPath": "./Songs/REMIX/Remix (50)",
+        "banner": "./Songs/REMIX/Remix (50)/D37.webp",
+        "sscPath": "./Songs/REMIX/Remix (50)/D37 - [Remix] Chicago Club Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 953,
+        "name": "Remix (55)",
+        "songPath": "./Songs/REMIX/Remix (55)",
+        "banner": "./Songs/REMIX/Remix (55)/120.webp",
+        "sscPath": "./Songs/REMIX/Remix (55)/120 - [Remix] 1st Battle HipHop.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 956,
+        "name": "Remix (58)",
+        "songPath": "./Songs/REMIX/Remix (58)",
+        "banner": "./Songs/REMIX/Remix (58)/123.webp",
+        "sscPath": "./Songs/REMIX/Remix (58)/123 - [Remix] 1st Battle Hardcore.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 974,
+        "name": "Remix (74)",
+        "songPath": "./Songs/REMIX/Remix (74)",
+        "banner": "./Songs/REMIX/Remix (74)/1131.webp",
+        "sscPath": "./Songs/REMIX/Remix (74)/1131 - [Remix] Vacuum Cleaner.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 977,
+        "name": "Remix (77)",
+        "songPath": "./Songs/REMIX/Remix (77)",
+        "banner": "./Songs/REMIX/Remix (77)/1134.webp",
+        "sscPath": "./Songs/REMIX/Remix (77)/1134 - [Remix] The Historic Classic Remix B.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 983,
+        "name": "Remix (82)",
+        "songPath": "./Songs/REMIX/Remix (82)",
+        "banner": "./Songs/REMIX/Remix (82)/F32.webp",
+        "sscPath": "./Songs/REMIX/Remix (82)/F32 - [Remix] Ugly Duck Toccata.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 993,
+        "name": "Remix (91)",
+        "songPath": "./Songs/REMIX/Remix (91)",
+        "banner": "./Songs/REMIX/Remix (91)/F41.webp",
+        "sscPath": "./Songs/REMIX/Remix (91)/F41 - [Remix] Mr. Fire Figther Falls In Love With Me.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 995,
+        "name": "Remix (93)",
+        "songPath": "./Songs/REMIX/Remix (93)",
+        "banner": "./Songs/REMIX/Remix (93)/F43.webp",
+        "sscPath": "./Songs/REMIX/Remix (93)/F43 - [Remix] Turkey Virus.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 793,
+        "name": "SN103 - Hush",
+        "songPath": "./Songs/K-POP/SN103 - Hush",
+        "banner": "./Songs/K-POP/SN103 - Hush/SN103.webp",
+        "sscPath": "./Songs/K-POP/SN103 - Hush/SN103 - Hush.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1026,
         "name": "Under the Christmas Stars - MAX",
         "songPath": "./Songs/RISE MIX/Under the Christmas Stars - MAX",
         "banner": "./Songs/RISE MIX/Under the Christmas Stars - MAX/10016.webp",

@@ -361,6 +361,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1054,
+        "name": "1152 - Dance On Fire",
+        "songPath": "./Songs/SHORT CUT/1152 - Dance On Fire",
+        "banner": "./Songs/SHORT CUT/1152 - Dance On Fire/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1152 - Dance On Fire/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 286,
         "name": "1159 - Rave Until The Night is Over",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1159 - Rave Until The Night is Over",
@@ -894,5 +902,53 @@
         "songPath": "./Songs/13-NX~NXA/F27 - Do it!",
         "banner": "./Songs/13-NX~NXA/F27 - Do it!/F27.webp",
         "sscPath": "./Songs/13-NX~NXA/F27 - Do it!/F27 - Do it!.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 947,
+        "name": "Remix (5)",
+        "songPath": "./Songs/REMIX/Remix (5)",
+        "banner": "./Songs/REMIX/Remix (5)/322.webp",
+        "sscPath": "./Songs/REMIX/Remix (5)/322 - [Remix] 3rd O.B.G Diva Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 958,
+        "name": "Remix (6)",
+        "songPath": "./Songs/REMIX/Remix (6)",
+        "banner": "./Songs/REMIX/Remix (6)/323.webp",
+        "sscPath": "./Songs/REMIX/Remix (6)/323 - [Remix] Park Mee Kyung Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 982,
+        "name": "Remix (81)",
+        "songPath": "./Songs/REMIX/Remix (81)",
+        "banner": "./Songs/REMIX/Remix (81)/F31.webp",
+        "sscPath": "./Songs/REMIX/Remix (81)/F31 - [Remix] The People Didn't Know ''Pumping Up''.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 990,
+        "name": "Remix (89)",
+        "songPath": "./Songs/REMIX/Remix (89)",
+        "banner": "./Songs/REMIX/Remix (89)/F39.webp",
+        "sscPath": "./Songs/REMIX/Remix (89)/F39 - [Remix] NXA Hip Hop Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1002,
+        "name": "Remix.5",
+        "songPath": "./Songs/REMIX/Remix.5",
+        "banner": "./Songs/REMIX/Remix.5/1038.webp",
+        "sscPath": "./Songs/REMIX/Remix.5/1038 - [Remix] msgoon RMX pt.5.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1004,
+        "name": "Remix.7",
+        "songPath": "./Songs/REMIX/Remix.7",
+        "banner": "./Songs/REMIX/Remix.7/1040.webp",
+        "sscPath": "./Songs/REMIX/Remix.7/1040 - [Remix] msgoon RMX pt.7.ssc"
     }
 ]

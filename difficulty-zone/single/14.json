@@ -401,6 +401,22 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1034,
+        "name": "1053 - Extravaganza",
+        "songPath": "./Songs/SHORT CUT/1053 - Extravaganza",
+        "banner": "./Songs/SHORT CUT/1053 - Extravaganza/1053.webp",
+        "sscPath": "./Songs/SHORT CUT/1053 - Extravaganza/1053 - [Short Cut] Extravaganza.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1039,
+        "name": "1058 - Witch Doctor",
+        "songPath": "./Songs/SHORT CUT/1058 - Witch Doctor",
+        "banner": "./Songs/SHORT CUT/1058 - Witch Doctor/1058.webp",
+        "sscPath": "./Songs/SHORT CUT/1058 - Witch Doctor/1058 - [Short Cut] Witch Doctor.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 252,
         "name": "1103 - Reality",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1103 - Reality",
@@ -425,6 +441,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1047,
+        "name": "1145 - Trotpris",
+        "songPath": "./Songs/SHORT CUT/1145 - Trotpris",
+        "banner": "./Songs/SHORT CUT/1145 - Trotpris/1145.webp",
+        "sscPath": "./Songs/SHORT CUT/1145 - Trotpris/1145 - [Short Cut] Trotpris.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 283,
         "name": "1155 - Last Farewell (Alternate Version)",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1155 - Last Farewell (Alternate Version)",
@@ -433,11 +457,27 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1059,
+        "name": "1157 - Incubator",
+        "songPath": "./Songs/SHORT CUT/1157 - Incubator",
+        "banner": "./Songs/SHORT CUT/1157 - Incubator/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1157 - Incubator/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 384,
         "name": "1469 - Que viva la vida",
         "songPath": "./Songs/17-PRIME/1469 - Que viva la vida",
         "banner": "./Songs/17-PRIME/1469 - Que viva la vida/1469.webp",
         "sscPath": "./Songs/17-PRIME/1469 - Que viva la vida/1469 - Que viva la vida.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1074,
+        "name": "14E6 - Prime Opening",
+        "songPath": "./Songs/SHORT CUT/14E6 - Prime Opening",
+        "banner": "./Songs/SHORT CUT/14E6 - Prime Opening/14E6.webp",
+        "sscPath": "./Songs/SHORT CUT/14E6 - Prime Opening/14E6 - [Short Cut] Prime Opening.ssc"
     },
     {
         "stageIndex": 0,
@@ -761,7 +801,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 807,
+        "songIndex": 815,
         "name": "1709 - Bestest Frenemy!",
         "songPath": "./Songs/NEW TUNES/1709 - Bestest Frenemy!",
         "banner": "./Songs/NEW TUNES/1709 - Bestest Frenemy!/1709.webp",
@@ -769,7 +809,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 809,
+        "songIndex": 817,
         "name": "1711 - NEVER GIVE UP!",
         "songPath": "./Songs/NEW TUNES/1711 - NEVER GIVE UP!",
         "banner": "./Songs/NEW TUNES/1711 - NEVER GIVE UP!/1711.webp",
@@ -777,7 +817,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 814,
+        "songIndex": 822,
         "name": "1716 - Fairy Dash",
         "songPath": "./Songs/NEW TUNES/1716 - Fairy Dash",
         "banner": "./Songs/NEW TUNES/1716 - Fairy Dash/1716.webp",
@@ -793,7 +833,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 830,
+        "songIndex": 838,
         "name": "1747 - Reveil a",
         "songPath": "./Songs/NEW TUNES/1747 - Reveil a",
         "banner": "./Songs/NEW TUNES/1747 - Reveil a/1747.webp",
@@ -1089,11 +1129,19 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 898,
+        "songIndex": 1009,
         "name": "Chess and Chase - litmus ft. CielA",
         "songPath": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA",
         "banner": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA/TITLE.webp",
         "sscPath": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA/Single Lv.20.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1081,
+        "name": "Coloring",
+        "songPath": "./Songs/UCS/Coloring",
+        "banner": "./Songs/UCS/Coloring/Coloring-bg.webp",
+        "sscPath": "./Songs/UCS/Coloring/Coloring.ssc"
     },
     {
         "stageIndex": 0,
@@ -1137,7 +1185,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 905,
+        "songIndex": 1016,
         "name": "Kings Tomb - r300k",
         "songPath": "./Songs/RISE MIX/Kings Tomb - r300k",
         "banner": "./Songs/RISE MIX/Kings Tomb - r300k/TITLE.webp",
@@ -1145,7 +1193,15 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 909,
+        "songIndex": 1087,
+        "name": "N007 S.I.D-Sound - Rage of Fire",
+        "songPath": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire",
+        "banner": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire/Title.webp",
+        "sscPath": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire/S.I.D-Sound - Rage of Fire.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1020,
         "name": "Pastry mix - Sobrem",
         "songPath": "./Songs/RISE MIX/Pastry mix - Sobrem",
         "banner": "./Songs/RISE MIX/Pastry mix - Sobrem/TITLE.webp",
@@ -1153,7 +1209,79 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 912,
+        "songIndex": 907,
+        "name": "Remix (13)",
+        "songPath": "./Songs/REMIX/Remix (13)",
+        "banner": "./Songs/REMIX/Remix (13)/C42-old.webp",
+        "sscPath": "./Songs/REMIX/Remix (13)/C42 - [Remix] Zero K Hip-Hop Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 913,
+        "name": "Remix (19)",
+        "songPath": "./Songs/REMIX/Remix (19)",
+        "banner": "./Songs/REMIX/Remix (19)/E55.webp",
+        "sscPath": "./Songs/REMIX/Remix (19)/E55 - [Remix] NX2 Hip Hop Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 937,
+        "name": "Remix (40)",
+        "songPath": "./Songs/REMIX/Remix (40)",
+        "banner": "./Songs/REMIX/Remix (40)/119.webp",
+        "sscPath": "./Songs/REMIX/Remix (40)/B53 (119) - [Remix] Turbo Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 941,
+        "name": "Remix (44)",
+        "songPath": "./Songs/REMIX/Remix (44)",
+        "banner": "./Songs/REMIX/Remix (44)/D31.webp",
+        "sscPath": "./Songs/REMIX/Remix (44)/D31 - [Remix] K-Pop Dance.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 942,
+        "name": "Remix (45)",
+        "songPath": "./Songs/REMIX/Remix (45)",
+        "banner": "./Songs/REMIX/Remix (45)/D32.webp",
+        "sscPath": "./Songs/REMIX/Remix (45)/D32 - [Remix] Groove Party.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 946,
+        "name": "Remix (49)",
+        "songPath": "./Songs/REMIX/Remix (49)",
+        "banner": "./Songs/REMIX/Remix (49)/D36.webp",
+        "sscPath": "./Songs/REMIX/Remix (49)/D36 - [Remix] Banya-P Classic Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 950,
+        "name": "Remix (52)",
+        "songPath": "./Songs/REMIX/Remix (52)",
+        "banner": "./Songs/REMIX/Remix (52)/116.webp",
+        "sscPath": "./Songs/REMIX/Remix (52)/116 - [Remix] 1st Diva Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 972,
+        "name": "Remix (72)",
+        "songPath": "./Songs/REMIX/Remix (72)",
+        "banner": "./Songs/REMIX/Remix (72)/1129.webp",
+        "sscPath": "./Songs/REMIX/Remix (72)/1129 - [Remix] K-Pop Girl Group RMX.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 976,
+        "name": "Remix (76)",
+        "songPath": "./Songs/REMIX/Remix (76)",
+        "banner": "./Songs/REMIX/Remix (76)/1133.webp",
+        "sscPath": "./Songs/REMIX/Remix (76)/1133 - [Remix] The Historic Classic Remix A.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1023,
         "name": "Save Yourself  litmus ft. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta",
         "banner": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta/10109.webp",
@@ -1161,7 +1289,15 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 914,
+        "songIndex": 793,
+        "name": "SN103 - Hush",
+        "songPath": "./Songs/K-POP/SN103 - Hush",
+        "banner": "./Songs/K-POP/SN103 - Hush/SN103.webp",
+        "sscPath": "./Songs/K-POP/SN103 - Hush/SN103 - Hush.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1025,
         "name": "Sylaphz - onoken",
         "songPath": "./Songs/RISE MIX/Sylaphz - onoken",
         "banner": "./Songs/RISE MIX/Sylaphz - onoken/TITLE.webp",
@@ -1169,7 +1305,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 917,
+        "songIndex": 1028,
         "name": "We Love Your Step - EmoCosine",
         "songPath": "./Songs/RISE MIX/We Love Your Step - EmoCosine",
         "banner": "./Songs/RISE MIX/We Love Your Step - EmoCosine/title.webp",

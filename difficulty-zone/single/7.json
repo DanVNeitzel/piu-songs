@@ -345,7 +345,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 877,
+        "songIndex": 885,
         "name": "(10)E0000B19-Canon D",
         "songPath": "./Songs/ORIGINAL/(10)E0000B19-Canon D",
         "banner": "./Songs/ORIGINAL/(10)E0000B19-Canon D/B19.webp",
@@ -353,7 +353,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 879,
+        "songIndex": 887,
         "name": "(11)E0000711-Winter",
         "songPath": "./Songs/ORIGINAL/(11)E0000711-Winter",
         "banner": "./Songs/ORIGINAL/(11)E0000711-Winter/711.webp",
@@ -1057,7 +1057,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 798,
+        "songIndex": 806,
         "name": "1700 - Red Blossom",
         "songPath": "./Songs/NEW TUNES/1700 - Red Blossom",
         "banner": "./Songs/NEW TUNES/1700 - Red Blossom/1700.webp",
@@ -1073,7 +1073,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 802,
+        "songIndex": 810,
         "name": "1704 - Autumn Break",
         "songPath": "./Songs/NEW TUNES/1704 - Autumn Break",
         "banner": "./Songs/NEW TUNES/1704 - Autumn Break/1704.webp",
@@ -1081,7 +1081,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 803,
+        "songIndex": 811,
         "name": "1705 - Ultimatum",
         "songPath": "./Songs/NEW TUNES/1705 - Ultimatum",
         "banner": "./Songs/NEW TUNES/1705 - Ultimatum/1705.webp",
@@ -1097,7 +1097,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 808,
+        "songIndex": 816,
         "name": "1710 - Lifestreaming",
         "songPath": "./Songs/NEW TUNES/1710 - Lifestreaming",
         "banner": "./Songs/NEW TUNES/1710 - Lifestreaming/1710.webp",
@@ -1585,7 +1585,15 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 898,
+        "songIndex": 1080,
+        "name": "Breaking The Habit",
+        "songPath": "./Songs/UCS/Breaking The Habit",
+        "banner": "./Songs/UCS/Breaking The Habit/Breaking The Habit.webp",
+        "sscPath": "./Songs/UCS/Breaking The Habit/Breaking The Habit.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1009,
         "name": "Chess and Chase - litmus ft. CielA",
         "songPath": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA",
         "banner": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA/TITLE.webp",
@@ -1633,7 +1641,15 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 910,
+        "songIndex": 791,
+        "name": "N009 T-ARA - Sexy Love",
+        "songPath": "./Songs/K-POP/N009 T-ARA - Sexy Love",
+        "banner": "./Songs/K-POP/N009 T-ARA - Sexy Love/Title.webp",
+        "sscPath": "./Songs/K-POP/N009 T-ARA - Sexy Love/T-ARA - Sexy Love.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1021,
         "name": "Pull me up (Feat. Monya) - Applesoda",
         "songPath": "./Songs/RISE MIX/Pull me up (Feat. Monya) - Applesoda",
         "banner": "./Songs/RISE MIX/Pull me up (Feat. Monya) - Applesoda/TITLE.webp",
@@ -1641,7 +1657,119 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 915,
+        "songIndex": 908,
+        "name": "Remix (14)",
+        "songPath": "./Songs/REMIX/Remix (14)",
+        "banner": "./Songs/REMIX/Remix (14)/C43-old.webp",
+        "sscPath": "./Songs/REMIX/Remix (14)/C43 - [Remix] Zero K House Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 913,
+        "name": "Remix (19)",
+        "songPath": "./Songs/REMIX/Remix (19)",
+        "banner": "./Songs/REMIX/Remix (19)/E55.webp",
+        "sscPath": "./Songs/REMIX/Remix (19)/E55 - [Remix] NX2 Hip Hop Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 916,
+        "name": "Remix (21)",
+        "songPath": "./Songs/REMIX/Remix (21)",
+        "banner": "./Songs/REMIX/Remix (21)/E59.webp",
+        "sscPath": "./Songs/REMIX/Remix (21)/E59 - [Remix] NX2 K-Pop Remix 3.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 926,
+        "name": "Remix (30)",
+        "songPath": "./Songs/REMIX/Remix (30)",
+        "banner": "./Songs/REMIX/Remix (30)/223.webp",
+        "sscPath": "./Songs/REMIX/Remix (30)/223 - [Remix] SM Town Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 929,
+        "name": "Remix (33)",
+        "songPath": "./Songs/REMIX/Remix (33)",
+        "banner": "./Songs/REMIX/Remix (33)/B27.webp",
+        "sscPath": "./Songs/REMIX/Remix (33)/B27 - [Remix] Lexy & 1TYM Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 931,
+        "name": "Remix (35)",
+        "songPath": "./Songs/REMIX/Remix (35)",
+        "banner": "./Songs/REMIX/Remix (35)/B29.webp",
+        "sscPath": "./Songs/REMIX/Remix (35)/B29 - [Remix] Banya Classic Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 933,
+        "name": "Remix (37)",
+        "songPath": "./Songs/REMIX/Remix (37)",
+        "banner": "./Songs/REMIX/Remix (37)/B31.webp",
+        "sscPath": "./Songs/REMIX/Remix (37)/B31 - [Remix] Diva's Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 935,
+        "name": "Remix (39)",
+        "songPath": "./Songs/REMIX/Remix (39)",
+        "banner": "./Songs/REMIX/Remix (39)/326.webp",
+        "sscPath": "./Songs/REMIX/Remix (39)/B52 (326) - [Remix] Novasonic Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 939,
+        "name": "Remix (42)",
+        "songPath": "./Songs/REMIX/Remix (42)",
+        "banner": "./Songs/REMIX/Remix (42)/221.webp",
+        "sscPath": "./Songs/REMIX/Remix (42)/B55 (221) - [Remix] Drunken Family Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 940,
+        "name": "Remix (43)",
+        "songPath": "./Songs/REMIX/Remix (43)",
+        "banner": "./Songs/REMIX/Remix (43)/B56.webp",
+        "sscPath": "./Songs/REMIX/Remix (43)/B56 - [Remix] Banya Hip Hop Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 957,
+        "name": "Remix (59)",
+        "songPath": "./Songs/REMIX/Remix (59)",
+        "banner": "./Songs/REMIX/Remix (59)/415.webp",
+        "sscPath": "./Songs/REMIX/Remix (59)/415 - [Remix] Sechskies Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 963,
+        "name": "Remix (64)",
+        "songPath": "./Songs/REMIX/Remix (64)",
+        "banner": "./Songs/REMIX/Remix (64)/1032.webp",
+        "sscPath": "./Songs/REMIX/Remix (64)/1032 - [Remix] K-Pop Mix (Old & New).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 982,
+        "name": "Remix (81)",
+        "songPath": "./Songs/REMIX/Remix (81)",
+        "banner": "./Songs/REMIX/Remix (81)/F31.webp",
+        "sscPath": "./Songs/REMIX/Remix (81)/F31 - [Remix] The People Didn't Know ''Pumping Up''.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 998,
+        "name": "Remix.1",
+        "songPath": "./Songs/REMIX/Remix.1",
+        "banner": "./Songs/REMIX/Remix.1/F44.webp",
+        "sscPath": "./Songs/REMIX/Remix.1/F44 - [Remix] Msgoon RMX Pt.1.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1026,
         "name": "Under the Christmas Stars - MAX",
         "songPath": "./Songs/RISE MIX/Under the Christmas Stars - MAX",
         "banner": "./Songs/RISE MIX/Under the Christmas Stars - MAX/10016.webp",
@@ -1649,7 +1777,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 916,
+        "songIndex": 1027,
         "name": "Unfelicitas - Fiverwater",
         "songPath": "./Songs/RISE MIX/Unfelicitas - Fiverwater",
         "banner": "./Songs/RISE MIX/Unfelicitas - Fiverwater/TITLE.webp",

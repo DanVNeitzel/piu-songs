@@ -73,6 +73,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1043,
+        "name": "1062 - Beemera",
+        "songPath": "./Songs/SHORT CUT/1062 - Beemera",
+        "banner": "./Songs/SHORT CUT/1062 - Beemera/1062.webp",
+        "sscPath": "./Songs/SHORT CUT/1062 - Beemera/1062 - [Short Cut] Beemera.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 250,
         "name": "1101 - Cleaner",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1101 - Cleaner",
@@ -249,7 +257,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 802,
+        "songIndex": 810,
         "name": "1704 - Autumn Break",
         "songPath": "./Songs/NEW TUNES/1704 - Autumn Break",
         "banner": "./Songs/NEW TUNES/1704 - Autumn Break/1704.webp",
@@ -257,7 +265,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 803,
+        "songIndex": 811,
         "name": "1705 - Ultimatum",
         "songPath": "./Songs/NEW TUNES/1705 - Ultimatum",
         "banner": "./Songs/NEW TUNES/1705 - Ultimatum/1705.webp",
@@ -265,7 +273,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 816,
+        "songIndex": 824,
         "name": "1718 - Kokugen Kairou Labyrinth",
         "songPath": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth",
         "banner": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth/1718.webp",
@@ -321,7 +329,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 829,
+        "songIndex": 837,
         "name": "1746 - Dead Soul",
         "songPath": "./Songs/NEW TUNES/1746 - Dead Soul",
         "banner": "./Songs/NEW TUNES/1746 - Dead Soul/1746.webp",
@@ -753,7 +761,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 896,
+        "songIndex": 1007,
         "name": "Burning SuperNova feat. neur6sia - Palami",
         "songPath": "./Songs/RISE MIX/Burning SuperNova feat. neur6sia - Palami",
         "banner": "./Songs/RISE MIX/Burning SuperNova feat. neur6sia - Palami/TITLE.webp",
@@ -769,7 +777,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 909,
+        "songIndex": 1020,
         "name": "Pastry mix - Sobrem",
         "songPath": "./Songs/RISE MIX/Pastry mix - Sobrem",
         "banner": "./Songs/RISE MIX/Pastry mix - Sobrem/TITLE.webp",
@@ -777,7 +785,23 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 914,
+        "songIndex": 960,
+        "name": "Remix (61)",
+        "songPath": "./Songs/REMIX/Remix (61)",
+        "banner": "./Songs/REMIX/Remix (61)/14A1-wide.webp",
+        "sscPath": "./Songs/REMIX/Remix (61)/14A1 - [Remix] Avalanquiem.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 961,
+        "name": "Remix (62)",
+        "songPath": "./Songs/REMIX/Remix (62)",
+        "banner": "./Songs/REMIX/Remix (62)/14A2-wide.webp",
+        "sscPath": "./Songs/REMIX/Remix (62)/14A2 - PARADOXX.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1025,
         "name": "Sylaphz - onoken",
         "songPath": "./Songs/RISE MIX/Sylaphz - onoken",
         "banner": "./Songs/RISE MIX/Sylaphz - onoken/TITLE.webp",

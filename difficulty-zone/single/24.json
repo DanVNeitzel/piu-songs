@@ -97,7 +97,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -113,7 +113,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 805,
+        "songIndex": 813,
         "name": "1707 - Novatail",
         "songPath": "./Songs/NEW TUNES/1707 - Novatail",
         "banner": "./Songs/NEW TUNES/1707 - Novatail/1707.webp",
@@ -121,7 +121,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 816,
+        "songIndex": 824,
         "name": "1718 - Kokugen Kairou Labyrinth",
         "songPath": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth",
         "banner": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth/1718.webp",
@@ -377,7 +377,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 900,
+        "songIndex": 1011,
         "name": "DROP FRONT!ER - xi",
         "songPath": "./Songs/RISE MIX/DROP FRONT!ER - xi",
         "banner": "./Songs/RISE MIX/DROP FRONT!ER - xi/TITLE.webp",
@@ -385,10 +385,18 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 904,
+        "songIndex": 1015,
         "name": "Galactic Metronome - Essbee",
         "songPath": "./Songs/RISE MIX/Galactic Metronome - Essbee",
         "banner": "./Songs/RISE MIX/Galactic Metronome - Essbee/TITLE.webp",
         "sscPath": "./Songs/RISE MIX/Galactic Metronome - Essbee/Single Lv24.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 945,
+        "name": "Remix (48)",
+        "songPath": "./Songs/REMIX/Remix (48)",
+        "banner": "./Songs/REMIX/Remix (48)/D35.webp",
+        "sscPath": "./Songs/REMIX/Remix (48)/D35 - [Remix] Bemera.ssc"
     }
 ]

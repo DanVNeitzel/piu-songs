@@ -105,7 +105,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 882,
+        "songIndex": 890,
         "name": "(13)E0000405-Mr. Larpus",
         "songPath": "./Songs/ORIGINAL/(13)E0000405-Mr. Larpus",
         "banner": "./Songs/ORIGINAL/(13)E0000405-Mr. Larpus/405.webp",
@@ -545,7 +545,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -585,7 +585,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 802,
+        "songIndex": 810,
         "name": "1704 - Autumn Break",
         "songPath": "./Songs/NEW TUNES/1704 - Autumn Break",
         "banner": "./Songs/NEW TUNES/1704 - Autumn Break/1704.webp",
@@ -601,7 +601,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 816,
+        "songIndex": 824,
         "name": "1718 - Kokugen Kairou Labyrinth",
         "songPath": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth",
         "banner": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth/1718.webp",
@@ -1033,7 +1033,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 895,
+        "songIndex": 1006,
         "name": "Antique Serenade - Abel",
         "songPath": "./Songs/RISE MIX/Antique Serenade - Abel",
         "banner": "./Songs/RISE MIX/Antique Serenade - Abel/TITLE.webp",
@@ -1041,7 +1041,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 899,
+        "songIndex": 1010,
         "name": "Cynical - RiraN ft. Negoto Bunnyla",
         "songPath": "./Songs/RISE MIX/Cynical - RiraN ft. Negoto Bunnyla",
         "banner": "./Songs/RISE MIX/Cynical - RiraN ft. Negoto Bunnyla/TITLE.webp",
@@ -1049,7 +1049,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 903,
+        "songIndex": 1014,
         "name": "Ercitite - Doin x neur6sia",
         "songPath": "./Songs/RISE MIX/Ercitite - Doin x neur6sia",
         "banner": "./Songs/RISE MIX/Ercitite - Doin x neur6sia/TITLE.webp",
@@ -1097,7 +1097,103 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 916,
+        "songIndex": 1091,
+        "name": "glory_day",
+        "songPath": "./Songs/UCS/glory_day",
+        "banner": "./Songs/UCS/glory_day/glory_day.webp",
+        "sscPath": "./Songs/UCS/glory_day/glory_day.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 790,
+        "name": "N002 Crayon Pop - FM",
+        "songPath": "./Songs/K-POP/N002 Crayon Pop - FM",
+        "banner": "./Songs/K-POP/N002 Crayon Pop - FM/Title.webp",
+        "sscPath": "./Songs/K-POP/N002 Crayon Pop - FM/Crayon Pop - FM.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 909,
+        "name": "Remix (15)",
+        "songPath": "./Songs/REMIX/Remix (15)",
+        "banner": "./Songs/REMIX/Remix (15)/C44-zero.webp",
+        "sscPath": "./Songs/REMIX/Remix (15)/C44 (327) - [Remix] Banya Hard Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 910,
+        "name": "Remix (16)",
+        "songPath": "./Songs/REMIX/Remix (16)",
+        "banner": "./Songs/REMIX/Remix (16)/E50.webp",
+        "sscPath": "./Songs/REMIX/Remix (16)/E50 - [Remix] Banya P-Guitar Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 929,
+        "name": "Remix (33)",
+        "songPath": "./Songs/REMIX/Remix (33)",
+        "banner": "./Songs/REMIX/Remix (33)/B27.webp",
+        "sscPath": "./Songs/REMIX/Remix (33)/B27 - [Remix] Lexy & 1TYM Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 935,
+        "name": "Remix (39)",
+        "songPath": "./Songs/REMIX/Remix (39)",
+        "banner": "./Songs/REMIX/Remix (39)/326.webp",
+        "sscPath": "./Songs/REMIX/Remix (39)/B52 (326) - [Remix] Novasonic Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 938,
+        "name": "Remix (41)",
+        "songPath": "./Songs/REMIX/Remix (41)",
+        "banner": "./Songs/REMIX/Remix (41)/225.webp",
+        "sscPath": "./Songs/REMIX/Remix (41)/B54 (225) - [Remix] 2nd Hidden Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 962,
+        "name": "Remix (63)",
+        "songPath": "./Songs/REMIX/Remix (63)",
+        "banner": "./Songs/REMIX/Remix (63)/1031.webp",
+        "sscPath": "./Songs/REMIX/Remix (63)/1031 - [Remix] Banya-P Classic Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 983,
+        "name": "Remix (82)",
+        "songPath": "./Songs/REMIX/Remix (82)",
+        "banner": "./Songs/REMIX/Remix (82)/F32.webp",
+        "sscPath": "./Songs/REMIX/Remix (82)/F32 - [Remix] Ugly Duck Toccata.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1002,
+        "name": "Remix.5",
+        "songPath": "./Songs/REMIX/Remix.5",
+        "banner": "./Songs/REMIX/Remix.5/1038.webp",
+        "sscPath": "./Songs/REMIX/Remix.5/1038 - [Remix] msgoon RMX pt.5.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1005,
+        "name": "Remix.M",
+        "songPath": "./Songs/REMIX/Remix.M",
+        "banner": "./Songs/REMIX/Remix.M/C41.webp",
+        "sscPath": "./Songs/REMIX/Remix.M/C41 - [Remix] Love Is A Danger Zone - Try To B.P.M.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 795,
+        "name": "SN110 - Sting",
+        "songPath": "./Songs/K-POP/SN110 - Sting",
+        "banner": "./Songs/K-POP/SN110 - Sting/SN110.webp",
+        "sscPath": "./Songs/K-POP/SN110 - Sting/SN110 - Sting.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1027,
         "name": "Unfelicitas - Fiverwater",
         "songPath": "./Songs/RISE MIX/Unfelicitas - Fiverwater",
         "banner": "./Songs/RISE MIX/Unfelicitas - Fiverwater/TITLE.webp",

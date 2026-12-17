@@ -737,7 +737,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 789,
+        "songIndex": 797,
         "name": "16A6 - Repentance",
         "songPath": "./Songs/NEW TUNES/16A6 - Repentance",
         "banner": "./Songs/NEW TUNES/16A6 - Repentance/16A6.webp",
@@ -865,7 +865,55 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 915,
+        "songIndex": 917,
+        "name": "Remix (22)",
+        "songPath": "./Songs/REMIX/Remix (22)",
+        "banner": "./Songs/REMIX/Remix (22)/E60.webp",
+        "sscPath": "./Songs/REMIX/Remix (22)/E60 - [Remix] NX2 Diva Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 942,
+        "name": "Remix (45)",
+        "songPath": "./Songs/REMIX/Remix (45)",
+        "banner": "./Songs/REMIX/Remix (45)/D32.webp",
+        "sscPath": "./Songs/REMIX/Remix (45)/D32 - [Remix] Groove Party.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 969,
+        "name": "Remix (7)",
+        "songPath": "./Songs/REMIX/Remix (7)",
+        "banner": "./Songs/REMIX/Remix (7)/325.webp",
+        "sscPath": "./Songs/REMIX/Remix (7)/325 - [Remix] Park Jin Young Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 970,
+        "name": "Remix (70)",
+        "songPath": "./Songs/REMIX/Remix (70)",
+        "banner": "./Songs/REMIX/Remix (70)/1041.webp",
+        "sscPath": "./Songs/REMIX/Remix (70)/1041 - [Remix] History - We Are The ZEST.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 981,
+        "name": "Remix (80)",
+        "songPath": "./Songs/REMIX/Remix (80)",
+        "banner": "./Songs/REMIX/Remix (80)/F30.webp",
+        "sscPath": "./Songs/REMIX/Remix (80)/F30 - [Remix] 45rpm & Eun Ji Won Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 999,
+        "name": "Remix.2",
+        "songPath": "./Songs/REMIX/Remix.2",
+        "banner": "./Songs/REMIX/Remix.2/F45.webp",
+        "sscPath": "./Songs/REMIX/Remix.2/F45 - [Remix] Msgoon RMX Pt.2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1026,
         "name": "Under the Christmas Stars - MAX",
         "songPath": "./Songs/RISE MIX/Under the Christmas Stars - MAX",
         "banner": "./Songs/RISE MIX/Under the Christmas Stars - MAX/10016.webp",

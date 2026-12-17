@@ -489,6 +489,30 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1037,
+        "name": "1056 - Solitary 2",
+        "songPath": "./Songs/SHORT CUT/1056 - Solitary 2",
+        "banner": "./Songs/SHORT CUT/1056 - Solitary 2/1056.webp",
+        "sscPath": "./Songs/SHORT CUT/1056 - Solitary 2/1056 - [Short Cut] Solitary 2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1038,
+        "name": "1057 - Moonlight",
+        "songPath": "./Songs/SHORT CUT/1057 - Moonlight",
+        "banner": "./Songs/SHORT CUT/1057 - Moonlight/1057.webp",
+        "sscPath": "./Songs/SHORT CUT/1057 - Moonlight/1057 - [Short Cut] Moonlight.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1046,
+        "name": "1065 - Procedimientos Para Llegar a un Comum Acuerdo",
+        "songPath": "./Songs/SHORT CUT/1065 - Procedimientos Para Llegar a un Comum Acuerdo",
+        "banner": "./Songs/SHORT CUT/1065 - Procedimientos Para Llegar a un Comum Acuerdo/1065.webp",
+        "sscPath": "./Songs/SHORT CUT/1065 - Procedimientos Para Llegar a un Comum Acuerdo/1065 - [Short Cut] Procedimientos Para Llegar a un Comun Acuerdo.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 250,
         "name": "1101 - Cleaner",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1101 - Cleaner",
@@ -561,6 +585,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1049,
+        "name": "1147 - Take Out",
+        "songPath": "./Songs/SHORT CUT/1147 - Take Out",
+        "banner": "./Songs/SHORT CUT/1147 - Take Out/1147.webp",
+        "sscPath": "./Songs/SHORT CUT/1147 - Take Out/1147 - [Short Cut] Take Out.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 282,
         "name": "1154 - ASDF",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1154 - ASDF",
@@ -577,11 +609,59 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1059,
+        "name": "1157 - Incubator",
+        "songPath": "./Songs/SHORT CUT/1157 - Incubator",
+        "banner": "./Songs/SHORT CUT/1157 - Incubator/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1157 - Incubator/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 287,
         "name": "1160 - Jonathan's Dream",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1160 - Jonathan's Dream",
         "banner": "./Songs/16-FIESTA~FIESTA2/1160 - Jonathan's Dream/1160.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1160 - Jonathan's Dream/1160 - Jonathan's Dream.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1062,
+        "name": "13E0 - Pop The Track",
+        "songPath": "./Songs/SHORT CUT/13E0 - Pop The Track",
+        "banner": "./Songs/SHORT CUT/13E0 - Pop The Track/13E0.webp",
+        "sscPath": "./Songs/SHORT CUT/13E0 - Pop The Track/13E0 - [Short Cut] Pop The Track.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1065,
+        "name": "13E3 - Flew Far Faster",
+        "songPath": "./Songs/SHORT CUT/13E3 - Flew Far Faster",
+        "banner": "./Songs/SHORT CUT/13E3 - Flew Far Faster/13E3.webp",
+        "sscPath": "./Songs/SHORT CUT/13E3 - Flew Far Faster/13E3 - [Short Cut] Flew Far Faster.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1066,
+        "name": "13E4 - Unique",
+        "songPath": "./Songs/SHORT CUT/13E4 - Unique",
+        "banner": "./Songs/SHORT CUT/13E4 - Unique/13E4.webp",
+        "sscPath": "./Songs/SHORT CUT/13E4 - Unique/13E4 - [Short Cut] Unique.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1072,
+        "name": "14E4 - Rock The House",
+        "songPath": "./Songs/SHORT CUT/14E4 - Rock The House",
+        "banner": "./Songs/SHORT CUT/14E4 - Rock The House/14E4.webp",
+        "sscPath": "./Songs/SHORT CUT/14E4 - Rock The House/14E4 - [Short Cut] Rock The House.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1076,
+        "name": "14F0 - Heavy Rotation (cover)",
+        "songPath": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)",
+        "banner": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)/14F0.webp",
+        "sscPath": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)/14F0 - Heavy Rotation (cover).ssc"
     },
     {
         "stageIndex": 0,
@@ -1193,7 +1273,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 808,
+        "songIndex": 816,
         "name": "1710 - Lifestreaming",
         "songPath": "./Songs/NEW TUNES/1710 - Lifestreaming",
         "banner": "./Songs/NEW TUNES/1710 - Lifestreaming/1710.webp",
@@ -1201,7 +1281,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 809,
+        "songIndex": 817,
         "name": "1711 - NEVER GIVE UP!",
         "songPath": "./Songs/NEW TUNES/1711 - NEVER GIVE UP!",
         "banner": "./Songs/NEW TUNES/1711 - NEVER GIVE UP!/1711.webp",
@@ -1209,7 +1289,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 810,
+        "songIndex": 818,
         "name": "1712 - Parapara Achuku Dancing2Night",
         "songPath": "./Songs/NEW TUNES/1712 - Parapara Achuku Dancing2Night",
         "banner": "./Songs/NEW TUNES/1712 - Parapara Achuku Dancing2Night/1712.webp",
@@ -1217,7 +1297,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 814,
+        "songIndex": 822,
         "name": "1716 - Fairy Dash",
         "songPath": "./Songs/NEW TUNES/1716 - Fairy Dash",
         "banner": "./Songs/NEW TUNES/1716 - Fairy Dash/1716.webp",
@@ -1273,7 +1353,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 829,
+        "songIndex": 837,
         "name": "1746 - Dead Soul",
         "songPath": "./Songs/NEW TUNES/1746 - Dead Soul",
         "banner": "./Songs/NEW TUNES/1746 - Dead Soul/1746.webp",
@@ -1961,7 +2041,23 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 899,
+        "songIndex": 1079,
+        "name": "Awa Yuki",
+        "songPath": "./Songs/UCS/Awa Yuki",
+        "banner": "./Songs/UCS/Awa Yuki/Banner.webp",
+        "sscPath": "./Songs/UCS/Awa Yuki/Saori-Sakura - Awa Yuki ~Little Snow~.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1080,
+        "name": "Breaking The Habit",
+        "songPath": "./Songs/UCS/Breaking The Habit",
+        "banner": "./Songs/UCS/Breaking The Habit/Breaking The Habit.webp",
+        "sscPath": "./Songs/UCS/Breaking The Habit/Breaking The Habit.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1010,
         "name": "Cynical - RiraN ft. Negoto Bunnyla",
         "songPath": "./Songs/RISE MIX/Cynical - RiraN ft. Negoto Bunnyla",
         "banner": "./Songs/RISE MIX/Cynical - RiraN ft. Negoto Bunnyla/TITLE.webp",
@@ -1969,7 +2065,15 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 901,
+        "songIndex": 1083,
+        "name": "Danza Kuduro Vs Que Viva La Vida SHORTCUT",
+        "songPath": "./Songs/UCS/Danza Kuduro Vs Que Viva La Vida SHORTCUT",
+        "banner": "./Songs/UCS/Danza Kuduro Vs Que Viva La Vida SHORTCUT/Danza Kuduro Vs Que Viva La Vida SHORTCUT.webp",
+        "sscPath": "./Songs/UCS/Danza Kuduro Vs Que Viva La Vida SHORTCUT/Danza Kuduro Vs Que Viva La Vida SHORTCUT.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1012,
         "name": "Dizzy Dance, Street Light - WyvernP feat. Chobom1221",
         "songPath": "./Songs/RISE MIX/Dizzy Dance, Street Light - WyvernP feat. Chobom1221",
         "banner": "./Songs/RISE MIX/Dizzy Dance, Street Light - WyvernP feat. Chobom1221/TITLE.webp",
@@ -2001,7 +2105,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 907,
+        "songIndex": 1018,
         "name": "Morrighan - ryhki",
         "songPath": "./Songs/RISE MIX/Morrighan - ryhki",
         "banner": "./Songs/RISE MIX/Morrighan - ryhki/10045.webp",
@@ -2009,7 +2113,103 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 911,
+        "songIndex": 1086,
+        "name": "N004 MAX - Bleed",
+        "songPath": "./Songs/UCS/N004 MAX - Bleed",
+        "banner": "./Songs/UCS/N004 MAX - Bleed/Title.webp",
+        "sscPath": "./Songs/UCS/N004 MAX - Bleed/MAX - Bleed.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 929,
+        "name": "Remix (33)",
+        "songPath": "./Songs/REMIX/Remix (33)",
+        "banner": "./Songs/REMIX/Remix (33)/B27.webp",
+        "sscPath": "./Songs/REMIX/Remix (33)/B27 - [Remix] Lexy & 1TYM Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 930,
+        "name": "Remix (34)",
+        "songPath": "./Songs/REMIX/Remix (34)",
+        "banner": "./Songs/REMIX/Remix (34)/B28.webp",
+        "sscPath": "./Songs/REMIX/Remix (34)/B28 - [Remix] Tream Vook of the War.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 938,
+        "name": "Remix (41)",
+        "songPath": "./Songs/REMIX/Remix (41)",
+        "banner": "./Songs/REMIX/Remix (41)/225.webp",
+        "sscPath": "./Songs/REMIX/Remix (41)/B54 (225) - [Remix] 2nd Hidden Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 957,
+        "name": "Remix (59)",
+        "songPath": "./Songs/REMIX/Remix (59)",
+        "banner": "./Songs/REMIX/Remix (59)/415.webp",
+        "sscPath": "./Songs/REMIX/Remix (59)/415 - [Remix] Sechskies Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 959,
+        "name": "Remix (60)",
+        "songPath": "./Songs/REMIX/Remix (60)",
+        "banner": "./Songs/REMIX/Remix (60)/14A0-wide.webp",
+        "sscPath": "./Songs/REMIX/Remix (60)/14A0 - Beethoven Influenza.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 962,
+        "name": "Remix (63)",
+        "songPath": "./Songs/REMIX/Remix (63)",
+        "banner": "./Songs/REMIX/Remix (63)/1031.webp",
+        "sscPath": "./Songs/REMIX/Remix (63)/1031 - [Remix] Banya-P Classic Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 965,
+        "name": "Remix (66)",
+        "songPath": "./Songs/REMIX/Remix (66)",
+        "banner": "./Songs/REMIX/Remix (66)/1034.webp",
+        "sscPath": "./Songs/REMIX/Remix (66)/1034 - [Remix] Banya-P Classic Remix 2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 966,
+        "name": "Remix (67)",
+        "songPath": "./Songs/REMIX/Remix (67)",
+        "banner": "./Songs/REMIX/Remix (67)/1035.webp",
+        "sscPath": "./Songs/REMIX/Remix (67)/1035 - [Remix] Hard Core Rock Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 975,
+        "name": "Remix (75)",
+        "songPath": "./Songs/REMIX/Remix (75)",
+        "banner": "./Songs/REMIX/Remix (75)/1132.webp",
+        "sscPath": "./Songs/REMIX/Remix (75)/1132 - [Remix] Everybody Got 2 Know.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 985,
+        "name": "Remix (84)",
+        "songPath": "./Songs/REMIX/Remix (84)",
+        "banner": "./Songs/REMIX/Remix (84)/F34.webp",
+        "sscPath": "./Songs/REMIX/Remix (84)/F34 - [Remix] Dr. KOA.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 993,
+        "name": "Remix (91)",
+        "songPath": "./Songs/REMIX/Remix (91)",
+        "banner": "./Songs/REMIX/Remix (91)/F41.webp",
+        "sscPath": "./Songs/REMIX/Remix (91)/F41 - [Remix] Mr. Fire Figther Falls In Love With Me.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1022,
         "name": "Rise Up (feat. Miori Celesta) - memme",
         "songPath": "./Songs/RISE MIX/Rise Up (feat. Miori Celesta) - memme",
         "banner": "./Songs/RISE MIX/Rise Up (feat. Miori Celesta) - memme/TITLE.webp",
@@ -2017,7 +2217,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 913,
+        "songIndex": 1024,
         "name": "Skybound - Yamajet",
         "songPath": "./Songs/RISE MIX/Skybound - Yamajet",
         "banner": "./Songs/RISE MIX/Skybound - Yamajet/TITLE.webp",
@@ -2025,7 +2225,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 915,
+        "songIndex": 1026,
         "name": "Under the Christmas Stars - MAX",
         "songPath": "./Songs/RISE MIX/Under the Christmas Stars - MAX",
         "banner": "./Songs/RISE MIX/Under the Christmas Stars - MAX/10016.webp",
@@ -2033,7 +2233,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 917,
+        "songIndex": 1028,
         "name": "We Love Your Step - EmoCosine",
         "songPath": "./Songs/RISE MIX/We Love Your Step - EmoCosine",
         "banner": "./Songs/RISE MIX/We Love Your Step - EmoCosine/title.webp",

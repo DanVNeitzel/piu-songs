@@ -537,6 +537,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1030,
+        "name": "1049 - Final Audition 3",
+        "songPath": "./Songs/SHORT CUT/1049 - Final Audition 3",
+        "banner": "./Songs/SHORT CUT/1049 - Final Audition 3/1049.webp",
+        "sscPath": "./Songs/SHORT CUT/1049 - Final Audition 3/1049 - [Short Cut] Final Audition 3.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 247,
         "name": "1094 - Tepris",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1094 - Tepris",
@@ -654,6 +662,14 @@
         "songPath": "./Songs/16-FIESTA~FIESTA2/1128 - Necromancy",
         "banner": "./Songs/16-FIESTA~FIESTA2/1128 - Necromancy/1128.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1128 - Necromancy/1128 - Necromancy.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1052,
+        "name": "1150 - Beat the Ghost",
+        "songPath": "./Songs/SHORT CUT/1150 - Beat the Ghost",
+        "banner": "./Songs/SHORT CUT/1150 - Beat the Ghost/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1150 - Beat the Ghost/STEPS (1).ssc"
     },
     {
         "stageIndex": 0,
@@ -1257,7 +1273,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 798,
+        "songIndex": 806,
         "name": "1700 - Red Blossom",
         "songPath": "./Songs/NEW TUNES/1700 - Red Blossom",
         "banner": "./Songs/NEW TUNES/1700 - Red Blossom/1700.webp",
@@ -1265,7 +1281,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 803,
+        "songIndex": 811,
         "name": "1705 - Ultimatum",
         "songPath": "./Songs/NEW TUNES/1705 - Ultimatum",
         "banner": "./Songs/NEW TUNES/1705 - Ultimatum/1705.webp",
@@ -1289,7 +1305,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 811,
+        "songIndex": 819,
         "name": "1713 - 2step baby",
         "songPath": "./Songs/NEW TUNES/1713 - 2step baby",
         "banner": "./Songs/NEW TUNES/1713 - 2step baby/1713.webp",
@@ -1297,7 +1313,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 816,
+        "songIndex": 824,
         "name": "1718 - Kokugen Kairou Labyrinth",
         "songPath": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth",
         "banner": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth/1718.webp",
@@ -1353,7 +1369,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 829,
+        "songIndex": 837,
         "name": "1746 - Dead Soul",
         "songPath": "./Songs/NEW TUNES/1746 - Dead Soul",
         "banner": "./Songs/NEW TUNES/1746 - Dead Soul/1746.webp",
@@ -1361,7 +1377,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 830,
+        "songIndex": 838,
         "name": "1747 - Reveil a",
         "songPath": "./Songs/NEW TUNES/1747 - Reveil a",
         "banner": "./Songs/NEW TUNES/1747 - Reveil a/1747.webp",
@@ -1961,7 +1977,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 895,
+        "songIndex": 1006,
         "name": "Antique Serenade - Abel",
         "songPath": "./Songs/RISE MIX/Antique Serenade - Abel",
         "banner": "./Songs/RISE MIX/Antique Serenade - Abel/TITLE.webp",
@@ -1969,7 +1985,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 897,
+        "songIndex": 1008,
         "name": "Can I friend you on Bassbook lol - Camellia & Nanahira",
         "songPath": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira",
         "banner": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira/TITLE.webp",
@@ -1977,7 +1993,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 898,
+        "songIndex": 1009,
         "name": "Chess and Chase - litmus ft. CielA",
         "songPath": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA",
         "banner": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA/TITLE.webp",
@@ -2057,7 +2073,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 905,
+        "songIndex": 1016,
         "name": "Kings Tomb - r300k",
         "songPath": "./Songs/RISE MIX/Kings Tomb - r300k",
         "banner": "./Songs/RISE MIX/Kings Tomb - r300k/TITLE.webp",
@@ -2065,7 +2081,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 906,
+        "songIndex": 1017,
         "name": "Lucky Star - INFX feat. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta",
         "banner": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta/TITLE.webp",
@@ -2073,7 +2089,39 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 909,
+        "songIndex": 790,
+        "name": "N002 Crayon Pop - FM",
+        "songPath": "./Songs/K-POP/N002 Crayon Pop - FM",
+        "banner": "./Songs/K-POP/N002 Crayon Pop - FM/Title.webp",
+        "sscPath": "./Songs/K-POP/N002 Crayon Pop - FM/Crayon Pop - FM.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1087,
+        "name": "N007 S.I.D-Sound - Rage of Fire",
+        "songPath": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire",
+        "banner": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire/Title.webp",
+        "sscPath": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire/S.I.D-Sound - Rage of Fire.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 791,
+        "name": "N009 T-ARA - Sexy Love",
+        "songPath": "./Songs/K-POP/N009 T-ARA - Sexy Love",
+        "banner": "./Songs/K-POP/N009 T-ARA - Sexy Love/Title.webp",
+        "sscPath": "./Songs/K-POP/N009 T-ARA - Sexy Love/T-ARA - Sexy Love.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 792,
+        "name": "N102 Orange Caramel - Funny Hunny",
+        "songPath": "./Songs/K-POP/N102 Orange Caramel - Funny Hunny",
+        "banner": "./Songs/K-POP/N102 Orange Caramel - Funny Hunny/Title.webp",
+        "sscPath": "./Songs/K-POP/N102 Orange Caramel - Funny Hunny/Orange Caramel - Funny Hunny [Full Song].ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1020,
         "name": "Pastry mix - Sobrem",
         "songPath": "./Songs/RISE MIX/Pastry mix - Sobrem",
         "banner": "./Songs/RISE MIX/Pastry mix - Sobrem/TITLE.webp",
@@ -2081,7 +2129,191 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 912,
+        "songIndex": 903,
+        "name": "Remix",
+        "songPath": "./Songs/REMIX/Remix",
+        "banner": "./Songs/REMIX/Remix/13A0.webp",
+        "sscPath": "./Songs/REMIX/Remix/13A0 - [Remix] BIG to the BANG.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 908,
+        "name": "Remix (14)",
+        "songPath": "./Songs/REMIX/Remix (14)",
+        "banner": "./Songs/REMIX/Remix (14)/C43-old.webp",
+        "sscPath": "./Songs/REMIX/Remix (14)/C43 - [Remix] Zero K House Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 917,
+        "name": "Remix (22)",
+        "songPath": "./Songs/REMIX/Remix (22)",
+        "banner": "./Songs/REMIX/Remix (22)/E60.webp",
+        "sscPath": "./Songs/REMIX/Remix (22)/E60 - [Remix] NX2 Diva Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 928,
+        "name": "Remix (32)",
+        "songPath": "./Songs/REMIX/Remix (32)",
+        "banner": "./Songs/REMIX/Remix (32)/B26.webp",
+        "sscPath": "./Songs/REMIX/Remix (32)/B26 - [Remix] Novarash Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 930,
+        "name": "Remix (34)",
+        "songPath": "./Songs/REMIX/Remix (34)",
+        "banner": "./Songs/REMIX/Remix (34)/B28.webp",
+        "sscPath": "./Songs/REMIX/Remix (34)/B28 - [Remix] Tream Vook of the War.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 932,
+        "name": "Remix (36)",
+        "songPath": "./Songs/REMIX/Remix (36)",
+        "banner": "./Songs/REMIX/Remix (36)/B30.webp",
+        "sscPath": "./Songs/REMIX/Remix (36)/B30 - [Remix] Deux Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 933,
+        "name": "Remix (37)",
+        "songPath": "./Songs/REMIX/Remix (37)",
+        "banner": "./Songs/REMIX/Remix (37)/B31.webp",
+        "sscPath": "./Songs/REMIX/Remix (37)/B31 - [Remix] Diva's Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 935,
+        "name": "Remix (39)",
+        "songPath": "./Songs/REMIX/Remix (39)",
+        "banner": "./Songs/REMIX/Remix (39)/326.webp",
+        "sscPath": "./Songs/REMIX/Remix (39)/B52 (326) - [Remix] Novasonic Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 940,
+        "name": "Remix (43)",
+        "songPath": "./Songs/REMIX/Remix (43)",
+        "banner": "./Songs/REMIX/Remix (43)/B56.webp",
+        "sscPath": "./Songs/REMIX/Remix (43)/B56 - [Remix] Banya Hip Hop Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 955,
+        "name": "Remix (57)",
+        "songPath": "./Songs/REMIX/Remix (57)",
+        "banner": "./Songs/REMIX/Remix (57)/122.webp",
+        "sscPath": "./Songs/REMIX/Remix (57)/122 - [Remix] 1st Battle Techno.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 967,
+        "name": "Remix (68)",
+        "songPath": "./Songs/REMIX/Remix (68)",
+        "banner": "./Songs/REMIX/Remix (68)/1036.webp",
+        "sscPath": "./Songs/REMIX/Remix (68)/1040 - [Remix] Pro Pop Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 968,
+        "name": "Remix (69)",
+        "songPath": "./Songs/REMIX/Remix (69)",
+        "banner": "./Songs/REMIX/Remix (69)/1037.webp",
+        "sscPath": "./Songs/REMIX/Remix (69)/1037 - [Remix] Set Up Me 2 Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 970,
+        "name": "Remix (70)",
+        "songPath": "./Songs/REMIX/Remix (70)",
+        "banner": "./Songs/REMIX/Remix (70)/1041.webp",
+        "sscPath": "./Songs/REMIX/Remix (70)/1041 - [Remix] History - We Are The ZEST.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 971,
+        "name": "Remix (71)",
+        "songPath": "./Songs/REMIX/Remix (71)",
+        "banner": "./Songs/REMIX/Remix (71)/1047.webp",
+        "sscPath": "./Songs/REMIX/Remix (71)/1047 - [Remix] Pump It Up With You.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 978,
+        "name": "Remix (78)",
+        "songPath": "./Songs/REMIX/Remix (78)",
+        "banner": "./Songs/REMIX/Remix (78)/BANNER.webp",
+        "sscPath": "./Songs/REMIX/Remix (78)/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 979,
+        "name": "Remix (79)",
+        "songPath": "./Songs/REMIX/Remix (79)",
+        "banner": "./Songs/REMIX/Remix (79)/BANNER.webp",
+        "sscPath": "./Songs/REMIX/Remix (79)/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 991,
+        "name": "Remix (9)",
+        "songPath": "./Songs/REMIX/Remix (9)",
+        "banner": "./Songs/REMIX/Remix (9)/925.webp",
+        "sscPath": "./Songs/REMIX/Remix (9)/925 - [Remix] E-Pak-Sa Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 992,
+        "name": "Remix (90)",
+        "songPath": "./Songs/REMIX/Remix (90)",
+        "banner": "./Songs/REMIX/Remix (90)/F40.webp",
+        "sscPath": "./Songs/REMIX/Remix (90)/F40 - [Remix] Novasonic Mix Ver. 3.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 994,
+        "name": "Remix (92)",
+        "songPath": "./Songs/REMIX/Remix (92)",
+        "banner": "./Songs/REMIX/Remix (92)/F42.webp",
+        "sscPath": "./Songs/REMIX/Remix (92)/F42 - [Remix] J Knows That Old Bong.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 998,
+        "name": "Remix.1",
+        "songPath": "./Songs/REMIX/Remix.1",
+        "banner": "./Songs/REMIX/Remix.1/F44.webp",
+        "sscPath": "./Songs/REMIX/Remix.1/F44 - [Remix] Msgoon RMX Pt.1.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1000,
+        "name": "Remix.3",
+        "songPath": "./Songs/REMIX/Remix.3",
+        "banner": "./Songs/REMIX/Remix.3/F46.webp",
+        "sscPath": "./Songs/REMIX/Remix.3/F46 - [Remix] Msgoon RMX Pt.3.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1002,
+        "name": "Remix.5",
+        "songPath": "./Songs/REMIX/Remix.5",
+        "banner": "./Songs/REMIX/Remix.5/1038.webp",
+        "sscPath": "./Songs/REMIX/Remix.5/1038 - [Remix] msgoon RMX pt.5.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1004,
+        "name": "Remix.7",
+        "songPath": "./Songs/REMIX/Remix.7",
+        "banner": "./Songs/REMIX/Remix.7/1040.webp",
+        "sscPath": "./Songs/REMIX/Remix.7/1040 - [Remix] msgoon RMX pt.7.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1023,
         "name": "Save Yourself  litmus ft. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta",
         "banner": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta/10109.webp",
@@ -2089,7 +2321,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 914,
+        "songIndex": 1025,
         "name": "Sylaphz - onoken",
         "songPath": "./Songs/RISE MIX/Sylaphz - onoken",
         "banner": "./Songs/RISE MIX/Sylaphz - onoken/TITLE.webp",
@@ -2097,7 +2329,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 916,
+        "songIndex": 1027,
         "name": "Unfelicitas - Fiverwater",
         "songPath": "./Songs/RISE MIX/Unfelicitas - Fiverwater",
         "banner": "./Songs/RISE MIX/Unfelicitas - Fiverwater/TITLE.webp",

@@ -481,6 +481,30 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1030,
+        "name": "1049 - Final Audition 3",
+        "songPath": "./Songs/SHORT CUT/1049 - Final Audition 3",
+        "banner": "./Songs/SHORT CUT/1049 - Final Audition 3/1049.webp",
+        "sscPath": "./Songs/SHORT CUT/1049 - Final Audition 3/1049 - [Short Cut] Final Audition 3.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1039,
+        "name": "1058 - Witch Doctor",
+        "songPath": "./Songs/SHORT CUT/1058 - Witch Doctor",
+        "banner": "./Songs/SHORT CUT/1058 - Witch Doctor/1058.webp",
+        "sscPath": "./Songs/SHORT CUT/1058 - Witch Doctor/1058 - [Short Cut] Witch Doctor.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1046,
+        "name": "1065 - Procedimientos Para Llegar a un Comum Acuerdo",
+        "songPath": "./Songs/SHORT CUT/1065 - Procedimientos Para Llegar a un Comum Acuerdo",
+        "banner": "./Songs/SHORT CUT/1065 - Procedimientos Para Llegar a un Comum Acuerdo/1065.webp",
+        "sscPath": "./Songs/SHORT CUT/1065 - Procedimientos Para Llegar a un Comum Acuerdo/1065 - [Short Cut] Procedimientos Para Llegar a un Comun Acuerdo.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 251,
         "name": "1102 - Interference",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1102 - Interference",
@@ -521,6 +545,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1054,
+        "name": "1152 - Dance On Fire",
+        "songPath": "./Songs/SHORT CUT/1152 - Dance On Fire",
+        "banner": "./Songs/SHORT CUT/1152 - Dance On Fire/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1152 - Dance On Fire/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 280,
         "name": "1152 - Pavane",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1152 - Pavane",
@@ -537,11 +569,35 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1062,
+        "name": "13E0 - Pop The Track",
+        "songPath": "./Songs/SHORT CUT/13E0 - Pop The Track",
+        "banner": "./Songs/SHORT CUT/13E0 - Pop The Track/13E0.webp",
+        "sscPath": "./Songs/SHORT CUT/13E0 - Pop The Track/13E0 - [Short Cut] Pop The Track.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 384,
         "name": "1469 - Que viva la vida",
         "songPath": "./Songs/17-PRIME/1469 - Que viva la vida",
         "banner": "./Songs/17-PRIME/1469 - Que viva la vida/1469.webp",
         "sscPath": "./Songs/17-PRIME/1469 - Que viva la vida/1469 - Que viva la vida.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1069,
+        "name": "14E1 - Yog Sothoth",
+        "songPath": "./Songs/SHORT CUT/14E1 - Yog Sothoth",
+        "banner": "./Songs/SHORT CUT/14E1 - Yog Sothoth/banner.webp",
+        "sscPath": "./Songs/SHORT CUT/14E1 - Yog Sothoth/14E1 - Yog Sothoth.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1076,
+        "name": "14F0 - Heavy Rotation (cover)",
+        "songPath": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)",
+        "banner": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)/14F0.webp",
+        "sscPath": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)/14F0 - Heavy Rotation (cover).ssc"
     },
     {
         "stageIndex": 0,
@@ -1289,7 +1345,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 903,
+        "songIndex": 1014,
         "name": "Ercitite - Doin x neur6sia",
         "songPath": "./Songs/RISE MIX/Ercitite - Doin x neur6sia",
         "banner": "./Songs/RISE MIX/Ercitite - Doin x neur6sia/TITLE.webp",
@@ -1329,7 +1385,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 906,
+        "songIndex": 1017,
         "name": "Lucky Star - INFX feat. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta",
         "banner": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta/TITLE.webp",
@@ -1337,7 +1393,79 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 914,
+        "songIndex": 908,
+        "name": "Remix (14)",
+        "songPath": "./Songs/REMIX/Remix (14)",
+        "banner": "./Songs/REMIX/Remix (14)/C43-old.webp",
+        "sscPath": "./Songs/REMIX/Remix (14)/C43 - [Remix] Zero K House Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 912,
+        "name": "Remix (18)",
+        "songPath": "./Songs/REMIX/Remix (18)",
+        "banner": "./Songs/REMIX/Remix (18)/E54.webp",
+        "sscPath": "./Songs/REMIX/Remix (18)/E54 - [Remix] NX2 K-pop Remix 1.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 915,
+        "name": "Remix (20)",
+        "songPath": "./Songs/REMIX/Remix (20)",
+        "banner": "./Songs/REMIX/Remix (20)/E57.webp",
+        "sscPath": "./Songs/REMIX/Remix (20)/E57 - [Remix] NX2 K-Pop Remix 2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 919,
+        "name": "Remix (24)",
+        "songPath": "./Songs/REMIX/Remix (24)",
+        "banner": "./Songs/REMIX/Remix (24)/E63.webp",
+        "sscPath": "./Songs/REMIX/Remix (24)/E63 - [Remix] May Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 926,
+        "name": "Remix (30)",
+        "songPath": "./Songs/REMIX/Remix (30)",
+        "banner": "./Songs/REMIX/Remix (30)/223.webp",
+        "sscPath": "./Songs/REMIX/Remix (30)/223 - [Remix] SM Town Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 941,
+        "name": "Remix (44)",
+        "songPath": "./Songs/REMIX/Remix (44)",
+        "banner": "./Songs/REMIX/Remix (44)/D31.webp",
+        "sscPath": "./Songs/REMIX/Remix (44)/D31 - [Remix] K-Pop Dance.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 943,
+        "name": "Remix (46)",
+        "songPath": "./Songs/REMIX/Remix (46)",
+        "banner": "./Songs/REMIX/Remix (46)/D33.webp",
+        "sscPath": "./Songs/REMIX/Remix (46)/D33 - [Remix] Pop House Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 983,
+        "name": "Remix (82)",
+        "songPath": "./Songs/REMIX/Remix (82)",
+        "banner": "./Songs/REMIX/Remix (82)/F32.webp",
+        "sscPath": "./Songs/REMIX/Remix (82)/F32 - [Remix] Ugly Duck Toccata.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 986,
+        "name": "Remix (85)",
+        "songPath": "./Songs/REMIX/Remix (85)",
+        "banner": "./Songs/REMIX/Remix (85)/F35.webp",
+        "sscPath": "./Songs/REMIX/Remix (85)/F35 - [Remix] Jam O Beat #no 4.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1025,
         "name": "Sylaphz - onoken",
         "songPath": "./Songs/RISE MIX/Sylaphz - onoken",
         "banner": "./Songs/RISE MIX/Sylaphz - onoken/TITLE.webp",
@@ -1345,7 +1473,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 915,
+        "songIndex": 1026,
         "name": "Under the Christmas Stars - MAX",
         "songPath": "./Songs/RISE MIX/Under the Christmas Stars - MAX",
         "banner": "./Songs/RISE MIX/Under the Christmas Stars - MAX/10016.webp",
@@ -1353,7 +1481,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 917,
+        "songIndex": 1028,
         "name": "We Love Your Step - EmoCosine",
         "songPath": "./Songs/RISE MIX/We Love Your Step - EmoCosine",
         "banner": "./Songs/RISE MIX/We Love Your Step - EmoCosine/title.webp",

@@ -89,7 +89,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 789,
+        "songIndex": 797,
         "name": "16A6 - Repentance",
         "songPath": "./Songs/NEW TUNES/16A6 - Repentance",
         "banner": "./Songs/NEW TUNES/16A6 - Repentance/16A6.webp",
@@ -113,7 +113,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 816,
+        "songIndex": 824,
         "name": "1718 - Kokugen Kairou Labyrinth",
         "songPath": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth",
         "banner": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth/1718.webp",
@@ -377,7 +377,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 900,
+        "songIndex": 1011,
         "name": "DROP FRONT!ER - xi",
         "songPath": "./Songs/RISE MIX/DROP FRONT!ER - xi",
         "banner": "./Songs/RISE MIX/DROP FRONT!ER - xi/TITLE.webp",
@@ -393,10 +393,26 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 904,
+        "songIndex": 1015,
         "name": "Galactic Metronome - Essbee",
         "songPath": "./Songs/RISE MIX/Galactic Metronome - Essbee",
         "banner": "./Songs/RISE MIX/Galactic Metronome - Essbee/TITLE.webp",
         "sscPath": "./Songs/RISE MIX/Galactic Metronome - Essbee/Single Lv24.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 945,
+        "name": "Remix (48)",
+        "songPath": "./Songs/REMIX/Remix (48)",
+        "banner": "./Songs/REMIX/Remix (48)/D35.webp",
+        "sscPath": "./Songs/REMIX/Remix (48)/D35 - [Remix] Bemera.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 976,
+        "name": "Remix (76)",
+        "songPath": "./Songs/REMIX/Remix (76)",
+        "banner": "./Songs/REMIX/Remix (76)/1133.webp",
+        "sscPath": "./Songs/REMIX/Remix (76)/1133 - [Remix] The Historic Classic Remix A.ssc"
     }
 ]

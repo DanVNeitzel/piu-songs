@@ -257,6 +257,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1053,
+        "name": "1151 - Bullfighter's Song",
+        "songPath": "./Songs/SHORT CUT/1151 - Bullfighter's Song",
+        "banner": "./Songs/SHORT CUT/1151 - Bullfighter's Song/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1151 - Bullfighter's Song/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 286,
         "name": "1159 - Rave Until The Night is Over",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1159 - Rave Until The Night is Over",
@@ -497,7 +505,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 790,
+        "songIndex": 798,
         "name": "16A7 - The Reverie",
         "songPath": "./Songs/NEW TUNES/16A7 - The Reverie",
         "banner": "./Songs/NEW TUNES/16A7 - The Reverie/16A7.webp",
@@ -689,7 +697,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 897,
+        "songIndex": 1008,
         "name": "Can I friend you on Bassbook lol - Camellia & Nanahira",
         "songPath": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira",
         "banner": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira/TITLE.webp",
@@ -697,7 +705,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 898,
+        "songIndex": 1009,
         "name": "Chess and Chase - litmus ft. CielA",
         "songPath": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA",
         "banner": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA/TITLE.webp",
@@ -705,7 +713,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 903,
+        "songIndex": 1014,
         "name": "Ercitite - Doin x neur6sia",
         "songPath": "./Songs/RISE MIX/Ercitite - Doin x neur6sia",
         "banner": "./Songs/RISE MIX/Ercitite - Doin x neur6sia/TITLE.webp",
@@ -718,5 +726,77 @@
         "songPath": "./Songs/13-NX~NXA/F19 - Bad Character",
         "banner": "./Songs/13-NX~NXA/F19 - Bad Character/F19.webp",
         "sscPath": "./Songs/13-NX~NXA/F19 - Bad Character/F19 - Bad Character.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1084,
+        "name": "Jumper",
+        "songPath": "./Songs/UCS/Jumper",
+        "banner": "./Songs/UCS/Jumper/JUMPER.webp",
+        "sscPath": "./Songs/UCS/Jumper/JUMPER.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 789,
+        "name": "N001 Brown Eyed Girls - Abracadabra",
+        "songPath": "./Songs/K-POP/N001 Brown Eyed Girls - Abracadabra",
+        "banner": "./Songs/K-POP/N001 Brown Eyed Girls - Abracadabra/Title.webp",
+        "sscPath": "./Songs/K-POP/N001 Brown Eyed Girls - Abracadabra/Brown Eyed Girls - Abracadabra.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1087,
+        "name": "N007 S.I.D-Sound - Rage of Fire",
+        "songPath": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire",
+        "banner": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire/Title.webp",
+        "sscPath": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire/S.I.D-Sound - Rage of Fire.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 909,
+        "name": "Remix (15)",
+        "songPath": "./Songs/REMIX/Remix (15)",
+        "banner": "./Songs/REMIX/Remix (15)/C44-zero.webp",
+        "sscPath": "./Songs/REMIX/Remix (15)/C44 (327) - [Remix] Banya Hard Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 931,
+        "name": "Remix (35)",
+        "songPath": "./Songs/REMIX/Remix (35)",
+        "banner": "./Songs/REMIX/Remix (35)/B29.webp",
+        "sscPath": "./Songs/REMIX/Remix (35)/B29 - [Remix] Banya Classic Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 937,
+        "name": "Remix (40)",
+        "songPath": "./Songs/REMIX/Remix (40)",
+        "banner": "./Songs/REMIX/Remix (40)/119.webp",
+        "sscPath": "./Songs/REMIX/Remix (40)/B53 (119) - [Remix] Turbo Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 995,
+        "name": "Remix (93)",
+        "songPath": "./Songs/REMIX/Remix (93)",
+        "banner": "./Songs/REMIX/Remix (93)/F43.webp",
+        "sscPath": "./Songs/REMIX/Remix (93)/F43 - [Remix] Turkey Virus.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1000,
+        "name": "Remix.3",
+        "songPath": "./Songs/REMIX/Remix.3",
+        "banner": "./Songs/REMIX/Remix.3/F46.webp",
+        "sscPath": "./Songs/REMIX/Remix.3/F46 - [Remix] Msgoon RMX Pt.3.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 793,
+        "name": "SN103 - Hush",
+        "songPath": "./Songs/K-POP/SN103 - Hush",
+        "banner": "./Songs/K-POP/SN103 - Hush/SN103.webp",
+        "sscPath": "./Songs/K-POP/SN103 - Hush/SN103 - Hush.ssc"
     }
 ]

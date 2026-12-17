@@ -281,6 +281,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1035,
+        "name": "1054 - Chiken Wing",
+        "songPath": "./Songs/SHORT CUT/1054 - Chiken Wing",
+        "banner": "./Songs/SHORT CUT/1054 - Chiken Wing/1054.webp",
+        "sscPath": "./Songs/SHORT CUT/1054 - Chiken Wing/1054 - [Short Cut] Chicken Wing.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 253,
         "name": "1104 - Take Out",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1104 - Take Out",
@@ -513,7 +521,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -545,7 +553,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 808,
+        "songIndex": 816,
         "name": "1710 - Lifestreaming",
         "songPath": "./Songs/NEW TUNES/1710 - Lifestreaming",
         "banner": "./Songs/NEW TUNES/1710 - Lifestreaming/1710.webp",
@@ -905,7 +913,15 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 910,
+        "songIndex": 1086,
+        "name": "N004 MAX - Bleed",
+        "songPath": "./Songs/UCS/N004 MAX - Bleed",
+        "banner": "./Songs/UCS/N004 MAX - Bleed/Title.webp",
+        "sscPath": "./Songs/UCS/N004 MAX - Bleed/MAX - Bleed.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1021,
         "name": "Pull me up (Feat. Monya) - Applesoda",
         "songPath": "./Songs/RISE MIX/Pull me up (Feat. Monya) - Applesoda",
         "banner": "./Songs/RISE MIX/Pull me up (Feat. Monya) - Applesoda/TITLE.webp",
@@ -913,7 +929,47 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 911,
+        "songIndex": 916,
+        "name": "Remix (21)",
+        "songPath": "./Songs/REMIX/Remix (21)",
+        "banner": "./Songs/REMIX/Remix (21)/E59.webp",
+        "sscPath": "./Songs/REMIX/Remix (21)/E59 - [Remix] NX2 K-Pop Remix 3.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 930,
+        "name": "Remix (34)",
+        "songPath": "./Songs/REMIX/Remix (34)",
+        "banner": "./Songs/REMIX/Remix (34)/B28.webp",
+        "sscPath": "./Songs/REMIX/Remix (34)/B28 - [Remix] Tream Vook of the War.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 938,
+        "name": "Remix (41)",
+        "songPath": "./Songs/REMIX/Remix (41)",
+        "banner": "./Songs/REMIX/Remix (41)/225.webp",
+        "sscPath": "./Songs/REMIX/Remix (41)/B54 (225) - [Remix] 2nd Hidden Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 948,
+        "name": "Remix (50)",
+        "songPath": "./Songs/REMIX/Remix (50)",
+        "banner": "./Songs/REMIX/Remix (50)/D37.webp",
+        "sscPath": "./Songs/REMIX/Remix (50)/D37 - [Remix] Chicago Club Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 962,
+        "name": "Remix (63)",
+        "songPath": "./Songs/REMIX/Remix (63)",
+        "banner": "./Songs/REMIX/Remix (63)/1031.webp",
+        "sscPath": "./Songs/REMIX/Remix (63)/1031 - [Remix] Banya-P Classic Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1022,
         "name": "Rise Up (feat. Miori Celesta) - memme",
         "songPath": "./Songs/RISE MIX/Rise Up (feat. Miori Celesta) - memme",
         "banner": "./Songs/RISE MIX/Rise Up (feat. Miori Celesta) - memme/TITLE.webp",
@@ -921,7 +977,15 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 915,
+        "songIndex": 795,
+        "name": "SN110 - Sting",
+        "songPath": "./Songs/K-POP/SN110 - Sting",
+        "banner": "./Songs/K-POP/SN110 - Sting/SN110.webp",
+        "sscPath": "./Songs/K-POP/SN110 - Sting/SN110 - Sting.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1026,
         "name": "Under the Christmas Stars - MAX",
         "songPath": "./Songs/RISE MIX/Under the Christmas Stars - MAX",
         "banner": "./Songs/RISE MIX/Under the Christmas Stars - MAX/10016.webp",

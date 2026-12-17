@@ -345,7 +345,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -353,7 +353,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 789,
+        "songIndex": 797,
         "name": "16A6 - Repentance",
         "songPath": "./Songs/NEW TUNES/16A6 - Repentance",
         "banner": "./Songs/NEW TUNES/16A6 - Repentance/16A6.webp",
@@ -393,7 +393,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 812,
+        "songIndex": 820,
         "name": "1714 - Quantum Hyperspace",
         "songPath": "./Songs/NEW TUNES/1714 - Quantum Hyperspace",
         "banner": "./Songs/NEW TUNES/1714 - Quantum Hyperspace/1714.webp",
@@ -401,7 +401,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 814,
+        "songIndex": 822,
         "name": "1716 - Fairy Dash",
         "songPath": "./Songs/NEW TUNES/1716 - Fairy Dash",
         "banner": "./Songs/NEW TUNES/1716 - Fairy Dash/1716.webp",
@@ -1121,7 +1121,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 897,
+        "songIndex": 1008,
         "name": "Can I friend you on Bassbook lol - Camellia & Nanahira",
         "songPath": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira",
         "banner": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira/TITLE.webp",
@@ -1129,7 +1129,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 900,
+        "songIndex": 1011,
         "name": "DROP FRONT!ER - xi",
         "songPath": "./Songs/RISE MIX/DROP FRONT!ER - xi",
         "banner": "./Songs/RISE MIX/DROP FRONT!ER - xi/TITLE.webp",
@@ -1137,7 +1137,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 902,
+        "songIndex": 1013,
         "name": "Entrance - ICE",
         "songPath": "./Songs/RISE MIX/Entrance - ICE",
         "banner": "./Songs/RISE MIX/Entrance - ICE/TITLE.webp",
@@ -1145,7 +1145,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 904,
+        "songIndex": 1015,
         "name": "Galactic Metronome - Essbee",
         "songPath": "./Songs/RISE MIX/Galactic Metronome - Essbee",
         "banner": "./Songs/RISE MIX/Galactic Metronome - Essbee/TITLE.webp",
@@ -1153,7 +1153,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 905,
+        "songIndex": 1016,
         "name": "Kings Tomb - r300k",
         "songPath": "./Songs/RISE MIX/Kings Tomb - r300k",
         "banner": "./Songs/RISE MIX/Kings Tomb - r300k/TITLE.webp",
@@ -1161,7 +1161,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 907,
+        "songIndex": 1018,
         "name": "Morrighan - ryhki",
         "songPath": "./Songs/RISE MIX/Morrighan - ryhki",
         "banner": "./Songs/RISE MIX/Morrighan - ryhki/10045.webp",
@@ -1169,7 +1169,63 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 911,
+        "songIndex": 910,
+        "name": "Remix (16)",
+        "songPath": "./Songs/REMIX/Remix (16)",
+        "banner": "./Songs/REMIX/Remix (16)/E50.webp",
+        "sscPath": "./Songs/REMIX/Remix (16)/E50 - [Remix] Banya P-Guitar Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 937,
+        "name": "Remix (40)",
+        "songPath": "./Songs/REMIX/Remix (40)",
+        "banner": "./Songs/REMIX/Remix (40)/119.webp",
+        "sscPath": "./Songs/REMIX/Remix (40)/B53 (119) - [Remix] Turbo Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 945,
+        "name": "Remix (48)",
+        "songPath": "./Songs/REMIX/Remix (48)",
+        "banner": "./Songs/REMIX/Remix (48)/D35.webp",
+        "sscPath": "./Songs/REMIX/Remix (48)/D35 - [Remix] Bemera.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 946,
+        "name": "Remix (49)",
+        "songPath": "./Songs/REMIX/Remix (49)",
+        "banner": "./Songs/REMIX/Remix (49)/D36.webp",
+        "sscPath": "./Songs/REMIX/Remix (49)/D36 - [Remix] Banya-P Classic Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 949,
+        "name": "Remix (51)",
+        "songPath": "./Songs/REMIX/Remix (51)",
+        "banner": "./Songs/REMIX/Remix (51)/E101.webp",
+        "sscPath": "./Songs/REMIX/Remix (51)/E101 - [Remix] Yasangma.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 956,
+        "name": "Remix (58)",
+        "songPath": "./Songs/REMIX/Remix (58)",
+        "banner": "./Songs/REMIX/Remix (58)/123.webp",
+        "sscPath": "./Songs/REMIX/Remix (58)/123 - [Remix] 1st Battle Hardcore.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 977,
+        "name": "Remix (77)",
+        "songPath": "./Songs/REMIX/Remix (77)",
+        "banner": "./Songs/REMIX/Remix (77)/1134.webp",
+        "sscPath": "./Songs/REMIX/Remix (77)/1134 - [Remix] The Historic Classic Remix B.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1022,
         "name": "Rise Up (feat. Miori Celesta) - memme",
         "songPath": "./Songs/RISE MIX/Rise Up (feat. Miori Celesta) - memme",
         "banner": "./Songs/RISE MIX/Rise Up (feat. Miori Celesta) - memme/TITLE.webp",
@@ -1177,7 +1233,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 912,
+        "songIndex": 1023,
         "name": "Save Yourself  litmus ft. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta",
         "banner": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta/10109.webp",
@@ -1185,7 +1241,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 916,
+        "songIndex": 1027,
         "name": "Unfelicitas - Fiverwater",
         "songPath": "./Songs/RISE MIX/Unfelicitas - Fiverwater",
         "banner": "./Songs/RISE MIX/Unfelicitas - Fiverwater/TITLE.webp",
@@ -1193,7 +1249,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 917,
+        "songIndex": 1028,
         "name": "We Love Your Step - EmoCosine",
         "songPath": "./Songs/RISE MIX/We Love Your Step - EmoCosine",
         "banner": "./Songs/RISE MIX/We Love Your Step - EmoCosine/title.webp",

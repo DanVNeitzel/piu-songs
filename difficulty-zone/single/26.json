@@ -22,5 +22,13 @@
         "songPath": "./Songs/21-PHOENIX/18039 - Solfeggietto",
         "banner": "./Songs/21-PHOENIX/18039 - Solfeggietto/16A8.webp",
         "sscPath": "./Songs/21-PHOENIX/18039 - Solfeggietto/16A8 - Solfeggietto.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 961,
+        "name": "Remix (62)",
+        "songPath": "./Songs/REMIX/Remix (62)",
+        "banner": "./Songs/REMIX/Remix (62)/14A2-wide.webp",
+        "sscPath": "./Songs/REMIX/Remix (62)/14A2 - PARADOXX.ssc"
     }
 ]

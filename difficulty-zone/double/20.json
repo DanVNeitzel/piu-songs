@@ -353,6 +353,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1038,
+        "name": "1057 - Moonlight",
+        "songPath": "./Songs/SHORT CUT/1057 - Moonlight",
+        "banner": "./Songs/SHORT CUT/1057 - Moonlight/1057.webp",
+        "sscPath": "./Songs/SHORT CUT/1057 - Moonlight/1057 - [Short Cut] Moonlight.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 247,
         "name": "1094 - Tepris",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1094 - Tepris",
@@ -430,6 +438,22 @@
         "songPath": "./Songs/16-FIESTA~FIESTA2/1152 - Pavane",
         "banner": "./Songs/16-FIESTA~FIESTA2/1152 - Pavane/1152.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1152 - Pavane/1152 - Pavane.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1072,
+        "name": "14E4 - Rock The House",
+        "songPath": "./Songs/SHORT CUT/14E4 - Rock The House",
+        "banner": "./Songs/SHORT CUT/14E4 - Rock The House/14E4.webp",
+        "sscPath": "./Songs/SHORT CUT/14E4 - Rock The House/14E4 - [Short Cut] Rock The House.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1076,
+        "name": "14F0 - Heavy Rotation (cover)",
+        "songPath": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)",
+        "banner": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)/14F0.webp",
+        "sscPath": "./Songs/SHORT CUT/14F0 - Heavy Rotation (cover)/14F0 - Heavy Rotation (cover).ssc"
     },
     {
         "stageIndex": 0,
@@ -849,7 +873,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 789,
+        "songIndex": 797,
         "name": "16A6 - Repentance",
         "songPath": "./Songs/NEW TUNES/16A6 - Repentance",
         "banner": "./Songs/NEW TUNES/16A6 - Repentance/16A6.webp",
@@ -929,7 +953,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 803,
+        "songIndex": 811,
         "name": "1705 - Ultimatum",
         "songPath": "./Songs/NEW TUNES/1705 - Ultimatum",
         "banner": "./Songs/NEW TUNES/1705 - Ultimatum/1705.webp",
@@ -945,7 +969,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 807,
+        "songIndex": 815,
         "name": "1709 - Bestest Frenemy!",
         "songPath": "./Songs/NEW TUNES/1709 - Bestest Frenemy!",
         "banner": "./Songs/NEW TUNES/1709 - Bestest Frenemy!/1709.webp",
@@ -953,7 +977,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 808,
+        "songIndex": 816,
         "name": "1710 - Lifestreaming",
         "songPath": "./Songs/NEW TUNES/1710 - Lifestreaming",
         "banner": "./Songs/NEW TUNES/1710 - Lifestreaming/1710.webp",
@@ -961,7 +985,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 812,
+        "songIndex": 820,
         "name": "1714 - Quantum Hyperspace",
         "songPath": "./Songs/NEW TUNES/1714 - Quantum Hyperspace",
         "banner": "./Songs/NEW TUNES/1714 - Quantum Hyperspace/1714.webp",
@@ -1513,7 +1537,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 897,
+        "songIndex": 1008,
         "name": "Can I friend you on Bassbook lol - Camellia & Nanahira",
         "songPath": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira",
         "banner": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira/TITLE.webp",
@@ -1521,7 +1545,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 903,
+        "songIndex": 1014,
         "name": "Ercitite - Doin x neur6sia",
         "songPath": "./Songs/RISE MIX/Ercitite - Doin x neur6sia",
         "banner": "./Songs/RISE MIX/Ercitite - Doin x neur6sia/TITLE.webp",
@@ -1537,7 +1561,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 907,
+        "songIndex": 1018,
         "name": "Morrighan - ryhki",
         "songPath": "./Songs/RISE MIX/Morrighan - ryhki",
         "banner": "./Songs/RISE MIX/Morrighan - ryhki/10045.webp",
@@ -1545,7 +1569,103 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 913,
+        "songIndex": 1086,
+        "name": "N004 MAX - Bleed",
+        "songPath": "./Songs/UCS/N004 MAX - Bleed",
+        "banner": "./Songs/UCS/N004 MAX - Bleed/Title.webp",
+        "sscPath": "./Songs/UCS/N004 MAX - Bleed/MAX - Bleed.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 920,
+        "name": "Remix (25)",
+        "songPath": "./Songs/REMIX/Remix (25)",
+        "banner": "./Songs/REMIX/Remix (25)/E64.webp",
+        "sscPath": "./Songs/REMIX/Remix (25)/E64 - [Remix] Red Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 925,
+        "name": "Remix (3)",
+        "songPath": "./Songs/REMIX/Remix (3)",
+        "banner": "./Songs/REMIX/Remix (3)/13A2.webp",
+        "sscPath": "./Songs/REMIX/Remix (3)/13A2 - [Remix] Infinity RMX.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 931,
+        "name": "Remix (35)",
+        "songPath": "./Songs/REMIX/Remix (35)",
+        "banner": "./Songs/REMIX/Remix (35)/B29.webp",
+        "sscPath": "./Songs/REMIX/Remix (35)/B29 - [Remix] Banya Classic Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 937,
+        "name": "Remix (40)",
+        "songPath": "./Songs/REMIX/Remix (40)",
+        "banner": "./Songs/REMIX/Remix (40)/119.webp",
+        "sscPath": "./Songs/REMIX/Remix (40)/B53 (119) - [Remix] Turbo Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 946,
+        "name": "Remix (49)",
+        "songPath": "./Songs/REMIX/Remix (49)",
+        "banner": "./Songs/REMIX/Remix (49)/D36.webp",
+        "sscPath": "./Songs/REMIX/Remix (49)/D36 - [Remix] Banya-P Classic Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 957,
+        "name": "Remix (59)",
+        "songPath": "./Songs/REMIX/Remix (59)",
+        "banner": "./Songs/REMIX/Remix (59)/415.webp",
+        "sscPath": "./Songs/REMIX/Remix (59)/415 - [Remix] Sechskies Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 974,
+        "name": "Remix (74)",
+        "songPath": "./Songs/REMIX/Remix (74)",
+        "banner": "./Songs/REMIX/Remix (74)/1131.webp",
+        "sscPath": "./Songs/REMIX/Remix (74)/1131 - [Remix] Vacuum Cleaner.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 979,
+        "name": "Remix (79)",
+        "songPath": "./Songs/REMIX/Remix (79)",
+        "banner": "./Songs/REMIX/Remix (79)/BANNER.webp",
+        "sscPath": "./Songs/REMIX/Remix (79)/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 985,
+        "name": "Remix (84)",
+        "songPath": "./Songs/REMIX/Remix (84)",
+        "banner": "./Songs/REMIX/Remix (84)/F34.webp",
+        "sscPath": "./Songs/REMIX/Remix (84)/F34 - [Remix] Dr. KOA.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1000,
+        "name": "Remix.3",
+        "songPath": "./Songs/REMIX/Remix.3",
+        "banner": "./Songs/REMIX/Remix.3/F46.webp",
+        "sscPath": "./Songs/REMIX/Remix.3/F46 - [Remix] Msgoon RMX Pt.3.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1001,
+        "name": "Remix.4",
+        "songPath": "./Songs/REMIX/Remix.4",
+        "banner": "./Songs/REMIX/Remix.4/F72.webp",
+        "sscPath": "./Songs/REMIX/Remix.4/F72 - [Remix] msgoon RMX Pt.4.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1024,
         "name": "Skybound - Yamajet",
         "songPath": "./Songs/RISE MIX/Skybound - Yamajet",
         "banner": "./Songs/RISE MIX/Skybound - Yamajet/TITLE.webp",
@@ -1553,7 +1673,15 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 917,
+        "songIndex": 1088,
+        "name": "Two Faced Lovers",
+        "songPath": "./Songs/UCS/Two Faced Lovers",
+        "banner": "./Songs/UCS/Two Faced Lovers/Two Faced Lovers.webp",
+        "sscPath": "./Songs/UCS/Two Faced Lovers/Two Faced Lovers.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1028,
         "name": "We Love Your Step - EmoCosine",
         "songPath": "./Songs/RISE MIX/We Love Your Step - EmoCosine",
         "banner": "./Songs/RISE MIX/We Love Your Step - EmoCosine/title.webp",

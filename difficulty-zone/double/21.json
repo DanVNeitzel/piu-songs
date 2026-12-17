@@ -177,6 +177,22 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1033,
+        "name": "1052 - Love is a Danger Zone 2",
+        "songPath": "./Songs/SHORT CUT/1052 - Love is a Danger Zone 2",
+        "banner": "./Songs/SHORT CUT/1052 - Love is a Danger Zone 2/1052.webp",
+        "sscPath": "./Songs/SHORT CUT/1052 - Love is a Danger Zone 2/1052 - [Short Cut] Love is a Danger Zone 2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1034,
+        "name": "1053 - Extravaganza",
+        "songPath": "./Songs/SHORT CUT/1053 - Extravaganza",
+        "banner": "./Songs/SHORT CUT/1053 - Extravaganza/1053.webp",
+        "sscPath": "./Songs/SHORT CUT/1053 - Extravaganza/1053 - [Short Cut] Extravaganza.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 251,
         "name": "1102 - Interference",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1102 - Interference",
@@ -222,6 +238,38 @@
         "songPath": "./Songs/16-FIESTA~FIESTA2/1124 - The Devil",
         "banner": "./Songs/16-FIESTA~FIESTA2/1124 - The Devil/1124.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1124 - The Devil/1124 - The Devil.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1060,
+        "name": "1158 - Kill Them",
+        "songPath": "./Songs/SHORT CUT/1158 - Kill Them",
+        "banner": "./Songs/SHORT CUT/1158 - Kill Them/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1158 - Kill Them/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1064,
+        "name": "13E2 - Ignis Fatuus",
+        "songPath": "./Songs/SHORT CUT/13E2 - Ignis Fatuus",
+        "banner": "./Songs/SHORT CUT/13E2 - Ignis Fatuus/13E2.webp",
+        "sscPath": "./Songs/SHORT CUT/13E2 - Ignis Fatuus/13E2 - [Short Cut] Ignis Fatuus.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1065,
+        "name": "13E3 - Flew Far Faster",
+        "songPath": "./Songs/SHORT CUT/13E3 - Flew Far Faster",
+        "banner": "./Songs/SHORT CUT/13E3 - Flew Far Faster/13E3.webp",
+        "sscPath": "./Songs/SHORT CUT/13E3 - Flew Far Faster/13E3 - [Short Cut] Flew Far Faster.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1069,
+        "name": "14E1 - Yog Sothoth",
+        "songPath": "./Songs/SHORT CUT/14E1 - Yog Sothoth",
+        "banner": "./Songs/SHORT CUT/14E1 - Yog Sothoth/banner.webp",
+        "sscPath": "./Songs/SHORT CUT/14E1 - Yog Sothoth/14E1 - Yog Sothoth.ssc"
     },
     {
         "stageIndex": 0,
@@ -585,7 +633,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -1169,7 +1217,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 898,
+        "songIndex": 1009,
         "name": "Chess and Chase - litmus ft. CielA",
         "songPath": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA",
         "banner": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA/TITLE.webp",
@@ -1177,7 +1225,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 901,
+        "songIndex": 1012,
         "name": "Dizzy Dance, Street Light - WyvernP feat. Chobom1221",
         "songPath": "./Songs/RISE MIX/Dizzy Dance, Street Light - WyvernP feat. Chobom1221",
         "banner": "./Songs/RISE MIX/Dizzy Dance, Street Light - WyvernP feat. Chobom1221/TITLE.webp",
@@ -1185,7 +1233,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 902,
+        "songIndex": 1013,
         "name": "Entrance - ICE",
         "songPath": "./Songs/RISE MIX/Entrance - ICE",
         "banner": "./Songs/RISE MIX/Entrance - ICE/TITLE.webp",
@@ -1225,7 +1273,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 904,
+        "songIndex": 1015,
         "name": "Galactic Metronome - Essbee",
         "songPath": "./Songs/RISE MIX/Galactic Metronome - Essbee",
         "banner": "./Songs/RISE MIX/Galactic Metronome - Essbee/TITLE.webp",
@@ -1233,7 +1281,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 905,
+        "songIndex": 1016,
         "name": "Kings Tomb - r300k",
         "songPath": "./Songs/RISE MIX/Kings Tomb - r300k",
         "banner": "./Songs/RISE MIX/Kings Tomb - r300k/TITLE.webp",
@@ -1241,7 +1289,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 906,
+        "songIndex": 1017,
         "name": "Lucky Star - INFX feat. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta",
         "banner": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta/TITLE.webp",
@@ -1249,7 +1297,23 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 910,
+        "songIndex": 1085,
+        "name": "N003 Lunatic Sounds - Future Dive",
+        "songPath": "./Songs/UCS/N003 Lunatic Sounds - Future Dive",
+        "banner": "./Songs/UCS/N003 Lunatic Sounds - Future Dive/Title.webp",
+        "sscPath": "./Songs/UCS/N003 Lunatic Sounds - Future Dive/Lunatic Sounds - Future Dive.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1086,
+        "name": "N004 MAX - Bleed",
+        "songPath": "./Songs/UCS/N004 MAX - Bleed",
+        "banner": "./Songs/UCS/N004 MAX - Bleed/Title.webp",
+        "sscPath": "./Songs/UCS/N004 MAX - Bleed/MAX - Bleed.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1021,
         "name": "Pull me up (Feat. Monya) - Applesoda",
         "songPath": "./Songs/RISE MIX/Pull me up (Feat. Monya) - Applesoda",
         "banner": "./Songs/RISE MIX/Pull me up (Feat. Monya) - Applesoda/TITLE.webp",
@@ -1257,7 +1321,55 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 909,
+        "name": "Remix (15)",
+        "songPath": "./Songs/REMIX/Remix (15)",
+        "banner": "./Songs/REMIX/Remix (15)/C44-zero.webp",
+        "sscPath": "./Songs/REMIX/Remix (15)/C44 (327) - [Remix] Banya Hard Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 912,
+        "name": "Remix (18)",
+        "songPath": "./Songs/REMIX/Remix (18)",
+        "banner": "./Songs/REMIX/Remix (18)/E54.webp",
+        "sscPath": "./Songs/REMIX/Remix (18)/E54 - [Remix] NX2 K-pop Remix 1.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 930,
+        "name": "Remix (34)",
+        "songPath": "./Songs/REMIX/Remix (34)",
+        "banner": "./Songs/REMIX/Remix (34)/B28.webp",
+        "sscPath": "./Songs/REMIX/Remix (34)/B28 - [Remix] Tream Vook of the War.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 938,
+        "name": "Remix (41)",
+        "songPath": "./Songs/REMIX/Remix (41)",
+        "banner": "./Songs/REMIX/Remix (41)/225.webp",
+        "sscPath": "./Songs/REMIX/Remix (41)/B54 (225) - [Remix] 2nd Hidden Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 959,
+        "name": "Remix (60)",
+        "songPath": "./Songs/REMIX/Remix (60)",
+        "banner": "./Songs/REMIX/Remix (60)/14A0-wide.webp",
+        "sscPath": "./Songs/REMIX/Remix (60)/14A0 - Beethoven Influenza.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 996,
+        "name": "Remix (94)",
+        "songPath": "./Songs/REMIX/Remix (94)",
+        "banner": "./Songs/REMIX/Remix (94)/F70.webp",
+        "sscPath": "./Songs/REMIX/Remix (94)/F70 - Yasangma 2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1023,
         "name": "Save Yourself  litmus ft. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta",
         "banner": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta/10109.webp",
@@ -1265,10 +1377,18 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 916,
+        "songIndex": 1027,
         "name": "Unfelicitas - Fiverwater",
         "songPath": "./Songs/RISE MIX/Unfelicitas - Fiverwater",
         "banner": "./Songs/RISE MIX/Unfelicitas - Fiverwater/TITLE.webp",
         "sscPath": "./Songs/RISE MIX/Unfelicitas - Fiverwater/Single Lv.22.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1090,
+        "name": "Yamajet - Over The Ocean",
+        "songPath": "./Songs/UCS/Yamajet - Over The Ocean",
+        "banner": "./Songs/UCS/Yamajet - Over The Ocean/title.webp",
+        "sscPath": "./Songs/UCS/Yamajet - Over The Ocean/41 - Yamajet - Over The Ocean.ssc"
     }
 ]

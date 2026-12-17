@@ -265,6 +265,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1032,
+        "name": "1051 - Love is a Danger Zone",
+        "songPath": "./Songs/SHORT CUT/1051 - Love is a Danger Zone",
+        "banner": "./Songs/SHORT CUT/1051 - Love is a Danger Zone/1051.webp",
+        "sscPath": "./Songs/SHORT CUT/1051 - Love is a Danger Zone/1051 - [Short Cut] Love is a Danger Zone.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 248,
         "name": "1095 - Napalm",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1095 - Napalm",
@@ -337,6 +345,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1061,
+        "name": "1159 - What Happen",
+        "songPath": "./Songs/SHORT CUT/1159 - What Happen",
+        "banner": "./Songs/SHORT CUT/1159 - What Happen/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1159 - What Happen/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 287,
         "name": "1160 - Jonathan's Dream",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1160 - Jonathan's Dream",
@@ -350,6 +366,14 @@
         "songPath": "./Songs/16-FIESTA~FIESTA2/1227 - Deadbeat Boyfriend",
         "banner": "./Songs/16-FIESTA~FIESTA2/1227 - Deadbeat Boyfriend/1227.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1227 - Deadbeat Boyfriend/1227 - Deadbeat Boyfriend.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1069,
+        "name": "14E1 - Yog Sothoth",
+        "songPath": "./Songs/SHORT CUT/14E1 - Yog Sothoth",
+        "banner": "./Songs/SHORT CUT/14E1 - Yog Sothoth/banner.webp",
+        "sscPath": "./Songs/SHORT CUT/14E1 - Yog Sothoth/14E1 - Yog Sothoth.ssc"
     },
     {
         "stageIndex": 0,
@@ -561,7 +585,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -569,7 +593,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 798,
+        "songIndex": 806,
         "name": "1700 - Red Blossom",
         "songPath": "./Songs/NEW TUNES/1700 - Red Blossom",
         "banner": "./Songs/NEW TUNES/1700 - Red Blossom/1700.webp",
@@ -1065,7 +1089,15 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 896,
+        "songIndex": 1080,
+        "name": "Breaking The Habit",
+        "songPath": "./Songs/UCS/Breaking The Habit",
+        "banner": "./Songs/UCS/Breaking The Habit/Breaking The Habit.webp",
+        "sscPath": "./Songs/UCS/Breaking The Habit/Breaking The Habit.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1007,
         "name": "Burning SuperNova feat. neur6sia - Palami",
         "songPath": "./Songs/RISE MIX/Burning SuperNova feat. neur6sia - Palami",
         "banner": "./Songs/RISE MIX/Burning SuperNova feat. neur6sia - Palami/TITLE.webp",
@@ -1073,7 +1105,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 902,
+        "songIndex": 1013,
         "name": "Entrance - ICE",
         "songPath": "./Songs/RISE MIX/Entrance - ICE",
         "banner": "./Songs/RISE MIX/Entrance - ICE/TITLE.webp",
@@ -1094,5 +1126,93 @@
         "songPath": "./Songs/13-NX~NXA/F10 - Forward",
         "banner": "./Songs/13-NX~NXA/F10 - Forward/F10.webp",
         "sscPath": "./Songs/13-NX~NXA/F10 - Forward/F10 - Forward.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 908,
+        "name": "Remix (14)",
+        "songPath": "./Songs/REMIX/Remix (14)",
+        "banner": "./Songs/REMIX/Remix (14)/C43-old.webp",
+        "sscPath": "./Songs/REMIX/Remix (14)/C43 - [Remix] Zero K House Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 912,
+        "name": "Remix (18)",
+        "songPath": "./Songs/REMIX/Remix (18)",
+        "banner": "./Songs/REMIX/Remix (18)/E54.webp",
+        "sscPath": "./Songs/REMIX/Remix (18)/E54 - [Remix] NX2 K-pop Remix 1.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 916,
+        "name": "Remix (21)",
+        "songPath": "./Songs/REMIX/Remix (21)",
+        "banner": "./Songs/REMIX/Remix (21)/E59.webp",
+        "sscPath": "./Songs/REMIX/Remix (21)/E59 - [Remix] NX2 K-Pop Remix 3.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 937,
+        "name": "Remix (40)",
+        "songPath": "./Songs/REMIX/Remix (40)",
+        "banner": "./Songs/REMIX/Remix (40)/119.webp",
+        "sscPath": "./Songs/REMIX/Remix (40)/B53 (119) - [Remix] Turbo Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 939,
+        "name": "Remix (42)",
+        "songPath": "./Songs/REMIX/Remix (42)",
+        "banner": "./Songs/REMIX/Remix (42)/221.webp",
+        "sscPath": "./Songs/REMIX/Remix (42)/B55 (221) - [Remix] Drunken Family Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 945,
+        "name": "Remix (48)",
+        "songPath": "./Songs/REMIX/Remix (48)",
+        "banner": "./Songs/REMIX/Remix (48)/D35.webp",
+        "sscPath": "./Songs/REMIX/Remix (48)/D35 - [Remix] Bemera.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 963,
+        "name": "Remix (64)",
+        "songPath": "./Songs/REMIX/Remix (64)",
+        "banner": "./Songs/REMIX/Remix (64)/1032.webp",
+        "sscPath": "./Songs/REMIX/Remix (64)/1032 - [Remix] K-Pop Mix (Old & New).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 978,
+        "name": "Remix (78)",
+        "songPath": "./Songs/REMIX/Remix (78)",
+        "banner": "./Songs/REMIX/Remix (78)/BANNER.webp",
+        "sscPath": "./Songs/REMIX/Remix (78)/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 979,
+        "name": "Remix (79)",
+        "songPath": "./Songs/REMIX/Remix (79)",
+        "banner": "./Songs/REMIX/Remix (79)/BANNER.webp",
+        "sscPath": "./Songs/REMIX/Remix (79)/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 990,
+        "name": "Remix (89)",
+        "songPath": "./Songs/REMIX/Remix (89)",
+        "banner": "./Songs/REMIX/Remix (89)/F39.webp",
+        "sscPath": "./Songs/REMIX/Remix (89)/F39 - [Remix] NXA Hip Hop Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1090,
+        "name": "Yamajet - Over The Ocean",
+        "songPath": "./Songs/UCS/Yamajet - Over The Ocean",
+        "banner": "./Songs/UCS/Yamajet - Over The Ocean/title.webp",
+        "sscPath": "./Songs/UCS/Yamajet - Over The Ocean/41 - Yamajet - Over The Ocean.ssc"
     }
 ]

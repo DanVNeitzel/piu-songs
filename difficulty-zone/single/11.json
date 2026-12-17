@@ -161,7 +161,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 880,
+        "songIndex": 888,
         "name": "(11)E0000736-Csikos Post",
         "songPath": "./Songs/ORIGINAL/(11)E0000736-Csikos Post",
         "banner": "./Songs/ORIGINAL/(11)E0000736-Csikos Post/736.webp",
@@ -169,7 +169,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 881,
+        "songIndex": 889,
         "name": "(12)E0000505-Beethoven Virus",
         "songPath": "./Songs/ORIGINAL/(12)E0000505-Beethoven Virus",
         "banner": "./Songs/ORIGINAL/(12)E0000505-Beethoven Virus/505.webp",
@@ -713,7 +713,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 803,
+        "songIndex": 811,
         "name": "1705 - Ultimatum",
         "songPath": "./Songs/NEW TUNES/1705 - Ultimatum",
         "banner": "./Songs/NEW TUNES/1705 - Ultimatum/1705.webp",
@@ -729,7 +729,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 805,
+        "songIndex": 813,
         "name": "1707 - Novatail",
         "songPath": "./Songs/NEW TUNES/1707 - Novatail",
         "banner": "./Songs/NEW TUNES/1707 - Novatail/1707.webp",
@@ -737,7 +737,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 808,
+        "songIndex": 816,
         "name": "1710 - Lifestreaming",
         "songPath": "./Songs/NEW TUNES/1710 - Lifestreaming",
         "banner": "./Songs/NEW TUNES/1710 - Lifestreaming/1710.webp",
@@ -745,7 +745,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 812,
+        "songIndex": 820,
         "name": "1714 - Quantum Hyperspace",
         "songPath": "./Songs/NEW TUNES/1714 - Quantum Hyperspace",
         "banner": "./Songs/NEW TUNES/1714 - Quantum Hyperspace/1714.webp",
@@ -753,7 +753,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 813,
+        "songIndex": 821,
         "name": "1715 - New World",
         "songPath": "./Songs/NEW TUNES/1715 - New World",
         "banner": "./Songs/NEW TUNES/1715 - New World/1715.webp",
@@ -1161,7 +1161,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 905,
+        "songIndex": 1016,
         "name": "Kings Tomb - r300k",
         "songPath": "./Songs/RISE MIX/Kings Tomb - r300k",
         "banner": "./Songs/RISE MIX/Kings Tomb - r300k/TITLE.webp",
@@ -1169,7 +1169,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 906,
+        "songIndex": 1017,
         "name": "Lucky Star - INFX feat. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta",
         "banner": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta/TITLE.webp",
@@ -1177,7 +1177,23 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 910,
+        "songIndex": 1086,
+        "name": "N004 MAX - Bleed",
+        "songPath": "./Songs/UCS/N004 MAX - Bleed",
+        "banner": "./Songs/UCS/N004 MAX - Bleed/Title.webp",
+        "sscPath": "./Songs/UCS/N004 MAX - Bleed/MAX - Bleed.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 791,
+        "name": "N009 T-ARA - Sexy Love",
+        "songPath": "./Songs/K-POP/N009 T-ARA - Sexy Love",
+        "banner": "./Songs/K-POP/N009 T-ARA - Sexy Love/Title.webp",
+        "sscPath": "./Songs/K-POP/N009 T-ARA - Sexy Love/T-ARA - Sexy Love.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1021,
         "name": "Pull me up (Feat. Monya) - Applesoda",
         "songPath": "./Songs/RISE MIX/Pull me up (Feat. Monya) - Applesoda",
         "banner": "./Songs/RISE MIX/Pull me up (Feat. Monya) - Applesoda/TITLE.webp",
@@ -1186,6 +1202,94 @@
     {
         "stageIndex": 0,
         "songIndex": 911,
+        "name": "Remix (17)",
+        "songPath": "./Songs/REMIX/Remix (17)",
+        "banner": "./Songs/REMIX/Remix (17)/E52.webp",
+        "sscPath": "./Songs/REMIX/Remix (17)/E52 - [Remix] Money Fingers.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 928,
+        "name": "Remix (32)",
+        "songPath": "./Songs/REMIX/Remix (32)",
+        "banner": "./Songs/REMIX/Remix (32)/B26.webp",
+        "sscPath": "./Songs/REMIX/Remix (32)/B26 - [Remix] Novarash Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 929,
+        "name": "Remix (33)",
+        "songPath": "./Songs/REMIX/Remix (33)",
+        "banner": "./Songs/REMIX/Remix (33)/B27.webp",
+        "sscPath": "./Songs/REMIX/Remix (33)/B27 - [Remix] Lexy & 1TYM Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 930,
+        "name": "Remix (34)",
+        "songPath": "./Songs/REMIX/Remix (34)",
+        "banner": "./Songs/REMIX/Remix (34)/B28.webp",
+        "sscPath": "./Songs/REMIX/Remix (34)/B28 - [Remix] Tream Vook of the War.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 933,
+        "name": "Remix (37)",
+        "songPath": "./Songs/REMIX/Remix (37)",
+        "banner": "./Songs/REMIX/Remix (37)/B31.webp",
+        "sscPath": "./Songs/REMIX/Remix (37)/B31 - [Remix] Diva's Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 935,
+        "name": "Remix (39)",
+        "songPath": "./Songs/REMIX/Remix (39)",
+        "banner": "./Songs/REMIX/Remix (39)/326.webp",
+        "sscPath": "./Songs/REMIX/Remix (39)/B52 (326) - [Remix] Novasonic Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 937,
+        "name": "Remix (40)",
+        "songPath": "./Songs/REMIX/Remix (40)",
+        "banner": "./Songs/REMIX/Remix (40)/119.webp",
+        "sscPath": "./Songs/REMIX/Remix (40)/B53 (119) - [Remix] Turbo Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 938,
+        "name": "Remix (41)",
+        "songPath": "./Songs/REMIX/Remix (41)",
+        "banner": "./Songs/REMIX/Remix (41)/225.webp",
+        "sscPath": "./Songs/REMIX/Remix (41)/B54 (225) - [Remix] 2nd Hidden Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 965,
+        "name": "Remix (66)",
+        "songPath": "./Songs/REMIX/Remix (66)",
+        "banner": "./Songs/REMIX/Remix (66)/1034.webp",
+        "sscPath": "./Songs/REMIX/Remix (66)/1034 - [Remix] Banya-P Classic Remix 2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 981,
+        "name": "Remix (80)",
+        "songPath": "./Songs/REMIX/Remix (80)",
+        "banner": "./Songs/REMIX/Remix (80)/F30.webp",
+        "sscPath": "./Songs/REMIX/Remix (80)/F30 - [Remix] 45rpm & Eun Ji Won Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 984,
+        "name": "Remix (83)",
+        "songPath": "./Songs/REMIX/Remix (83)",
+        "banner": "./Songs/REMIX/Remix (83)/F33.webp",
+        "sscPath": "./Songs/REMIX/Remix (83)/F33 - [Remix] Caprice of DJ Otada.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1022,
         "name": "Rise Up (feat. Miori Celesta) - memme",
         "songPath": "./Songs/RISE MIX/Rise Up (feat. Miori Celesta) - memme",
         "banner": "./Songs/RISE MIX/Rise Up (feat. Miori Celesta) - memme/TITLE.webp",
@@ -1193,7 +1297,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 912,
+        "songIndex": 1023,
         "name": "Save Yourself  litmus ft. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta",
         "banner": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta/10109.webp",
@@ -1201,7 +1305,15 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 915,
+        "songIndex": 793,
+        "name": "SN103 - Hush",
+        "songPath": "./Songs/K-POP/SN103 - Hush",
+        "banner": "./Songs/K-POP/SN103 - Hush/SN103.webp",
+        "sscPath": "./Songs/K-POP/SN103 - Hush/SN103 - Hush.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1026,
         "name": "Under the Christmas Stars - MAX",
         "songPath": "./Songs/RISE MIX/Under the Christmas Stars - MAX",
         "banner": "./Songs/RISE MIX/Under the Christmas Stars - MAX/10016.webp",
@@ -1209,7 +1321,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 917,
+        "songIndex": 1028,
         "name": "We Love Your Step - EmoCosine",
         "songPath": "./Songs/RISE MIX/We Love Your Step - EmoCosine",
         "banner": "./Songs/RISE MIX/We Love Your Step - EmoCosine/title.webp",

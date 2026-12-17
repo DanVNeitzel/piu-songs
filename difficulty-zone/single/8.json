@@ -1,7 +1,7 @@
 [
     {
         "stageIndex": 0,
-        "songIndex": 863,
+        "songIndex": 871,
         "name": "(03)E0000112-Another Truth",
         "songPath": "./Songs/ORIGINAL/(03)E0000112-Another Truth",
         "banner": "./Songs/ORIGINAL/(03)E0000112-Another Truth/112.webp",
@@ -361,6 +361,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 788,
+        "name": "01.- 9MUSES - Dolls",
+        "songPath": "./Songs/K-POP/01.- 9MUSES - Dolls",
+        "banner": "./Songs/K-POP/01.- 9MUSES - Dolls/IMAGE.webp",
+        "sscPath": "./Songs/K-POP/01.- 9MUSES - Dolls/01 - Dolls.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 1,
         "name": "02 Naissance",
         "songPath": "./Songs/08-1ST~ZERO/02 Naissance",
@@ -438,6 +446,14 @@
         "songPath": "./Songs/16-FIESTA~FIESTA2/1026 - Turkey March Minimal Tunes",
         "banner": "./Songs/16-FIESTA~FIESTA2/1026 - Turkey March Minimal Tunes/1026.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1026 - Turkey March Minimal Tunes/1026 - Turkey March Minimal Tunes.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1033,
+        "name": "1052 - Love is a Danger Zone 2",
+        "songPath": "./Songs/SHORT CUT/1052 - Love is a Danger Zone 2",
+        "banner": "./Songs/SHORT CUT/1052 - Love is a Danger Zone 2/1052.webp",
+        "sscPath": "./Songs/SHORT CUT/1052 - Love is a Danger Zone 2/1052 - [Short Cut] Love is a Danger Zone 2.ssc"
     },
     {
         "stageIndex": 0,
@@ -550,6 +566,22 @@
         "songPath": "./Songs/16-FIESTA~FIESTA2/1128 - Necromancy",
         "banner": "./Songs/16-FIESTA~FIESTA2/1128 - Necromancy/1128.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1128 - Necromancy/1128 - Necromancy.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1053,
+        "name": "1151 - Bullfighter's Song",
+        "songPath": "./Songs/SHORT CUT/1151 - Bullfighter's Song",
+        "banner": "./Songs/SHORT CUT/1151 - Bullfighter's Song/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1151 - Bullfighter's Song/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1056,
+        "name": "1154 - Energizer",
+        "songPath": "./Songs/SHORT CUT/1154 - Energizer",
+        "banner": "./Songs/SHORT CUT/1154 - Energizer/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1154 - Energizer/STEPS (1).ssc"
     },
     {
         "stageIndex": 0,
@@ -1001,7 +1033,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 807,
+        "songIndex": 815,
         "name": "1709 - Bestest Frenemy!",
         "songPath": "./Songs/NEW TUNES/1709 - Bestest Frenemy!",
         "banner": "./Songs/NEW TUNES/1709 - Bestest Frenemy!/1709.webp",
@@ -1009,7 +1041,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 814,
+        "songIndex": 822,
         "name": "1716 - Fairy Dash",
         "songPath": "./Songs/NEW TUNES/1716 - Fairy Dash",
         "banner": "./Songs/NEW TUNES/1716 - Fairy Dash/1716.webp",
@@ -1033,7 +1065,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 830,
+        "songIndex": 838,
         "name": "1747 - Reveil a",
         "songPath": "./Songs/NEW TUNES/1747 - Reveil a",
         "banner": "./Songs/NEW TUNES/1747 - Reveil a/1747.webp",
@@ -1449,7 +1481,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 899,
+        "songIndex": 1010,
         "name": "Cynical - RiraN ft. Negoto Bunnyla",
         "songPath": "./Songs/RISE MIX/Cynical - RiraN ft. Negoto Bunnyla",
         "banner": "./Songs/RISE MIX/Cynical - RiraN ft. Negoto Bunnyla/TITLE.webp",
@@ -1521,10 +1553,98 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 906,
+        "songIndex": 1017,
         "name": "Lucky Star - INFX feat. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta",
         "banner": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta/TITLE.webp",
         "sscPath": "./Songs/RISE MIX/Lucky Star - INFX feat. Miori Celesta/Single Lv.19.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 907,
+        "name": "Remix (13)",
+        "songPath": "./Songs/REMIX/Remix (13)",
+        "banner": "./Songs/REMIX/Remix (13)/C42-old.webp",
+        "sscPath": "./Songs/REMIX/Remix (13)/C42 - [Remix] Zero K Hip-Hop Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 911,
+        "name": "Remix (17)",
+        "songPath": "./Songs/REMIX/Remix (17)",
+        "banner": "./Songs/REMIX/Remix (17)/E52.webp",
+        "sscPath": "./Songs/REMIX/Remix (17)/E52 - [Remix] Money Fingers.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 938,
+        "name": "Remix (41)",
+        "songPath": "./Songs/REMIX/Remix (41)",
+        "banner": "./Songs/REMIX/Remix (41)/225.webp",
+        "sscPath": "./Songs/REMIX/Remix (41)/B54 (225) - [Remix] 2nd Hidden Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 941,
+        "name": "Remix (44)",
+        "songPath": "./Songs/REMIX/Remix (44)",
+        "banner": "./Songs/REMIX/Remix (44)/D31.webp",
+        "sscPath": "./Songs/REMIX/Remix (44)/D31 - [Remix] K-Pop Dance.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 943,
+        "name": "Remix (46)",
+        "songPath": "./Songs/REMIX/Remix (46)",
+        "banner": "./Songs/REMIX/Remix (46)/D33.webp",
+        "sscPath": "./Songs/REMIX/Remix (46)/D33 - [Remix] Pop House Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 948,
+        "name": "Remix (50)",
+        "songPath": "./Songs/REMIX/Remix (50)",
+        "banner": "./Songs/REMIX/Remix (50)/D37.webp",
+        "sscPath": "./Songs/REMIX/Remix (50)/D37 - [Remix] Chicago Club Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 964,
+        "name": "Remix (65)",
+        "songPath": "./Songs/REMIX/Remix (65)",
+        "banner": "./Songs/REMIX/Remix (65)/1033.webp",
+        "sscPath": "./Songs/REMIX/Remix (65)/1033 - [Remix] Papa Helloizing.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 985,
+        "name": "Remix (84)",
+        "songPath": "./Songs/REMIX/Remix (84)",
+        "banner": "./Songs/REMIX/Remix (84)/F34.webp",
+        "sscPath": "./Songs/REMIX/Remix (84)/F34 - [Remix] Dr. KOA.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 993,
+        "name": "Remix (91)",
+        "songPath": "./Songs/REMIX/Remix (91)",
+        "banner": "./Songs/REMIX/Remix (91)/F41.webp",
+        "sscPath": "./Songs/REMIX/Remix (91)/F41 - [Remix] Mr. Fire Figther Falls In Love With Me.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 994,
+        "name": "Remix (92)",
+        "songPath": "./Songs/REMIX/Remix (92)",
+        "banner": "./Songs/REMIX/Remix (92)/F42.webp",
+        "sscPath": "./Songs/REMIX/Remix (92)/F42 - [Remix] J Knows That Old Bong.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 995,
+        "name": "Remix (93)",
+        "songPath": "./Songs/REMIX/Remix (93)",
+        "banner": "./Songs/REMIX/Remix (93)/F43.webp",
+        "sscPath": "./Songs/REMIX/Remix (93)/F43 - [Remix] Turkey Virus.ssc"
     }
 ]

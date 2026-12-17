@@ -369,6 +369,30 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1031,
+        "name": "1050 - Final Audition Episode 2-X",
+        "songPath": "./Songs/SHORT CUT/1050 - Final Audition Episode 2-X",
+        "banner": "./Songs/SHORT CUT/1050 - Final Audition Episode 2-X/1050.webp",
+        "sscPath": "./Songs/SHORT CUT/1050 - Final Audition Episode 2-X/1050 - [Short Cut] Final Audition 2-X.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1040,
+        "name": "1059 - Exceed 2 Opening",
+        "songPath": "./Songs/SHORT CUT/1059 - Exceed 2 Opening",
+        "banner": "./Songs/SHORT CUT/1059 - Exceed 2 Opening/1059.webp",
+        "sscPath": "./Songs/SHORT CUT/1059 - Exceed 2 Opening/1059 - [Short Cut] Exceed 2 Opening.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1043,
+        "name": "1062 - Beemera",
+        "songPath": "./Songs/SHORT CUT/1062 - Beemera",
+        "banner": "./Songs/SHORT CUT/1062 - Beemera/1062.webp",
+        "sscPath": "./Songs/SHORT CUT/1062 - Beemera/1062 - [Short Cut] Beemera.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 10,
         "name": "11 Extravaganza",
         "songPath": "./Songs/08-1ST~ZERO/11 Extravaganza",
@@ -422,6 +446,14 @@
         "songPath": "./Songs/16-FIESTA~FIESTA2/1128 - Necromancy",
         "banner": "./Songs/16-FIESTA~FIESTA2/1128 - Necromancy/1128.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1128 - Necromancy/1128 - Necromancy.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1059,
+        "name": "1157 - Incubator",
+        "songPath": "./Songs/SHORT CUT/1157 - Incubator",
+        "banner": "./Songs/SHORT CUT/1157 - Incubator/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1157 - Incubator/STEPS (1).ssc"
     },
     {
         "stageIndex": 0,
@@ -833,7 +865,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 798,
+        "songIndex": 806,
         "name": "1700 - Red Blossom",
         "songPath": "./Songs/NEW TUNES/1700 - Red Blossom",
         "banner": "./Songs/NEW TUNES/1700 - Red Blossom/1700.webp",
@@ -857,7 +889,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 802,
+        "songIndex": 810,
         "name": "1704 - Autumn Break",
         "songPath": "./Songs/NEW TUNES/1704 - Autumn Break",
         "banner": "./Songs/NEW TUNES/1704 - Autumn Break/1704.webp",
@@ -1281,7 +1313,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 895,
+        "songIndex": 1006,
         "name": "Antique Serenade - Abel",
         "songPath": "./Songs/RISE MIX/Antique Serenade - Abel",
         "banner": "./Songs/RISE MIX/Antique Serenade - Abel/TITLE.webp",
@@ -1289,7 +1321,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 899,
+        "songIndex": 1010,
         "name": "Cynical - RiraN ft. Negoto Bunnyla",
         "songPath": "./Songs/RISE MIX/Cynical - RiraN ft. Negoto Bunnyla",
         "banner": "./Songs/RISE MIX/Cynical - RiraN ft. Negoto Bunnyla/TITLE.webp",
@@ -1329,7 +1361,87 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 911,
+        "songIndex": 1087,
+        "name": "N007 S.I.D-Sound - Rage of Fire",
+        "songPath": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire",
+        "banner": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire/Title.webp",
+        "sscPath": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire/S.I.D-Sound - Rage of Fire.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 904,
+        "name": "Remix (10)",
+        "songPath": "./Songs/REMIX/Remix (10)",
+        "banner": "./Songs/REMIX/Remix (10)/926.webp",
+        "sscPath": "./Songs/REMIX/Remix (10)/926 - [Remix] EXTRA Disco Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 907,
+        "name": "Remix (13)",
+        "songPath": "./Songs/REMIX/Remix (13)",
+        "banner": "./Songs/REMIX/Remix (13)/C42-old.webp",
+        "sscPath": "./Songs/REMIX/Remix (13)/C42 - [Remix] Zero K Hip-Hop Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 910,
+        "name": "Remix (16)",
+        "songPath": "./Songs/REMIX/Remix (16)",
+        "banner": "./Songs/REMIX/Remix (16)/E50.webp",
+        "sscPath": "./Songs/REMIX/Remix (16)/E50 - [Remix] Banya P-Guitar Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 922,
+        "name": "Remix (27)",
+        "songPath": "./Songs/REMIX/Remix (27)",
+        "banner": "./Songs/REMIX/Remix (27)/EF921.webp",
+        "sscPath": "./Songs/REMIX/Remix (27)/EF921 - [Remix] Mr. Firefighter & Beat of The War 2 Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 935,
+        "name": "Remix (39)",
+        "songPath": "./Songs/REMIX/Remix (39)",
+        "banner": "./Songs/REMIX/Remix (39)/326.webp",
+        "sscPath": "./Songs/REMIX/Remix (39)/B52 (326) - [Remix] Novasonic Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 949,
+        "name": "Remix (51)",
+        "songPath": "./Songs/REMIX/Remix (51)",
+        "banner": "./Songs/REMIX/Remix (51)/E101.webp",
+        "sscPath": "./Songs/REMIX/Remix (51)/E101 - [Remix] Yasangma.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 962,
+        "name": "Remix (63)",
+        "songPath": "./Songs/REMIX/Remix (63)",
+        "banner": "./Songs/REMIX/Remix (63)/1031.webp",
+        "sscPath": "./Songs/REMIX/Remix (63)/1031 - [Remix] Banya-P Classic Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 992,
+        "name": "Remix (90)",
+        "songPath": "./Songs/REMIX/Remix (90)",
+        "banner": "./Songs/REMIX/Remix (90)/F40.webp",
+        "sscPath": "./Songs/REMIX/Remix (90)/F40 - [Remix] Novasonic Mix Ver. 3.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1003,
+        "name": "Remix.6",
+        "songPath": "./Songs/REMIX/Remix.6",
+        "banner": "./Songs/REMIX/Remix.6/1039.webp",
+        "sscPath": "./Songs/REMIX/Remix.6/1039 - [Remix] msgoon RMX pt.6.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1022,
         "name": "Rise Up (feat. Miori Celesta) - memme",
         "songPath": "./Songs/RISE MIX/Rise Up (feat. Miori Celesta) - memme",
         "banner": "./Songs/RISE MIX/Rise Up (feat. Miori Celesta) - memme/TITLE.webp",
@@ -1337,7 +1449,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 914,
+        "songIndex": 1025,
         "name": "Sylaphz - onoken",
         "songPath": "./Songs/RISE MIX/Sylaphz - onoken",
         "banner": "./Songs/RISE MIX/Sylaphz - onoken/TITLE.webp",
@@ -1345,7 +1457,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 915,
+        "songIndex": 1026,
         "name": "Under the Christmas Stars - MAX",
         "songPath": "./Songs/RISE MIX/Under the Christmas Stars - MAX",
         "banner": "./Songs/RISE MIX/Under the Christmas Stars - MAX/10016.webp",

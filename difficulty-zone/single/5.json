@@ -305,7 +305,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 889,
+        "songIndex": 897,
         "name": "(18)E00001210-Kitty Cat",
         "songPath": "./Songs/ORIGINAL/(18)E00001210-Kitty Cat",
         "banner": "./Songs/ORIGINAL/(18)E00001210-Kitty Cat/1210.webp",
@@ -654,6 +654,30 @@
         "songPath": "./Songs/16-FIESTA~FIESTA2/1127 - Smells Like a Chocolate",
         "banner": "./Songs/16-FIESTA~FIESTA2/1127 - Smells Like a Chocolate/1127.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1127 - Smells Like a Chocolate/1127 - Smells Like a Chocolate.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1052,
+        "name": "1150 - Beat the Ghost",
+        "songPath": "./Songs/SHORT CUT/1150 - Beat the Ghost",
+        "banner": "./Songs/SHORT CUT/1150 - Beat the Ghost/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1150 - Beat the Ghost/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1053,
+        "name": "1151 - Bullfighter's Song",
+        "songPath": "./Songs/SHORT CUT/1151 - Bullfighter's Song",
+        "banner": "./Songs/SHORT CUT/1151 - Bullfighter's Song/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1151 - Bullfighter's Song/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1059,
+        "name": "1157 - Incubator",
+        "songPath": "./Songs/SHORT CUT/1157 - Incubator",
+        "banner": "./Songs/SHORT CUT/1157 - Incubator/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1157 - Incubator/STEPS (1).ssc"
     },
     {
         "stageIndex": 0,
@@ -1089,7 +1113,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 810,
+        "songIndex": 818,
         "name": "1712 - Parapara Achuku Dancing2Night",
         "songPath": "./Songs/NEW TUNES/1712 - Parapara Achuku Dancing2Night",
         "banner": "./Songs/NEW TUNES/1712 - Parapara Achuku Dancing2Night/1712.webp",
@@ -1614,5 +1638,117 @@
         "songPath": "./Songs/13-NX~NXA/FE13B - Pumptris 8Bit ver",
         "banner": "./Songs/13-NX~NXA/FE13B - Pumptris 8Bit ver/FE13B.webp",
         "sscPath": "./Songs/13-NX~NXA/FE13B - Pumptris 8Bit ver/FE13B - Pumptris 8Bit ver.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 789,
+        "name": "N001 Brown Eyed Girls - Abracadabra",
+        "songPath": "./Songs/K-POP/N001 Brown Eyed Girls - Abracadabra",
+        "banner": "./Songs/K-POP/N001 Brown Eyed Girls - Abracadabra/Title.webp",
+        "sscPath": "./Songs/K-POP/N001 Brown Eyed Girls - Abracadabra/Brown Eyed Girls - Abracadabra.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 904,
+        "name": "Remix (10)",
+        "songPath": "./Songs/REMIX/Remix (10)",
+        "banner": "./Songs/REMIX/Remix (10)/926.webp",
+        "sscPath": "./Songs/REMIX/Remix (10)/926 - [Remix] EXTRA Disco Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 915,
+        "name": "Remix (20)",
+        "songPath": "./Songs/REMIX/Remix (20)",
+        "banner": "./Songs/REMIX/Remix (20)/E57.webp",
+        "sscPath": "./Songs/REMIX/Remix (20)/E57 - [Remix] NX2 K-Pop Remix 2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 923,
+        "name": "Remix (28)",
+        "songPath": "./Songs/REMIX/Remix (28)",
+        "banner": "./Songs/REMIX/Remix (28)/219.webp",
+        "sscPath": "./Songs/REMIX/Remix (28)/219 - [Remix] Jo Sung Mo Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 934,
+        "name": "Remix (38)",
+        "songPath": "./Songs/REMIX/Remix (38)",
+        "banner": "./Songs/REMIX/Remix (38)/B50.webp",
+        "sscPath": "./Songs/REMIX/Remix (38)/B50 - [Remix] The World Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 942,
+        "name": "Remix (45)",
+        "songPath": "./Songs/REMIX/Remix (45)",
+        "banner": "./Songs/REMIX/Remix (45)/D32.webp",
+        "sscPath": "./Songs/REMIX/Remix (45)/D32 - [Remix] Groove Party.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 950,
+        "name": "Remix (52)",
+        "songPath": "./Songs/REMIX/Remix (52)",
+        "banner": "./Songs/REMIX/Remix (52)/116.webp",
+        "sscPath": "./Songs/REMIX/Remix (52)/116 - [Remix] 1st Diva Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 969,
+        "name": "Remix (7)",
+        "songPath": "./Songs/REMIX/Remix (7)",
+        "banner": "./Songs/REMIX/Remix (7)/325.webp",
+        "sscPath": "./Songs/REMIX/Remix (7)/325 - [Remix] Park Jin Young Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 980,
+        "name": "Remix (8)",
+        "songPath": "./Songs/REMIX/Remix (8)",
+        "banner": "./Songs/REMIX/Remix (8)/924.webp",
+        "sscPath": "./Songs/REMIX/Remix (8)/924 - [Remix] EXTRA Hip-Hop Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 987,
+        "name": "Remix (86)",
+        "songPath": "./Songs/REMIX/Remix (86)",
+        "banner": "./Songs/REMIX/Remix (86)/F36.webp",
+        "sscPath": "./Songs/REMIX/Remix (86)/F36 - [Remix] YG Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 989,
+        "name": "Remix (88)",
+        "songPath": "./Songs/REMIX/Remix (88)",
+        "banner": "./Songs/REMIX/Remix (88)/F38.webp",
+        "sscPath": "./Songs/REMIX/Remix (88)/F38 - [Remix] Big Metra Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 999,
+        "name": "Remix.2",
+        "songPath": "./Songs/REMIX/Remix.2",
+        "banner": "./Songs/REMIX/Remix.2/F45.webp",
+        "sscPath": "./Songs/REMIX/Remix.2/F45 - [Remix] Msgoon RMX Pt.2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 795,
+        "name": "SN110 - Sting",
+        "songPath": "./Songs/K-POP/SN110 - Sting",
+        "banner": "./Songs/K-POP/SN110 - Sting/SN110.webp",
+        "sscPath": "./Songs/K-POP/SN110 - Sting/SN110 - Sting.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1090,
+        "name": "Yamajet - Over The Ocean",
+        "songPath": "./Songs/UCS/Yamajet - Over The Ocean",
+        "banner": "./Songs/UCS/Yamajet - Over The Ocean/title.webp",
+        "sscPath": "./Songs/UCS/Yamajet - Over The Ocean/41 - Yamajet - Over The Ocean.ssc"
     }
 ]

@@ -1,7 +1,7 @@
 [
     {
         "stageIndex": 0,
-        "songIndex": 862,
+        "songIndex": 870,
         "name": "(02)E00001561-PICK ME",
         "songPath": "./Songs/ORIGINAL/(02)E00001561-PICK ME",
         "banner": "./Songs/ORIGINAL/(02)E00001561-PICK ME/1561.webp",
@@ -1097,7 +1097,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -1121,7 +1121,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 803,
+        "songIndex": 811,
         "name": "1705 - Ultimatum",
         "songPath": "./Songs/NEW TUNES/1705 - Ultimatum",
         "banner": "./Songs/NEW TUNES/1705 - Ultimatum/1705.webp",
@@ -1889,7 +1889,23 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 915,
+        "songIndex": 1091,
+        "name": "glory_day",
+        "songPath": "./Songs/UCS/glory_day",
+        "banner": "./Songs/UCS/glory_day/glory_day.webp",
+        "sscPath": "./Songs/UCS/glory_day/glory_day.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 793,
+        "name": "SN103 - Hush",
+        "songPath": "./Songs/K-POP/SN103 - Hush",
+        "banner": "./Songs/K-POP/SN103 - Hush/SN103.webp",
+        "sscPath": "./Songs/K-POP/SN103 - Hush/SN103 - Hush.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1026,
         "name": "Under the Christmas Stars - MAX",
         "songPath": "./Songs/RISE MIX/Under the Christmas Stars - MAX",
         "banner": "./Songs/RISE MIX/Under the Christmas Stars - MAX/10016.webp",

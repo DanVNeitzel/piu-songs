@@ -409,6 +409,22 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1047,
+        "name": "1145 - Trotpris",
+        "songPath": "./Songs/SHORT CUT/1145 - Trotpris",
+        "banner": "./Songs/SHORT CUT/1145 - Trotpris/1145.webp",
+        "sscPath": "./Songs/SHORT CUT/1145 - Trotpris/1145 - [Short Cut] Trotpris.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1059,
+        "name": "1157 - Incubator",
+        "songPath": "./Songs/SHORT CUT/1157 - Incubator",
+        "banner": "./Songs/SHORT CUT/1157 - Incubator/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1157 - Incubator/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 287,
         "name": "1160 - Jonathan's Dream",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1160 - Jonathan's Dream",
@@ -430,6 +446,14 @@
         "songPath": "./Songs/17-PRIME/1467 - Limbo",
         "banner": "./Songs/17-PRIME/1467 - Limbo/1467.webp",
         "sscPath": "./Songs/17-PRIME/1467 - Limbo/1467 - Limbo.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1074,
+        "name": "14E6 - Prime Opening",
+        "songPath": "./Songs/SHORT CUT/14E6 - Prime Opening",
+        "banner": "./Songs/SHORT CUT/14E6 - Prime Opening/14E6.webp",
+        "sscPath": "./Songs/SHORT CUT/14E6 - Prime Opening/14E6 - [Short Cut] Prime Opening.ssc"
     },
     {
         "stageIndex": 0,
@@ -681,7 +705,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 803,
+        "songIndex": 811,
         "name": "1705 - Ultimatum",
         "songPath": "./Songs/NEW TUNES/1705 - Ultimatum",
         "banner": "./Songs/NEW TUNES/1705 - Ultimatum/1705.webp",
@@ -689,7 +713,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 805,
+        "songIndex": 813,
         "name": "1707 - Novatail",
         "songPath": "./Songs/NEW TUNES/1707 - Novatail",
         "banner": "./Songs/NEW TUNES/1707 - Novatail/1707.webp",
@@ -705,7 +729,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 816,
+        "songIndex": 824,
         "name": "1718 - Kokugen Kairou Labyrinth",
         "songPath": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth",
         "banner": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth/1718.webp",
@@ -985,7 +1009,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 898,
+        "songIndex": 1009,
         "name": "Chess and Chase - litmus ft. CielA",
         "songPath": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA",
         "banner": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA/TITLE.webp",
@@ -1006,5 +1030,149 @@
         "songPath": "./Songs/13-NX~NXA/F16 - Pump Breakers",
         "banner": "./Songs/13-NX~NXA/F16 - Pump Breakers/F16.webp",
         "sscPath": "./Songs/13-NX~NXA/F16 - Pump Breakers/F16 - Pump Breakers.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 789,
+        "name": "N001 Brown Eyed Girls - Abracadabra",
+        "songPath": "./Songs/K-POP/N001 Brown Eyed Girls - Abracadabra",
+        "banner": "./Songs/K-POP/N001 Brown Eyed Girls - Abracadabra/Title.webp",
+        "sscPath": "./Songs/K-POP/N001 Brown Eyed Girls - Abracadabra/Brown Eyed Girls - Abracadabra.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 791,
+        "name": "N009 T-ARA - Sexy Love",
+        "songPath": "./Songs/K-POP/N009 T-ARA - Sexy Love",
+        "banner": "./Songs/K-POP/N009 T-ARA - Sexy Love/Title.webp",
+        "sscPath": "./Songs/K-POP/N009 T-ARA - Sexy Love/T-ARA - Sexy Love.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 912,
+        "name": "Remix (18)",
+        "songPath": "./Songs/REMIX/Remix (18)",
+        "banner": "./Songs/REMIX/Remix (18)/E54.webp",
+        "sscPath": "./Songs/REMIX/Remix (18)/E54 - [Remix] NX2 K-pop Remix 1.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 913,
+        "name": "Remix (19)",
+        "songPath": "./Songs/REMIX/Remix (19)",
+        "banner": "./Songs/REMIX/Remix (19)/E55.webp",
+        "sscPath": "./Songs/REMIX/Remix (19)/E55 - [Remix] NX2 Hip Hop Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 915,
+        "name": "Remix (20)",
+        "songPath": "./Songs/REMIX/Remix (20)",
+        "banner": "./Songs/REMIX/Remix (20)/E57.webp",
+        "sscPath": "./Songs/REMIX/Remix (20)/E57 - [Remix] NX2 K-Pop Remix 2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 917,
+        "name": "Remix (22)",
+        "songPath": "./Songs/REMIX/Remix (22)",
+        "banner": "./Songs/REMIX/Remix (22)/E60.webp",
+        "sscPath": "./Songs/REMIX/Remix (22)/E60 - [Remix] NX2 Diva Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 940,
+        "name": "Remix (43)",
+        "songPath": "./Songs/REMIX/Remix (43)",
+        "banner": "./Songs/REMIX/Remix (43)/B56.webp",
+        "sscPath": "./Songs/REMIX/Remix (43)/B56 - [Remix] Banya Hip Hop Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 942,
+        "name": "Remix (45)",
+        "songPath": "./Songs/REMIX/Remix (45)",
+        "banner": "./Songs/REMIX/Remix (45)/D32.webp",
+        "sscPath": "./Songs/REMIX/Remix (45)/D32 - [Remix] Groove Party.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 944,
+        "name": "Remix (47)",
+        "songPath": "./Songs/REMIX/Remix (47)",
+        "banner": "./Songs/REMIX/Remix (47)/D34.webp",
+        "sscPath": "./Songs/REMIX/Remix (47)/D34 - [Remix] Wi-Ex-Doc-Va.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 946,
+        "name": "Remix (49)",
+        "songPath": "./Songs/REMIX/Remix (49)",
+        "banner": "./Songs/REMIX/Remix (49)/D36.webp",
+        "sscPath": "./Songs/REMIX/Remix (49)/D36 - [Remix] Banya-P Classic Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 950,
+        "name": "Remix (52)",
+        "songPath": "./Songs/REMIX/Remix (52)",
+        "banner": "./Songs/REMIX/Remix (52)/116.webp",
+        "sscPath": "./Songs/REMIX/Remix (52)/116 - [Remix] 1st Diva Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 972,
+        "name": "Remix (72)",
+        "songPath": "./Songs/REMIX/Remix (72)",
+        "banner": "./Songs/REMIX/Remix (72)/1129.webp",
+        "sscPath": "./Songs/REMIX/Remix (72)/1129 - [Remix] K-Pop Girl Group RMX.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 983,
+        "name": "Remix (82)",
+        "songPath": "./Songs/REMIX/Remix (82)",
+        "banner": "./Songs/REMIX/Remix (82)/F32.webp",
+        "sscPath": "./Songs/REMIX/Remix (82)/F32 - [Remix] Ugly Duck Toccata.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 987,
+        "name": "Remix (86)",
+        "songPath": "./Songs/REMIX/Remix (86)",
+        "banner": "./Songs/REMIX/Remix (86)/F36.webp",
+        "sscPath": "./Songs/REMIX/Remix (86)/F36 - [Remix] YG Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 991,
+        "name": "Remix (9)",
+        "songPath": "./Songs/REMIX/Remix (9)",
+        "banner": "./Songs/REMIX/Remix (9)/925.webp",
+        "sscPath": "./Songs/REMIX/Remix (9)/925 - [Remix] E-Pak-Sa Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 999,
+        "name": "Remix.2",
+        "songPath": "./Songs/REMIX/Remix.2",
+        "banner": "./Songs/REMIX/Remix.2/F45.webp",
+        "sscPath": "./Songs/REMIX/Remix.2/F45 - [Remix] Msgoon RMX Pt.2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 793,
+        "name": "SN103 - Hush",
+        "songPath": "./Songs/K-POP/SN103 - Hush",
+        "banner": "./Songs/K-POP/SN103 - Hush/SN103.webp",
+        "sscPath": "./Songs/K-POP/SN103 - Hush/SN103 - Hush.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1090,
+        "name": "Yamajet - Over The Ocean",
+        "songPath": "./Songs/UCS/Yamajet - Over The Ocean",
+        "banner": "./Songs/UCS/Yamajet - Over The Ocean/title.webp",
+        "sscPath": "./Songs/UCS/Yamajet - Over The Ocean/41 - Yamajet - Over The Ocean.ssc"
     }
 ]

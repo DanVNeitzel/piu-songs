@@ -449,6 +449,22 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1036,
+        "name": "1055 - Winter",
+        "songPath": "./Songs/SHORT CUT/1055 - Winter",
+        "banner": "./Songs/SHORT CUT/1055 - Winter/1055.webp",
+        "sscPath": "./Songs/SHORT CUT/1055 - Winter/1055 - [Short Cut] Winter.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1045,
+        "name": "1064 - Destination",
+        "songPath": "./Songs/SHORT CUT/1064 - Destination",
+        "banner": "./Songs/SHORT CUT/1064 - Destination/1064.webp",
+        "sscPath": "./Songs/SHORT CUT/1064 - Destination/1064 - [Short Cut] Destination.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 10,
         "name": "11 Extravaganza",
         "songPath": "./Songs/08-1ST~ZERO/11 Extravaganza",
@@ -809,7 +825,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 810,
+        "songIndex": 818,
         "name": "1712 - Parapara Achuku Dancing2Night",
         "songPath": "./Songs/NEW TUNES/1712 - Parapara Achuku Dancing2Night",
         "banner": "./Songs/NEW TUNES/1712 - Parapara Achuku Dancing2Night/1712.webp",
@@ -817,7 +833,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 816,
+        "songIndex": 824,
         "name": "1718 - Kokugen Kairou Labyrinth",
         "songPath": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth",
         "banner": "./Songs/NEW TUNES/1718 - Kokugen Kairou Labyrinth/1718.webp",
@@ -1177,7 +1193,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 898,
+        "songIndex": 1009,
         "name": "Chess and Chase - litmus ft. CielA",
         "songPath": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA",
         "banner": "./Songs/RISE MIX/Chess and Chase - litmus ft. CielA/TITLE.webp",
@@ -1185,7 +1201,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 903,
+        "songIndex": 1014,
         "name": "Ercitite - Doin x neur6sia",
         "songPath": "./Songs/RISE MIX/Ercitite - Doin x neur6sia",
         "banner": "./Songs/RISE MIX/Ercitite - Doin x neur6sia/TITLE.webp",
@@ -1214,5 +1230,69 @@
         "songPath": "./Songs/13-NX~NXA/F15 - Digan lo que Digan",
         "banner": "./Songs/13-NX~NXA/F15 - Digan lo que Digan/F15.webp",
         "sscPath": "./Songs/13-NX~NXA/F15 - Digan lo que Digan/F15 - Digan Lo Que Digan.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1084,
+        "name": "Jumper",
+        "songPath": "./Songs/UCS/Jumper",
+        "banner": "./Songs/UCS/Jumper/JUMPER.webp",
+        "sscPath": "./Songs/UCS/Jumper/JUMPER.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 909,
+        "name": "Remix (15)",
+        "songPath": "./Songs/REMIX/Remix (15)",
+        "banner": "./Songs/REMIX/Remix (15)/C44-zero.webp",
+        "sscPath": "./Songs/REMIX/Remix (15)/C44 (327) - [Remix] Banya Hard Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 917,
+        "name": "Remix (22)",
+        "songPath": "./Songs/REMIX/Remix (22)",
+        "banner": "./Songs/REMIX/Remix (22)/E60.webp",
+        "sscPath": "./Songs/REMIX/Remix (22)/E60 - [Remix] NX2 Diva Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 934,
+        "name": "Remix (38)",
+        "songPath": "./Songs/REMIX/Remix (38)",
+        "banner": "./Songs/REMIX/Remix (38)/B50.webp",
+        "sscPath": "./Songs/REMIX/Remix (38)/B50 - [Remix] The World Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 937,
+        "name": "Remix (40)",
+        "songPath": "./Songs/REMIX/Remix (40)",
+        "banner": "./Songs/REMIX/Remix (40)/119.webp",
+        "sscPath": "./Songs/REMIX/Remix (40)/B53 (119) - [Remix] Turbo Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 939,
+        "name": "Remix (42)",
+        "songPath": "./Songs/REMIX/Remix (42)",
+        "banner": "./Songs/REMIX/Remix (42)/221.webp",
+        "sscPath": "./Songs/REMIX/Remix (42)/B55 (221) - [Remix] Drunken Family Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 957,
+        "name": "Remix (59)",
+        "songPath": "./Songs/REMIX/Remix (59)",
+        "banner": "./Songs/REMIX/Remix (59)/415.webp",
+        "sscPath": "./Songs/REMIX/Remix (59)/415 - [Remix] Sechskies Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1088,
+        "name": "Two Faced Lovers",
+        "songPath": "./Songs/UCS/Two Faced Lovers",
+        "banner": "./Songs/UCS/Two Faced Lovers/Two Faced Lovers.webp",
+        "sscPath": "./Songs/UCS/Two Faced Lovers/Two Faced Lovers.ssc"
     }
 ]

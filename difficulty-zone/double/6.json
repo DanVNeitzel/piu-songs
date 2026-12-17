@@ -550,5 +550,101 @@
         "songPath": "./Songs/13-NX~NXA/F26 - Toccata",
         "banner": "./Songs/13-NX~NXA/F26 - Toccata/F26.webp",
         "sscPath": "./Songs/13-NX~NXA/F26 - Toccata/F26 - Toccata.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 904,
+        "name": "Remix (10)",
+        "songPath": "./Songs/REMIX/Remix (10)",
+        "banner": "./Songs/REMIX/Remix (10)/926.webp",
+        "sscPath": "./Songs/REMIX/Remix (10)/926 - [Remix] EXTRA Disco Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 908,
+        "name": "Remix (14)",
+        "songPath": "./Songs/REMIX/Remix (14)",
+        "banner": "./Songs/REMIX/Remix (14)/C43-old.webp",
+        "sscPath": "./Songs/REMIX/Remix (14)/C43 - [Remix] Zero K House Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 915,
+        "name": "Remix (20)",
+        "songPath": "./Songs/REMIX/Remix (20)",
+        "banner": "./Songs/REMIX/Remix (20)/E57.webp",
+        "sscPath": "./Songs/REMIX/Remix (20)/E57 - [Remix] NX2 K-Pop Remix 2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 923,
+        "name": "Remix (28)",
+        "songPath": "./Songs/REMIX/Remix (28)",
+        "banner": "./Songs/REMIX/Remix (28)/219.webp",
+        "sscPath": "./Songs/REMIX/Remix (28)/219 - [Remix] Jo Sung Mo Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 924,
+        "name": "Remix (29)",
+        "songPath": "./Songs/REMIX/Remix (29)",
+        "banner": "./Songs/REMIX/Remix (29)/220.webp",
+        "sscPath": "./Songs/REMIX/Remix (29)/220 - [Remix] Uhm Jung Hwa Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 934,
+        "name": "Remix (38)",
+        "songPath": "./Songs/REMIX/Remix (38)",
+        "banner": "./Songs/REMIX/Remix (38)/B50.webp",
+        "sscPath": "./Songs/REMIX/Remix (38)/B50 - [Remix] The World Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 939,
+        "name": "Remix (42)",
+        "songPath": "./Songs/REMIX/Remix (42)",
+        "banner": "./Songs/REMIX/Remix (42)/221.webp",
+        "sscPath": "./Songs/REMIX/Remix (42)/B55 (221) - [Remix] Drunken Family Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 940,
+        "name": "Remix (43)",
+        "songPath": "./Songs/REMIX/Remix (43)",
+        "banner": "./Songs/REMIX/Remix (43)/B56.webp",
+        "sscPath": "./Songs/REMIX/Remix (43)/B56 - [Remix] Banya Hip Hop Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 986,
+        "name": "Remix (85)",
+        "songPath": "./Songs/REMIX/Remix (85)",
+        "banner": "./Songs/REMIX/Remix (85)/F35.webp",
+        "sscPath": "./Songs/REMIX/Remix (85)/F35 - [Remix] Jam O Beat #no 4.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 987,
+        "name": "Remix (86)",
+        "songPath": "./Songs/REMIX/Remix (86)",
+        "banner": "./Songs/REMIX/Remix (86)/F36.webp",
+        "sscPath": "./Songs/REMIX/Remix (86)/F36 - [Remix] YG Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 991,
+        "name": "Remix (9)",
+        "songPath": "./Songs/REMIX/Remix (9)",
+        "banner": "./Songs/REMIX/Remix (9)/925.webp",
+        "sscPath": "./Songs/REMIX/Remix (9)/925 - [Remix] E-Pak-Sa Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 793,
+        "name": "SN103 - Hush",
+        "songPath": "./Songs/K-POP/SN103 - Hush",
+        "banner": "./Songs/K-POP/SN103 - Hush/SN103.webp",
+        "sscPath": "./Songs/K-POP/SN103 - Hush/SN103 - Hush.ssc"
     }
 ]

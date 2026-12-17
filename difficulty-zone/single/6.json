@@ -1,7 +1,7 @@
 [
     {
         "stageIndex": 0,
-        "songIndex": 851,
+        "songIndex": 859,
         "name": "(01)E00001661-Bon Bon Chocolat",
         "songPath": "./Songs/ORIGINAL/(01)E00001661-Bon Bon Chocolat",
         "banner": "./Songs/ORIGINAL/(01)E00001661-Bon Bon Chocolat/1661.webp",
@@ -9,7 +9,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 862,
+        "songIndex": 870,
         "name": "(02)E00001561-PICK ME",
         "songPath": "./Songs/ORIGINAL/(02)E00001561-PICK ME",
         "banner": "./Songs/ORIGINAL/(02)E00001561-PICK ME/1561.webp",
@@ -457,7 +457,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 878,
+        "songIndex": 886,
         "name": "(11)E0000701-Dr. M",
         "songPath": "./Songs/ORIGINAL/(11)E0000701-Dr. M",
         "banner": "./Songs/ORIGINAL/(11)E0000701-Dr. M/701.webp",
@@ -758,6 +758,14 @@
         "songPath": "./Songs/16-FIESTA~FIESTA2/1128 - Necromancy",
         "banner": "./Songs/16-FIESTA~FIESTA2/1128 - Necromancy/1128.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1128 - Necromancy/1128 - Necromancy.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1054,
+        "name": "1152 - Dance On Fire",
+        "songPath": "./Songs/SHORT CUT/1152 - Dance On Fire",
+        "banner": "./Songs/SHORT CUT/1152 - Dance On Fire/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1152 - Dance On Fire/STEPS (1).ssc"
     },
     {
         "stageIndex": 0,
@@ -1217,7 +1225,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -1225,7 +1233,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 789,
+        "songIndex": 797,
         "name": "16A6 - Repentance",
         "songPath": "./Songs/NEW TUNES/16A6 - Repentance",
         "banner": "./Songs/NEW TUNES/16A6 - Repentance/16A6.webp",
@@ -1257,7 +1265,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 809,
+        "songIndex": 817,
         "name": "1711 - NEVER GIVE UP!",
         "songPath": "./Songs/NEW TUNES/1711 - NEVER GIVE UP!",
         "banner": "./Songs/NEW TUNES/1711 - NEVER GIVE UP!/1711.webp",
@@ -1265,7 +1273,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 811,
+        "songIndex": 819,
         "name": "1713 - 2step baby",
         "songPath": "./Songs/NEW TUNES/1713 - 2step baby",
         "banner": "./Songs/NEW TUNES/1713 - 2step baby/1713.webp",
@@ -1273,7 +1281,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 812,
+        "songIndex": 820,
         "name": "1714 - Quantum Hyperspace",
         "songPath": "./Songs/NEW TUNES/1714 - Quantum Hyperspace",
         "banner": "./Songs/NEW TUNES/1714 - Quantum Hyperspace/1714.webp",
@@ -1281,7 +1289,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 813,
+        "songIndex": 821,
         "name": "1715 - New World",
         "songPath": "./Songs/NEW TUNES/1715 - New World",
         "banner": "./Songs/NEW TUNES/1715 - New World/1715.webp",
@@ -1289,7 +1297,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 829,
+        "songIndex": 837,
         "name": "1746 - Dead Soul",
         "songPath": "./Songs/NEW TUNES/1746 - Dead Soul",
         "banner": "./Songs/NEW TUNES/1746 - Dead Soul/1746.webp",
@@ -1633,7 +1641,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 897,
+        "songIndex": 1008,
         "name": "Can I friend you on Bassbook lol - Camellia & Nanahira",
         "songPath": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira",
         "banner": "./Songs/RISE MIX/Can I friend you on Bassbook lol - Camellia & Nanahira/TITLE.webp",
@@ -1641,7 +1649,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 901,
+        "songIndex": 1012,
         "name": "Dizzy Dance, Street Light - WyvernP feat. Chobom1221",
         "songPath": "./Songs/RISE MIX/Dizzy Dance, Street Light - WyvernP feat. Chobom1221",
         "banner": "./Songs/RISE MIX/Dizzy Dance, Street Light - WyvernP feat. Chobom1221/TITLE.webp",
@@ -1649,7 +1657,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 903,
+        "songIndex": 1014,
         "name": "Ercitite - Doin x neur6sia",
         "songPath": "./Songs/RISE MIX/Ercitite - Doin x neur6sia",
         "banner": "./Songs/RISE MIX/Ercitite - Doin x neur6sia/TITLE.webp",
@@ -1750,5 +1758,133 @@
         "songPath": "./Songs/13-NX~NXA/F80 - In Your Fantasy",
         "banner": "./Songs/13-NX~NXA/F80 - In Your Fantasy/F80.webp",
         "sscPath": "./Songs/13-NX~NXA/F80 - In Your Fantasy/F80 - In Your Fantasy.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1087,
+        "name": "N007 S.I.D-Sound - Rage of Fire",
+        "songPath": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire",
+        "banner": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire/Title.webp",
+        "sscPath": "./Songs/UCS/N007 S.I.D-Sound - Rage of Fire/S.I.D-Sound - Rage of Fire.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 905,
+        "name": "Remix (11)",
+        "songPath": "./Songs/REMIX/Remix (11)",
+        "banner": "./Songs/REMIX/Remix (11)/927.webp",
+        "sscPath": "./Songs/REMIX/Remix (11)/927 - [Remix] EXTRA Deux Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 912,
+        "name": "Remix (18)",
+        "songPath": "./Songs/REMIX/Remix (18)",
+        "banner": "./Songs/REMIX/Remix (18)/E54.webp",
+        "sscPath": "./Songs/REMIX/Remix (18)/E54 - [Remix] NX2 K-pop Remix 1.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 931,
+        "name": "Remix (35)",
+        "songPath": "./Songs/REMIX/Remix (35)",
+        "banner": "./Songs/REMIX/Remix (35)/B29.webp",
+        "sscPath": "./Songs/REMIX/Remix (35)/B29 - [Remix] Banya Classic Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 932,
+        "name": "Remix (36)",
+        "songPath": "./Songs/REMIX/Remix (36)",
+        "banner": "./Songs/REMIX/Remix (36)/B30.webp",
+        "sscPath": "./Songs/REMIX/Remix (36)/B30 - [Remix] Deux Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 939,
+        "name": "Remix (42)",
+        "songPath": "./Songs/REMIX/Remix (42)",
+        "banner": "./Songs/REMIX/Remix (42)/221.webp",
+        "sscPath": "./Songs/REMIX/Remix (42)/B55 (221) - [Remix] Drunken Family Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 940,
+        "name": "Remix (43)",
+        "songPath": "./Songs/REMIX/Remix (43)",
+        "banner": "./Songs/REMIX/Remix (43)/B56.webp",
+        "sscPath": "./Songs/REMIX/Remix (43)/B56 - [Remix] Banya Hip Hop Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 952,
+        "name": "Remix (54)",
+        "songPath": "./Songs/REMIX/Remix (54)",
+        "banner": "./Songs/REMIX/Remix (54)/118.webp",
+        "sscPath": "./Songs/REMIX/Remix (54)/118 - [Remix] 1st Techno Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 954,
+        "name": "Remix (56)",
+        "songPath": "./Songs/REMIX/Remix (56)",
+        "banner": "./Songs/REMIX/Remix (56)/121.webp",
+        "sscPath": "./Songs/REMIX/Remix (56)/121 - [Remix] 1st Battle Disco.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 970,
+        "name": "Remix (70)",
+        "songPath": "./Songs/REMIX/Remix (70)",
+        "banner": "./Songs/REMIX/Remix (70)/1041.webp",
+        "sscPath": "./Songs/REMIX/Remix (70)/1041 - [Remix] History - We Are The ZEST.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 988,
+        "name": "Remix (87)",
+        "songPath": "./Songs/REMIX/Remix (87)",
+        "banner": "./Songs/REMIX/Remix (87)/F37.webp",
+        "sscPath": "./Songs/REMIX/Remix (87)/F37 - [Remix] Nina Pxndx Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 990,
+        "name": "Remix (89)",
+        "songPath": "./Songs/REMIX/Remix (89)",
+        "banner": "./Songs/REMIX/Remix (89)/F39.webp",
+        "sscPath": "./Songs/REMIX/Remix (89)/F39 - [Remix] NXA Hip Hop Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 991,
+        "name": "Remix (9)",
+        "songPath": "./Songs/REMIX/Remix (9)",
+        "banner": "./Songs/REMIX/Remix (9)/925.webp",
+        "sscPath": "./Songs/REMIX/Remix (9)/925 - [Remix] E-Pak-Sa Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 992,
+        "name": "Remix (90)",
+        "songPath": "./Songs/REMIX/Remix (90)",
+        "banner": "./Songs/REMIX/Remix (90)/F40.webp",
+        "sscPath": "./Songs/REMIX/Remix (90)/F40 - [Remix] Novasonic Mix Ver. 3.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1000,
+        "name": "Remix.3",
+        "songPath": "./Songs/REMIX/Remix.3",
+        "banner": "./Songs/REMIX/Remix.3/F46.webp",
+        "sscPath": "./Songs/REMIX/Remix.3/F46 - [Remix] Msgoon RMX Pt.3.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 793,
+        "name": "SN103 - Hush",
+        "songPath": "./Songs/K-POP/SN103 - Hush",
+        "banner": "./Songs/K-POP/SN103 - Hush/SN103.webp",
+        "sscPath": "./Songs/K-POP/SN103 - Hush/SN103 - Hush.ssc"
     }
 ]

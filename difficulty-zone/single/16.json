@@ -457,6 +457,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 788,
+        "name": "01.- 9MUSES - Dolls",
+        "songPath": "./Songs/K-POP/01.- 9MUSES - Dolls",
+        "banner": "./Songs/K-POP/01.- 9MUSES - Dolls/IMAGE.webp",
+        "sscPath": "./Songs/K-POP/01.- 9MUSES - Dolls/01 - Dolls.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 220,
         "name": "1004 - Good Life",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1004 - Good Life",
@@ -510,6 +518,38 @@
         "songPath": "./Songs/16-FIESTA~FIESTA2/1024 - Tek -Club Copenhagen-",
         "banner": "./Songs/16-FIESTA~FIESTA2/1024 - Tek -Club Copenhagen-/1024.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1024 - Tek -Club Copenhagen-/1024 - Tek -Club Copenhagen-.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1036,
+        "name": "1055 - Winter",
+        "songPath": "./Songs/SHORT CUT/1055 - Winter",
+        "banner": "./Songs/SHORT CUT/1055 - Winter/1055.webp",
+        "sscPath": "./Songs/SHORT CUT/1055 - Winter/1055 - [Short Cut] Winter.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1038,
+        "name": "1057 - Moonlight",
+        "songPath": "./Songs/SHORT CUT/1057 - Moonlight",
+        "banner": "./Songs/SHORT CUT/1057 - Moonlight/1057.webp",
+        "sscPath": "./Songs/SHORT CUT/1057 - Moonlight/1057 - [Short Cut] Moonlight.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1041,
+        "name": "1060 - NX Opening",
+        "songPath": "./Songs/SHORT CUT/1060 - NX Opening",
+        "banner": "./Songs/SHORT CUT/1060 - NX Opening/1060.webp",
+        "sscPath": "./Songs/SHORT CUT/1060 - NX Opening/1060 - [Short Cut] NX Opening.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1042,
+        "name": "1061 - K.O.A. Alice in Wonderworld",
+        "songPath": "./Songs/SHORT CUT/1061 - K.O.A. Alice in Wonderworld",
+        "banner": "./Songs/SHORT CUT/1061 - K.O.A. Alice in Wonderworld/1061.webp",
+        "sscPath": "./Songs/SHORT CUT/1061 - K.O.A. Alice in Wonderworld/1061 - [Short Cut] K.O.A. Alice in Wonderworld.ssc"
     },
     {
         "stageIndex": 0,
@@ -601,11 +641,27 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1053,
+        "name": "1151 - Bullfighter's Song",
+        "songPath": "./Songs/SHORT CUT/1151 - Bullfighter's Song",
+        "banner": "./Songs/SHORT CUT/1151 - Bullfighter's Song/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1151 - Bullfighter's Song/STEPS (1).ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 279,
         "name": "1151 - Night Duty",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1151 - Night Duty",
         "banner": "./Songs/16-FIESTA~FIESTA2/1151 - Night Duty/1151.webp",
         "sscPath": "./Songs/16-FIESTA~FIESTA2/1151 - Night Duty/1151 - Night Duty.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1055,
+        "name": "1153 - Dance Vibration",
+        "songPath": "./Songs/SHORT CUT/1153 - Dance Vibration",
+        "banner": "./Songs/SHORT CUT/1153 - Dance Vibration/BANNER.jpg",
+        "sscPath": "./Songs/SHORT CUT/1153 - Dance Vibration/STEPS (1).ssc"
     },
     {
         "stageIndex": 0,
@@ -622,6 +678,14 @@
         "songPath": "./Songs/17-PRIME/1469 - Que viva la vida",
         "banner": "./Songs/17-PRIME/1469 - Que viva la vida/1469.webp",
         "sscPath": "./Songs/17-PRIME/1469 - Que viva la vida/1469 - Que viva la vida.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1073,
+        "name": "14E5 - Move That Body!",
+        "songPath": "./Songs/SHORT CUT/14E5 - Move That Body!",
+        "banner": "./Songs/SHORT CUT/14E5 - Move That Body!/14E5.webp",
+        "sscPath": "./Songs/SHORT CUT/14E5 - Move That Body!/14E5 - [Shortcut] Move That Body!.ssc"
     },
     {
         "stageIndex": 0,
@@ -1137,7 +1201,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 788,
+        "songIndex": 796,
         "name": "16A5 - Harmagedon",
         "songPath": "./Songs/NEW TUNES/16A5 - Harmagedon",
         "banner": "./Songs/NEW TUNES/16A5 - Harmagedon/16A5.webp",
@@ -1145,7 +1209,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 789,
+        "songIndex": 797,
         "name": "16A6 - Repentance",
         "songPath": "./Songs/NEW TUNES/16A6 - Repentance",
         "banner": "./Songs/NEW TUNES/16A6 - Repentance/16A6.webp",
@@ -1185,7 +1249,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 802,
+        "songIndex": 810,
         "name": "1704 - Autumn Break",
         "songPath": "./Songs/NEW TUNES/1704 - Autumn Break",
         "banner": "./Songs/NEW TUNES/1704 - Autumn Break/1704.webp",
@@ -1201,7 +1265,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 807,
+        "songIndex": 815,
         "name": "1709 - Bestest Frenemy!",
         "songPath": "./Songs/NEW TUNES/1709 - Bestest Frenemy!",
         "banner": "./Songs/NEW TUNES/1709 - Bestest Frenemy!/1709.webp",
@@ -1209,7 +1273,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 812,
+        "songIndex": 820,
         "name": "1714 - Quantum Hyperspace",
         "songPath": "./Songs/NEW TUNES/1714 - Quantum Hyperspace",
         "banner": "./Songs/NEW TUNES/1714 - Quantum Hyperspace/1714.webp",
@@ -1217,7 +1281,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 813,
+        "songIndex": 821,
         "name": "1715 - New World",
         "songPath": "./Songs/NEW TUNES/1715 - New World",
         "banner": "./Songs/NEW TUNES/1715 - New World/1715.webp",
@@ -1289,7 +1353,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 829,
+        "songIndex": 837,
         "name": "1746 - Dead Soul",
         "songPath": "./Songs/NEW TUNES/1746 - Dead Soul",
         "banner": "./Songs/NEW TUNES/1746 - Dead Soul/1746.webp",
@@ -1897,7 +1961,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 896,
+        "songIndex": 1007,
         "name": "Burning SuperNova feat. neur6sia - Palami",
         "songPath": "./Songs/RISE MIX/Burning SuperNova feat. neur6sia - Palami",
         "banner": "./Songs/RISE MIX/Burning SuperNova feat. neur6sia - Palami/TITLE.webp",
@@ -1905,7 +1969,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 899,
+        "songIndex": 1010,
         "name": "Cynical - RiraN ft. Negoto Bunnyla",
         "songPath": "./Songs/RISE MIX/Cynical - RiraN ft. Negoto Bunnyla",
         "banner": "./Songs/RISE MIX/Cynical - RiraN ft. Negoto Bunnyla/TITLE.webp",
@@ -1913,7 +1977,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 901,
+        "songIndex": 1012,
         "name": "Dizzy Dance, Street Light - WyvernP feat. Chobom1221",
         "songPath": "./Songs/RISE MIX/Dizzy Dance, Street Light - WyvernP feat. Chobom1221",
         "banner": "./Songs/RISE MIX/Dizzy Dance, Street Light - WyvernP feat. Chobom1221/TITLE.webp",
@@ -1921,7 +1985,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 900,
+        "songIndex": 1011,
         "name": "DROP FRONT!ER - xi",
         "songPath": "./Songs/RISE MIX/DROP FRONT!ER - xi",
         "banner": "./Songs/RISE MIX/DROP FRONT!ER - xi/TITLE.webp",
@@ -1929,7 +1993,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 902,
+        "songIndex": 1013,
         "name": "Entrance - ICE",
         "songPath": "./Songs/RISE MIX/Entrance - ICE",
         "banner": "./Songs/RISE MIX/Entrance - ICE/TITLE.webp",
@@ -1937,7 +2001,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 903,
+        "songIndex": 1014,
         "name": "Ercitite - Doin x neur6sia",
         "songPath": "./Songs/RISE MIX/Ercitite - Doin x neur6sia",
         "banner": "./Songs/RISE MIX/Ercitite - Doin x neur6sia/TITLE.webp",
@@ -1977,7 +2041,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 907,
+        "songIndex": 1018,
         "name": "Morrighan - ryhki",
         "songPath": "./Songs/RISE MIX/Morrighan - ryhki",
         "banner": "./Songs/RISE MIX/Morrighan - ryhki/10045.webp",
@@ -1985,7 +2049,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 910,
+        "songIndex": 1021,
         "name": "Pull me up (Feat. Monya) - Applesoda",
         "songPath": "./Songs/RISE MIX/Pull me up (Feat. Monya) - Applesoda",
         "banner": "./Songs/RISE MIX/Pull me up (Feat. Monya) - Applesoda/TITLE.webp",
@@ -1993,7 +2057,127 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 904,
+        "name": "Remix (10)",
+        "songPath": "./Songs/REMIX/Remix (10)",
+        "banner": "./Songs/REMIX/Remix (10)/926.webp",
+        "sscPath": "./Songs/REMIX/Remix (10)/926 - [Remix] EXTRA Disco Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 905,
+        "name": "Remix (11)",
+        "songPath": "./Songs/REMIX/Remix (11)",
+        "banner": "./Songs/REMIX/Remix (11)/927.webp",
+        "sscPath": "./Songs/REMIX/Remix (11)/927 - [Remix] EXTRA Deux Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 911,
+        "name": "Remix (17)",
+        "songPath": "./Songs/REMIX/Remix (17)",
+        "banner": "./Songs/REMIX/Remix (17)/E52.webp",
+        "sscPath": "./Songs/REMIX/Remix (17)/E52 - [Remix] Money Fingers.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 914,
+        "name": "Remix (2)",
+        "songPath": "./Songs/REMIX/Remix (2)",
+        "banner": "./Songs/REMIX/Remix (2)/13A1.webp",
+        "sscPath": "./Songs/REMIX/Remix (2)/13A1 - [Remix] Super Mackerel.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 919,
+        "name": "Remix (24)",
+        "songPath": "./Songs/REMIX/Remix (24)",
+        "banner": "./Songs/REMIX/Remix (24)/E63.webp",
+        "sscPath": "./Songs/REMIX/Remix (24)/E63 - [Remix] May Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 926,
+        "name": "Remix (30)",
+        "songPath": "./Songs/REMIX/Remix (30)",
+        "banner": "./Songs/REMIX/Remix (30)/223.webp",
+        "sscPath": "./Songs/REMIX/Remix (30)/223 - [Remix] SM Town Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 939,
+        "name": "Remix (42)",
+        "songPath": "./Songs/REMIX/Remix (42)",
+        "banner": "./Songs/REMIX/Remix (42)/221.webp",
+        "sscPath": "./Songs/REMIX/Remix (42)/B55 (221) - [Remix] Drunken Family Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 945,
+        "name": "Remix (48)",
+        "songPath": "./Songs/REMIX/Remix (48)",
+        "banner": "./Songs/REMIX/Remix (48)/D35.webp",
+        "sscPath": "./Songs/REMIX/Remix (48)/D35 - [Remix] Bemera.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 957,
+        "name": "Remix (59)",
+        "songPath": "./Songs/REMIX/Remix (59)",
+        "banner": "./Songs/REMIX/Remix (59)/415.webp",
+        "sscPath": "./Songs/REMIX/Remix (59)/415 - [Remix] Sechskies Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 973,
+        "name": "Remix (73)",
+        "songPath": "./Songs/REMIX/Remix (73)",
+        "banner": "./Songs/REMIX/Remix (73)/1130.webp",
+        "sscPath": "./Songs/REMIX/Remix (73)/1130 - [Remix] K-Pop Boy Group RMX.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 980,
+        "name": "Remix (8)",
+        "songPath": "./Songs/REMIX/Remix (8)",
+        "banner": "./Songs/REMIX/Remix (8)/924.webp",
+        "sscPath": "./Songs/REMIX/Remix (8)/924 - [Remix] EXTRA Hip-Hop Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 986,
+        "name": "Remix (85)",
+        "songPath": "./Songs/REMIX/Remix (85)",
+        "banner": "./Songs/REMIX/Remix (85)/F35.webp",
+        "sscPath": "./Songs/REMIX/Remix (85)/F35 - [Remix] Jam O Beat #no 4.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 987,
+        "name": "Remix (86)",
+        "songPath": "./Songs/REMIX/Remix (86)",
+        "banner": "./Songs/REMIX/Remix (86)/F36.webp",
+        "sscPath": "./Songs/REMIX/Remix (86)/F36 - [Remix] YG Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 988,
+        "name": "Remix (87)",
+        "songPath": "./Songs/REMIX/Remix (87)",
+        "banner": "./Songs/REMIX/Remix (87)/F37.webp",
+        "sscPath": "./Songs/REMIX/Remix (87)/F37 - [Remix] Nina Pxndx Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 999,
+        "name": "Remix.2",
+        "songPath": "./Songs/REMIX/Remix.2",
+        "banner": "./Songs/REMIX/Remix.2/F45.webp",
+        "sscPath": "./Songs/REMIX/Remix.2/F45 - [Remix] Msgoon RMX Pt.2.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1022,
         "name": "Rise Up (feat. Miori Celesta) - memme",
         "songPath": "./Songs/RISE MIX/Rise Up (feat. Miori Celesta) - memme",
         "banner": "./Songs/RISE MIX/Rise Up (feat. Miori Celesta) - memme/TITLE.webp",
@@ -2001,10 +2185,26 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 913,
+        "songIndex": 1024,
         "name": "Skybound - Yamajet",
         "songPath": "./Songs/RISE MIX/Skybound - Yamajet",
         "banner": "./Songs/RISE MIX/Skybound - Yamajet/TITLE.webp",
         "sscPath": "./Songs/RISE MIX/Skybound - Yamajet/Single Lv.20.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 794,
+        "name": "SN104 - Jumping",
+        "songPath": "./Songs/K-POP/SN104 - Jumping",
+        "banner": "./Songs/K-POP/SN104 - Jumping/SN104.webp",
+        "sscPath": "./Songs/K-POP/SN104 - Jumping/SN104 - Jumping.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 795,
+        "name": "SN110 - Sting",
+        "songPath": "./Songs/K-POP/SN110 - Sting",
+        "banner": "./Songs/K-POP/SN110 - Sting/SN110.webp",
+        "sscPath": "./Songs/K-POP/SN110 - Sting/SN110 - Sting.ssc"
     }
 ]

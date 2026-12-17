@@ -265,6 +265,14 @@
     },
     {
         "stageIndex": 0,
+        "songIndex": 1034,
+        "name": "1053 - Extravaganza",
+        "songPath": "./Songs/SHORT CUT/1053 - Extravaganza",
+        "banner": "./Songs/SHORT CUT/1053 - Extravaganza/1053.webp",
+        "sscPath": "./Songs/SHORT CUT/1053 - Extravaganza/1053 - [Short Cut] Extravaganza.ssc"
+    },
+    {
+        "stageIndex": 0,
         "songIndex": 248,
         "name": "1095 - Napalm",
         "songPath": "./Songs/16-FIESTA~FIESTA2/1095 - Napalm",
@@ -529,7 +537,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 802,
+        "songIndex": 810,
         "name": "1704 - Autumn Break",
         "songPath": "./Songs/NEW TUNES/1704 - Autumn Break",
         "banner": "./Songs/NEW TUNES/1704 - Autumn Break/1704.webp",
@@ -873,7 +881,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 899,
+        "songIndex": 1010,
         "name": "Cynical - RiraN ft. Negoto Bunnyla",
         "songPath": "./Songs/RISE MIX/Cynical - RiraN ft. Negoto Bunnyla",
         "banner": "./Songs/RISE MIX/Cynical - RiraN ft. Negoto Bunnyla/TITLE.webp",
@@ -937,7 +945,7 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 905,
+        "songIndex": 1016,
         "name": "Kings Tomb - r300k",
         "songPath": "./Songs/RISE MIX/Kings Tomb - r300k",
         "banner": "./Songs/RISE MIX/Kings Tomb - r300k/TITLE.webp",
@@ -945,7 +953,39 @@
     },
     {
         "stageIndex": 0,
-        "songIndex": 912,
+        "songIndex": 932,
+        "name": "Remix (36)",
+        "songPath": "./Songs/REMIX/Remix (36)",
+        "banner": "./Songs/REMIX/Remix (36)/B30.webp",
+        "sscPath": "./Songs/REMIX/Remix (36)/B30 - [Remix] Deux Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 981,
+        "name": "Remix (80)",
+        "songPath": "./Songs/REMIX/Remix (80)",
+        "banner": "./Songs/REMIX/Remix (80)/F30.webp",
+        "sscPath": "./Songs/REMIX/Remix (80)/F30 - [Remix] 45rpm & Eun Ji Won Mix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 987,
+        "name": "Remix (86)",
+        "songPath": "./Songs/REMIX/Remix (86)",
+        "banner": "./Songs/REMIX/Remix (86)/F36.webp",
+        "sscPath": "./Songs/REMIX/Remix (86)/F36 - [Remix] YG Remix.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1005,
+        "name": "Remix.M",
+        "songPath": "./Songs/REMIX/Remix.M",
+        "banner": "./Songs/REMIX/Remix.M/C41.webp",
+        "sscPath": "./Songs/REMIX/Remix.M/C41 - [Remix] Love Is A Danger Zone - Try To B.P.M.ssc"
+    },
+    {
+        "stageIndex": 0,
+        "songIndex": 1023,
         "name": "Save Yourself  litmus ft. Miori Celesta",
         "songPath": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta",
         "banner": "./Songs/RISE MIX/Save Yourself  litmus ft. Miori Celesta/10109.webp",
