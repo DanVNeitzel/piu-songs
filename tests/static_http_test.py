@@ -64,6 +64,12 @@ try:
     assert data["stats"]["total_songs"] > 0 and data["library"]
     assert data["media_base_url"].startswith(("https://", "http://"))
     catalog = json.load(urllib.request.urlopen(base + "songs.json"))
+    manifest = json.load(urllib.request.urlopen(base + "difficulty-zone/manifest.json"))
+    assert manifest["levels"]["max"] == 26
+    for mode in ("single", "double"):
+        for bucket in [*(f"{level}.json" for level in range(1, 27)), "27-plus.json"]:
+            entries = json.load(urllib.request.urlopen(base + f"difficulty-zone/{mode}/{bucket}"))
+            assert isinstance(entries, list), f"Invalid difficulty bucket: {mode}/{bucket}"
     for channel in catalog["children"][0]["children"]:
         for song in channel["children"]:
             for file in song.get("children", []):

@@ -16,7 +16,14 @@ function piu_export_static(string $baseDir, array $result, string $mediaBase): a
         'assets/static-catalog.js', 'assets/media-map.js', 'assets/admin.css', 'assets/admin-core.js', 'assets/admin-media.js', 'assets/admin.js',
         'assets/vendor/ffmpeg/ffmpeg.js', 'assets/vendor/ffmpeg/814.ffmpeg.js', 'assets/vendor/ffmpeg/ffmpeg-core.js',
         'assets/vendor/ffmpeg/ffmpeg-core.wasm', 'assets/vendor/ffmpeg/README.md', 'assets/vendor/ffmpeg/LICENSE.wrapper', 'assets/vendor/ffmpeg/COPYING.GPLv2'];
-    $allowed = array_merge($publicFiles, ['regenerate_songs.html', '.nojekyll', 'library-public.json', 'songs.json', 'assets', 'assets/vendor', 'assets/vendor/ffmpeg']);
+    // Publish only the known difficulty indexes, never arbitrary source files.
+    $difficultyFiles = ['difficulty-zone/manifest.json'];
+    foreach (['single', 'double'] as $mode) {
+        foreach (range(1, 26) as $level) $difficultyFiles[] = 'difficulty-zone/' . $mode . '/' . $level . '.json';
+        $difficultyFiles[] = 'difficulty-zone/' . $mode . '/27-plus.json';
+    }
+    $allowed = array_merge($publicFiles, $difficultyFiles, ['difficulty-zone', 'difficulty-zone/single', 'difficulty-zone/double',
+        'regenerate_songs.html', '.nojekyll', 'library-public.json', 'songs.json', 'assets', 'assets/vendor', 'assets/vendor/ffmpeg']);
     if (is_link($output)) throw new RuntimeException('O destino de exportação não pode ser um link.');
     if (is_dir($output)) {
         $files = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($output, FilesystemIterator::SKIP_DOTS), RecursiveIteratorIterator::SELF_FIRST);
@@ -30,6 +37,14 @@ function piu_export_static(string $baseDir, array $result, string $mediaBase): a
     foreach ($publicFiles as $file) {
         if (!is_dir(dirname($output . '/' . $file)) && !mkdir(dirname($output . '/' . $file), 0755, true)) throw new RuntimeException('Falha ao criar diretório público.');
         if (!copy($source . '/' . $file, $output . '/' . $file)) throw new RuntimeException('Falha ao exportar ' . $file);
+    }
+    if (is_dir($baseDir . '/difficulty-zone')) {
+        foreach ($difficultyFiles as $file) {
+            $input = piu_safe_path($baseDir, $file);
+            $data = json_decode(file_get_contents($input), true, 512, JSON_THROW_ON_ERROR);
+            if (!is_dir(dirname($output . '/' . $file)) && !mkdir(dirname($output . '/' . $file), 0755, true)) throw new RuntimeException('Falha ao criar diretório público.');
+            piu_atomic_json($output . '/' . $file, $data);
+        }
     }
     // Old bookmarks also open the public library, without admin controls.
     if (!copy($source . '/library.html', $output . '/regenerate_songs.html')) throw new RuntimeException('Falha ao exportar página alternativa.');

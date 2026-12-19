@@ -30,9 +30,21 @@ try {
     mkdir($fixture . '/Songs/Test/Incomplete');
     file_put_contents($fixture . '/Songs/Test/Incomplete/broken.ssc', '#TITLE:Broken;#NOTEDATA:;#STEPSTYPE:pump-single;#METER:bad;');
     $preview = piu_catalog_run($fixture);
+    foreach (['single', 'double'] as $mode) {
+        mkdir($fixture . '/difficulty-zone/' . $mode, 0700, true);
+        foreach (range(1, 26) as $level) piu_atomic_json($fixture . '/difficulty-zone/' . $mode . '/' . $level . '.json', []);
+        piu_atomic_json($fixture . '/difficulty-zone/' . $mode . '/27-plus.json', []);
+    }
+    piu_atomic_json($fixture . '/difficulty-zone/manifest.json', ['levels' => ['min' => 1, 'max' => 26]]);
+    $difficultyEntry = [['songPath' => './Songs/Test/Special']];
+    piu_atomic_json($fixture . '/difficulty-zone/single/1.json', $difficultyEntry);
+    file_put_contents($fixture . '/difficulty-zone/private.txt', 'not a public index');
     file_put_contents($fixture . '/files_config.json', '{"SENHA":"private-fixture"}');
     $export = piu_export_static($fixture, $preview, 'https://raw.githubusercontent.com/owner/repo/sha/');
     check(is_file($export['directory'] . '/index.html'), 'Missing static entry');
+    check(json_decode(file_get_contents($export['directory'] . '/difficulty-zone/single/1.json'), true, 512, JSON_THROW_ON_ERROR) === $difficultyEntry, 'Missing exported difficulty bucket');
+    check(is_file($export['directory'] . '/difficulty-zone/manifest.json') && is_file($export['directory'] . '/difficulty-zone/double/27-plus.json'), 'Incomplete exported difficulty indexes');
+    check(!is_file($export['directory'] . '/difficulty-zone/private.txt'), 'Foreign difficulty file was exported');
     check(!is_file($export['directory'] . '/files_config.json') && !is_dir($export['directory'] . '/app') && !is_file($export['directory'] . '/api_generate_songs.php'), 'Private/server files leaked into public output');
     $public = json_decode(file_get_contents($export['directory'] . '/library-public.json'), true, 512, JSON_THROW_ON_ERROR);
     check(count($public['library']) === 2 && $public['published'] === true, 'Missing static metadata');
